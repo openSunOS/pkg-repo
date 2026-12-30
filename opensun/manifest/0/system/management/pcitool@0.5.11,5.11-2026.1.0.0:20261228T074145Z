@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/system/management/pcitool@0.5.11,5.11-2026.1.0.0:20261228T074145Z
+set name=pkg.summary value="Administrative tools to modify the pci/pcie fabric"
+set name=pkg.description value="Administrative tools to modify the pci/pcie fabric"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/sbin variant.opensolaris.zone=global
+file 54110f097d8a439bd750b9a40fc08fee8f0e9e34 chash=bf8a390c69b890b7f2783acdd80d9531d973a7b8 elfarch=i386 elfbits=32 elfhash=365886997ec62fcbd56d521a6ebc843a5c09fa6e group=bin mode=0555 owner=root path=usr/sbin/pcitool pkg.content-hash=gelf:sha512t_256:74573cbabca4f64082b603c166863e3060b64b0d3ff0510fc88020ef19932f25 pkg.content-hash=gelf.unsigned:sha512t_256:74573cbabca4f64082b603c166863e3060b64b0d3ff0510fc88020ef19932f25 pkg.content-hash=file:sha512t_256:e97eefcc47125cf989b9155e80d924e9accd9136ca094ad8fdc05f4896c676c5 pkg.content-hash=gzip:sha512t_256:e7031fbaad02913068f921a57f0dee81b9bde0715fb6c981b460760955f799ba pkg.csize=20448 pkg.size=44760 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file d7ea62ab14b40432d636fee70c1b3ef9f0a11b27 chash=711fbc4b66d9142d8c3d0c0d3cebb03e7a05d8d1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/pcitool.8 pkg.content-hash=file:sha512t_256:ef587f19a7e1bf75924f536ce1577c09866a1875caa287ac2dde2b93fecba748 pkg.content-hash=gzip:sha512t_256:185204ab2daa84e0b4bac9d3b97ada7f17229038c6cee7a501be684493a462ae pkg.csize=2276 pkg.size=5902 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Administrative tools to modify the pci/pcie fabric" hotline="Please contact your local service provider" name="Administrative tools to modify the pci/pcie fabric" pkg=SUNWio-tools vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

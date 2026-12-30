@@ -1,0 +1,13 @@
+set name=pkg.fmri value=pkg://opensun/system/data/hwdata@0.414,5.11-2026.1.0.0:20261228T074755Z
+set name=pkg.summary value="Hardware identification and configuration data (pnp.ids, usb.ids, ...)"
+set name=info.upstream-url value=https://github.com/vcrhonek/hwdata
+set name=info.source-url value=https://github.com/vcrhonek/hwdata.git
+set name=info.classification value=org.opensolaris.category.2008:System/Data
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 4cc77b90af91e615a64ae04893fdffa7939db84c chash=bcca870ff71d5a9f977ae64df87c791b52d287bf license=GPL-2.0-or-later pkg.content-hash=file:sha512t_256:508ee6df93cbc4c761a45b0759aea9a9417aa1db11ec73ff83580a2409a1968f pkg.content-hash=gzip:sha512t_256:669f6348785ea6e7b97c46fbc5313560d57017358a2bbd5b197416fa9f4b6529 pkg.csize=6824 pkg.size=18092
+dir group=sys mode=0755 owner=root path=usr/share/hwdata
+file f2320aa53835c4e5f9cf01c0a45be664baeb4381 chash=ad908469b190136b27c73870809f17fb538981f5 group=bin mode=0644 owner=root path=usr/share/hwdata/oui.txt pkg.content-hash=file:sha512t_256:d632fcb42d662a697970397e8661db2760934c9ba1414e1018176ee77865ee91 pkg.content-hash=gzip:sha512t_256:8c9f50d9db648c268f68e714c65ff6af5aa568d75a2cb427b933c80b24e9b1d7 pkg.csize=1666145 pkg.size=6414512
+file b12304b1dcecbd9698e25ef0d188003fa5f45bee chash=ad6206c71ec8a6c0c93482c25e7948876511887f group=bin mode=0644 owner=root path=usr/share/hwdata/pnp.ids pkg.content-hash=file:sha512t_256:4487ca1d68e580c967ba09a6ee65a8d4a08cdf4c82dc78971a473215b04406b3 pkg.content-hash=gzip:sha512t_256:b062ecbddd1c417e3c71fcf71f32191355ab2536dc5312473311b3322aa34c74 pkg.csize=26437 pkg.size=63475
+file 4a0cedad6bff4e5f6bebe763d66edea55822169d chash=a8dbab180b14acb52e8125d38e1c30241c2860c6 group=bin mode=0644 owner=root path=usr/share/hwdata/iab.txt pkg.content-hash=file:sha512t_256:4768f7712b45fbe8b52bfe130a31826c18da6f8ca71152204abca0ecf4d21fb9 pkg.content-hash=gzip:sha512t_256:638a5c4e907ef8efec727461f6a0c09fe4d71ea26745fd6688e18a22444d5662 pkg.csize=245639 pkg.size=1778484
+file abfa75a8b05332c92b2b014636121f4ceba68993 chash=0049e4a7560bda1eee88401d4e9649364e6a891c group=bin mode=0644 owner=root path=usr/share/pkgconfig/hwdata.pc pkg.content-hash=file:sha512t_256:7ebdaa5dc9405836d406dd57f469359124bf516f66793a233f051ea09b77d3f3 pkg.content-hash=gzip:sha512t_256:03d20094875c421d5277feb51fe51ac7690583705b279efbb8cbbc94fe2caace pkg.csize=174 pkg.size=210

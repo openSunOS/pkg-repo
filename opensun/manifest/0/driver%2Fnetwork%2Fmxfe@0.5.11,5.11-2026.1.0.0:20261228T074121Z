@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/mxfe@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Macronix Fast Ethernet Driver"
+set name=pkg.description value="Macronix Fast Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 43ae93892c0766a56c309266d124d7d925f777d0 chash=8e6130970196c64e8e62af552af35ab863734669 elfarch=i386 elfbits=64 elfhash=729e676ff1678586d358ecbfe696205c0010611a group=sys mode=0755 owner=root path=kernel/drv/amd64/mxfe pkg.content-hash=gelf:sha512t_256:65d0691cd942e008c86d8ce935d111993dbe9ab0332923cdb4e55d5c2b47b91e pkg.content-hash=gelf.unsigned:sha512t_256:65d0691cd942e008c86d8ce935d111993dbe9ab0332923cdb4e55d5c2b47b91e pkg.content-hash=file:sha512t_256:ebe0d9ab35d4c8c5ef921cc74fa0377fda95f3d1fda186af9e3be765b0dc5675 pkg.content-hash=gzip:sha512t_256:c32c01f2ce2a2abd3a451316b57e555711c04335d23185eb966d08f49acdbdbc pkg.csize=16375 pkg.size=42216 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 280b5d787f45d2b7f7dc6744a019bd3cdecbfe19 chash=31b53fcc2902b61b14dc369a639eb47b66b0f907 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/mxfe.4d pkg.content-hash=file:sha512t_256:165d3bc69c0ec58d455cd1eb8b8b10b37df523914a7d4e0c1d29832e3f06960c pkg.content-hash=gzip:sha512t_256:c097ec9ae2772b30f0d706a493bfa541a3ff788b71ea871aa2ddabfb7b7bbcab pkg.csize=1198 pkg.size=2240 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci10d9,512 alias=pci10d9,531 alias=pci11ad,c115 alias=pci11fc,9881 clone_perms="mxfe 0666 root sys" name=mxfe perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Macronix Fast Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="Macronix Fast Ethernet Driver" pkg=SUNWmxfe vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 47a755a00f8cbded467aa562083f4a42de70003f chash=de92144faa806df1c7ee785b749ae91fa85a62ee license=usr/src/uts/common/io/mxfe/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:8682d6fc6aad4982cde7aac089412f176aaaa2d8920360e43e9c741ad2240938 pkg.content-hash=gzip:sha512t_256:68a5ae5b225f2d39ef5af4485f428177abcc57428f9903fe7dd4e69455372518 pkg.csize=820 pkg.size=1517
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

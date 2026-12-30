@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/lsimega@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="LSI Hardware RAID HBA Driver"
+set name=pkg.description value="LSI Hardware RAID HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 1cba2cf48872d25ab5f2c722b8d0b252420ddc1c chash=9ba1f0de9b95c4d55f57b9afb9903535178070b6 elfarch=i386 elfbits=64 elfhash=9835ffd7fbc9e9b666daf4083c75b237365a2ea4 group=sys mode=0755 owner=root path=kernel/drv/amd64/lsimega pkg.content-hash=gelf:sha512t_256:756c681b9dcd7eb267d0f1b46521384166676993520d2ad3f269760a8e77d49d pkg.content-hash=gelf.unsigned:sha512t_256:756c681b9dcd7eb267d0f1b46521384166676993520d2ad3f269760a8e77d49d pkg.content-hash=file:sha512t_256:e1dc458881b72fae3515ebed2c99c272c71e8e5dcf0b8e8693145a05423722d5 pkg.content-hash=gzip:sha512t_256:a03814fe2651be8c0aefd08461701c2ea8eb6f746e0c1e907ae4ed6f97483c60 pkg.csize=21949 pkg.size=78416 reboot-needed=true variant.opensolaris.zone=global
+file 961a1e282d9f69e9f2cbd484c9f80d9794bf5b36 chash=20a592820ebd829bf5123f1099960ab18a9ac0c9 group=sys mode=0644 owner=root path=kernel/drv/lsimega.conf pkg.content-hash=file:sha512t_256:88fde054f63db7ef138e77c1d48c8d10ba0580c13bb51b7322ee40b9343a64d1 pkg.content-hash=gzip:sha512t_256:86dcb9489b267e2f655bf2fefcf93d2aeae54b7c72738486b7182dc0891764e3 pkg.csize=604 pkg.size=5934 variant.opensolaris.zone=global
+driver alias=pci1000,407 alias=pci1000,407.1000.532 alias=pci1000,408 alias=pci1000,408.1000.2 alias=pci1000,409 alias=pci1000,1960 alias=pci1028,13 class=scsi name=lsimega
+legacy arch=i386 category=system desc="LSI Hardware RAID HBA Driver" hotline="Please contact your local service provider" name="LSI Hardware RAID HBA Driver" pkg=SUNWlsimega vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

@@ -1,0 +1,45 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-files@1.12.0,5.11-2026.1.0.0:20261228T074525Z
+set name=pkg.summary value="COSMIC file manager"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-files
+set name=info.source-url value=https://github.com/pop-os/cosmic-files.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0 pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=bin mode=0755 owner=root path=usr/share/thumbnailers
+dir group=bin mode=0755 owner=root path=usr/share/metainfo
+dir group=other mode=0755 owner=root path=usr/share/icons
+file 90089c2b1ebe9a2d258438054a5b08387402fe04 chash=5644c9f7b3dda9a8b57a6caa02316a6351b45d06 group=bin mode=0644 owner=root path=usr/share/applications/com.system76.CosmicFiles.desktop pkg.content-hash=file:sha512t_256:a0c00405959d35932ad6ac8a0fb1aad8878ed61c95324d3908d781895eda9455 pkg.content-hash=gzip:sha512t_256:f788dda8b3840b31b93351b3803ffc6895ccf508974cc1f53262f5bf5b01e308 pkg.csize=2515 pkg.size=5616
+file 16fb15c42dda218916280976bb3ab3acfcbc6199 chash=8a6ee394b53926aff790278661722d35e698b1b4 group=bin mode=0644 owner=root path=usr/share/thumbnailers/com.system76.CosmicFiles.thumbnailer pkg.content-hash=file:sha512t_256:53aa5c0e0a4f749cd49510a3d815975a11fb7ca889e77b93722d12f8dd867b3f pkg.content-hash=gzip:sha512t_256:a1632ae32c70405e0daed52dc62f9067ebf4454494a05b4e62a57a7e0b93390c pkg.csize=143 pkg.size=180
+file cccb9db27502669038ce77ff8cf20c7049ca69c4 chash=1a3578361b77acaf997397e6494a5022399fef21 group=bin mode=0644 owner=root path=usr/share/metainfo/com.system76.CosmicFiles.metainfo.xml pkg.content-hash=file:sha512t_256:266a10166710fa871f8aaf9a7e44dbf25127865ca7e40c4d50bd11702e3d978a pkg.content-hash=gzip:sha512t_256:72cfedb91e3779a45cfa94437298b2fd4b0c4b8e612795969cfbf6ccd8f808af pkg.csize=3127 pkg.size=12868
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128/apps
+file 1168e4a9c32d85e336cd7e3c9aaa017c5770976c chash=9a8e43701fe36b4733de6b6f16519e475b28b827 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/128x128/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:a4c8ccd1e364f4bc8108ba483386944f112a6b461e8ea680acd17608ff2e6d3c pkg.content-hash=gzip:sha512t_256:6a8fa50c62711a463c5f6f4dc6ca582b7ab876ebcb33d2e3e734559df619b49c pkg.csize=437 pkg.size=784
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48/apps
+file 3ab25cacb095d0720bd72c867555a856270498e1 chash=8b27d37faf0d77f4e1c393ada5b7e0d656b4059a group=bin mode=0644 owner=root path=usr/share/icons/hicolor/48x48/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:0483cd2b39b788092db400591be18e2406d2be40fb6ee5ddd240243cf653b103 pkg.content-hash=gzip:sha512t_256:b3aab4e7dd2b0a3ec66a8ccf02caa6a0a06413ac79a1b28865835df198190d1d pkg.csize=427 pkg.size=750
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64/apps
+file 85644be1f79a5caa53a77de09eefa498bda1f970 chash=a3c3d03dff902eeaea7f88cf5078b600dcf50dac group=bin mode=0644 owner=root path=usr/share/icons/hicolor/64x64/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:acd83e69425bdd2bed59f11c76c80d754884e70fdd08c5a07216338905b171e3 pkg.content-hash=gzip:sha512t_256:9eb2e58ef39905cb356d227d9aa9162b7a690e96c42362ff90ca222e4ac53664 pkg.csize=426 pkg.size=754
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24/apps
+file 48f73ea1bbae912ba65746be66ff84be6ade3411 chash=2219cea62fe020f71087d69f88d7bac75f899681 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/24x24/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:f95b4933607d73dd89ec1797b7cd1f7a6ce44e4947903b65182afd2aac481b76 pkg.content-hash=gzip:sha512t_256:4a3cea51191c45a40632f4e4564c60e44da5bcfb0bc58139e3ae9c14658246c4 pkg.csize=425 pkg.size=780
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16/apps
+file ee0adb31db385808889abaa5427d1086e760ee7e chash=fc0f31389f73e2fe73df687c4cacea23e24ff8fc group=bin mode=0644 owner=root path=usr/share/icons/hicolor/16x16/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:afd9316bf9080804eb7f2a813c9104ae61bb02e3081aab7e378b3c9a6747ebfb pkg.content-hash=gzip:sha512t_256:be9295efeb5bb4322bbe49a9ec32c4227b66d9a36245ff7a008953dc69350fb0 pkg.csize=416 pkg.size=758
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32/apps
+file 17317f0077c8ead06a65c77a1b3b9c7ab47076d2 chash=cf83e5c23f2eee262809676ed65921bf7be4f74a group=bin mode=0644 owner=root path=usr/share/icons/hicolor/32x32/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:478120709f61655fbcc5f07a0f6adbb86a8f9891ef493863e32687c37891df35 pkg.content-hash=gzip:sha512t_256:4aad80b83aa190b4e29d04b932c91e14358729b6153109dcfc30dc6a06e914c8 pkg.csize=420 pkg.size=731
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256/apps
+file 5f6496b136b8001b4e17c03655e1cb5530371084 chash=3fa3636d75b242fe9d6e3bedec1e8fa3cbcbd32e group=bin mode=0644 owner=root path=usr/share/icons/hicolor/256x256/apps/com.system76.CosmicFiles.svg pkg.content-hash=file:sha512t_256:fe7df24c4988ee904f31a42b62dcace52f9c7553263d412d283d10c54c45bc96 pkg.content-hash=gzip:sha512t_256:7a19da9cb1b6cbb94b0bdd6282703aa38a09c01cb2404ff5f90457d59f199aa6 pkg.csize=438 pkg.size=783
+file 0b11a8d05075a3544d97c6f5042ad9e762c6a5b0 chash=73aeac84836c3b85112612959cd10a9f3511d229 elfarch=i386 elfbits=64 elfhash=b3adaec6574c5338f6f079543b8a1fd45530fca4 group=bin mode=0755 owner=root path=usr/bin/cosmic-files-applet pkg.content-hash=gelf:sha512t_256:66a64428372e12b5775e66cc35ce8be4b5f9136f3e347523c11ba057829fb955 pkg.content-hash=gelf.unsigned:sha512t_256:66a64428372e12b5775e66cc35ce8be4b5f9136f3e347523c11ba057829fb955 pkg.content-hash=file:sha512t_256:576b604c9f4c40ac9cbe20ffb3b8180f9e7188cf8eb2300a95c5eaf8c7a2d85e pkg.content-hash=gzip:sha512t_256:10ab1c8f361a8173974b4d02ef82f7b4c9bb1b4233abfba7d33182cbf73289b1 pkg.csize=42224234 pkg.size=139369200
+file ff1c4551c8c52a3b221b744dc966d150b9e5a95d chash=bd586be44c61444dd0467e0d13568ef052505d52 elfarch=i386 elfbits=64 elfhash=577655dbee781ddcf34184d4c17b5e0ac9ba4a26 group=bin mode=0755 owner=root path=usr/bin/cosmic-files pkg.content-hash=gelf:sha512t_256:f94a8161e975e60479c05e7d8dc7955793e2515bb2a42b10545499ede9e5856c pkg.content-hash=gelf.unsigned:sha512t_256:f94a8161e975e60479c05e7d8dc7955793e2515bb2a42b10545499ede9e5856c pkg.content-hash=file:sha512t_256:030cea27b6529f8f3165053fc7cc505eb8b47883ab0610abe7a2ad656422ba04 pkg.content-hash=gzip:sha512t_256:9aa3fdf26c9daf6acdb0d654c7c7def5250213e62e298380aee6bcc966b97c4d pkg.csize=43478558 pkg.size=142759192
+file 55a8455d3be18707d9cdcb56a964badb4bd0b887 chash=4547557d6d9a6cd157d50fad7600530e2093e11c elfarch=i386 elfbits=64 elfhash=ec22fea9c7a7e5d0f22f93e9035e779105bb7f9d group=bin mode=0755 owner=root path=usr/bin/cosmic-files-thumbnailer pkg.content-hash=gelf:sha512t_256:6c5684999f04e7d75fadb1f90dddf0ebb3b64aa2007f7bccf5e6590624ea86c5 pkg.content-hash=gelf.unsigned:sha512t_256:6c5684999f04e7d75fadb1f90dddf0ebb3b64aa2007f7bccf5e6590624ea86c5 pkg.content-hash=file:sha512t_256:6d124616543107b723366249449a2ee6fad8509966c61dc6404013db31408406 pkg.content-hash=gzip:sha512t_256:bb19a84694f7f7082b175b11835f7f3287a5a8393864b323f39131ed33398501 pkg.csize=6052020 pkg.size=20516760
+depend fmri=pkg:/library/glib2@2.86.5-2026.0.0.0 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

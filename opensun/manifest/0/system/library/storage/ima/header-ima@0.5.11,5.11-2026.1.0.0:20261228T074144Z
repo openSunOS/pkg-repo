@@ -1,0 +1,27 @@
+set name=pkg.fmri value=pkg://opensun/system/library/storage/ima/header-ima@0.5.11,5.11-2026.1.0.0:20261228T074144Z
+set name=pkg.summary value="Solaris IMA Common Library"
+set name=pkg.description value="SNIA iSCSI Managment API common library for iSCSI adapters"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+file 490507fadee7e1d6d827e5cb0cd2c3c23a9cb66a chash=864ae8af6adc0077c6d054f3c021a472270b2b93 group=bin mode=0644 original_name=SUNWimac:etc/ima.conf owner=root path=etc/ima.conf pkg.content-hash=file:sha512t_256:0b5ef6cee0e10efbebe1a18c83b6d9dc5594d2bbcc8ba253c3051d0a5daafab0 pkg.content-hash=gzip:sha512t_256:1897abfe55609659a6bed198ec4289dd1c644614a05ecb1141a53f71a466be03 pkg.csize=657 pkg.size=1193 preserve=true
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file b797b6da8c0a94f89721ed97a0eaa373944930ab chash=0e34d457af1927281008e4587fb077fcdcb64175 group=bin mode=0644 owner=root path=usr/include/ima.h pkg.content-hash=file:sha512t_256:f5371ea1db583c10f0aebbf9fc56b40f1cd738580fde2a847bc684405c8be086 pkg.content-hash=gzip:sha512t_256:9b61ae6f36a8d445d52133ce29495b57b96230351636f7ed9b83fc65209b22fa pkg.csize=12633 pkg.size=72787
+file 3a8dfad6277c20288975cd46f435ac6288a4128c chash=3e81f0dee82c881c33788c723992f0f919a7848d group=bin mode=0644 owner=root path=usr/include/libsun_ima.h pkg.content-hash=file:sha512t_256:06d1e1ee7399384e17ca00b26f418f6d886b94ae8ccddb7ea7ed5f05e4232370 pkg.content-hash=gzip:sha512t_256:aff1820f2c78d6fd3b9e9bd0019d62922032d1c86ff893c546cfe62fac79cd8e pkg.csize=841 pkg.size=1629
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libima.so target=libima.so.1
+file a2121fece8b36031527eb90068566a6554fdb5fe chash=bc689db558c3305d4c2776ddc9004308679f92a3 elfarch=i386 elfbits=64 elfhash=2023dcb3138979824a1fcb9522c271a76af5a3b2 group=bin mode=0755 owner=root path=usr/lib/amd64/libima.so.1 pkg.content-hash=gelf:sha512t_256:5ca3d190af336c0c275c8a05d2dc2497c63692942fe74b00228fd5564c148399 pkg.content-hash=gelf.unsigned:sha512t_256:5ca3d190af336c0c275c8a05d2dc2497c63692942fe74b00228fd5564c148399 pkg.content-hash=file:sha512t_256:483e5de1e927f8d51509e1dd1833aad222e3616b1a0a76cb64bbe7a05daf1fa3 pkg.content-hash=gzip:sha512t_256:7eff6a043d373f53166e22593a1144ed4348f2329ae6377418122b931a5fe530 pkg.csize=34603 pkg.size=112184
+link path=usr/lib/libima.so target=libima.so.1
+file 3584395a629fe2e33bfdcf6b3027c5756f521574 chash=8ad7d7c39f2f348e08cf32dd7927e9601a737d33 elfarch=i386 elfbits=32 elfhash=e9232aca7eeb9c42f7b15c938e4f81fb93bf05e9 group=bin mode=0755 owner=root path=usr/lib/libima.so.1 pkg.content-hash=gelf:sha512t_256:58701d2814f3f84c9bed337287403567c71d92c106ebf11b1856162c18f48f3a pkg.content-hash=gelf.unsigned:sha512t_256:58701d2814f3f84c9bed337287403567c71d92c106ebf11b1856162c18f48f3a pkg.content-hash=file:sha512t_256:8445af9ae059c260c39ebbd6ba70a3a58715bbfafa114c47ae0753e018af3952 pkg.content-hash=gzip:sha512t_256:84deabbdb2fafb1c3b2c59111982743d6d8140bb3131ecbdf6749a044d45ea07 pkg.csize=27449 pkg.size=92564
+legacy arch=i386 category=system desc="SNIA iSCSI Managment API common library for iSCSI adapters" hotline="Please contact your local service provider" name="Solaris IMA Common Library" pkg=SUNWimac vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="SNIA iSCSI Managment API common library for iSCSI adapters (Root)" hotline="Please contact your local service provider" name="Solaris IMA Common Library (Root)" pkg=SUNWimacr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license c371f1c0c6e5a5f59ff3d4c8ed567f2001498384 chash=8b3aa0262523758edabfb3eaf37c50f33111c489 license=usr/src/lib/libima/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:cf5b0b88527e32a392d4762074eba0b645fee409c6239dc644a498ae0380d8b4 pkg.content-hash=gzip:sha512t_256:5c4d5e973be1acaf3d8fd92042c88395b11b76ab34b71be8116d41d36c6af392 pkg.csize=7778 pkg.size=23959
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=system/library/storage/ima type=require

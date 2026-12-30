@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/myri10ge@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Myricom 10Gb NIC Driver"
+set name=pkg.description value="Myricom 10 Gigabit Ethernet Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 9b13846a3ba4cea78de0e428dc3f737e78aa1f93 chash=9bb5a927d78fe718e4a831a63a5b5b575884e9b2 elfarch=i386 elfbits=64 elfhash=d8b0562a4e99e636a27354bf23e9d818e0e19356 group=sys mode=0755 owner=root path=kernel/drv/amd64/myri10ge pkg.content-hash=gelf:sha512t_256:6d1948409285996e2f0a82a671a181d543e97e1d7e4f427bb4b5b4097d771a42 pkg.content-hash=gelf.unsigned:sha512t_256:6d1948409285996e2f0a82a671a181d543e97e1d7e4f427bb4b5b4097d771a42 pkg.content-hash=file:sha512t_256:aeb4ab21e066d164273cd383b6a1bf6393045de3e9608d96e2650091207a8681 pkg.content-hash=gzip:sha512t_256:9fa737f265a6da28e1d2674b931a6966c9db4eec3e0d910a96de2941bae8d42c pkg.csize=342348 pkg.size=409240 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 725771e75ab5c41d39363d4b6d7d65a98f6139e6 chash=267067f4950f58a07b156afb282215a4db787552 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/myri10ge.4d pkg.content-hash=file:sha512t_256:0526e6c4442d2f03213648e96d028d94256af0eb70339315093195a0bd2b3341 pkg.content-hash=gzip:sha512t_256:c920f90ac01be349b5cf6955ed6c16b0c29fce0ceb99291483462d29c8fe4ad2 pkg.csize=1999 pkg.size=4551 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci14c1,8 alias=pci14c1,9 alias=pciex14c1,8 alias=pciex14c1,9 clone_perms="myri10ge 0666 root sys" name=myri10ge perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Myricom 10 Gigabit Ethernet Adapter Driver" hotline="Please contact your local service provider" name="Myricom 10Gb NIC Driver" pkg=SUNWmyri10ge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 5bae3160320a36923b60988d7be6431cd4bacb89 chash=b44dbea3766d9e8ee72cecba745600038146ed1a license=usr/src/uts/common/io/myri10ge/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:7a691f377f28f90e3481ccf1a04645379479f39a11db0336745dd92d1c5bc772 pkg.content-hash=gzip:sha512t_256:945178a9493b249910b09e3db17f0c2665b59d7a33cf0e853af04c9a96c4d04c pkg.csize=111 pkg.size=102
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,36 @@
+set name=pkg.fmri value=pkg://opensun/network/iscsi/iser@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Sun iSCSI Data Mover"
+set name=pkg.description value="Sun iSCSI Data Mover"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 6e0ce9929c0b516bb551445f6bf4aa77cc7bd5de chash=18f3b177b4c12f2f386ca1d0d07b14eef16134d6 elfarch=i386 elfbits=64 elfhash=47c93e68926499af5957973aba306cc6c2327fff group=sys mode=0755 owner=root path=kernel/drv/amd64/iser pkg.content-hash=gelf:sha512t_256:82f51800c13ea3fd86bce2cf90231e82e29e863a08333f51f877f17ee4475cb3 pkg.content-hash=gelf.unsigned:sha512t_256:82f51800c13ea3fd86bce2cf90231e82e29e863a08333f51f877f17ee4475cb3 pkg.content-hash=file:sha512t_256:14eab489112db8c98c7630c6fda9bdfbb8392a7e6cdb25b7c3fb0f0c6c4ba5f9 pkg.content-hash=gzip:sha512t_256:a97876cc53cc1ddd9a7d67fef08cdb2d4afe1c448a81e9777349eff874d29ce7 pkg.csize=41121 pkg.size=98312 reboot-needed=true variant.opensolaris.zone=global
+file 20d9cadcf24777d65d52357fa59389112b908ff8 chash=59fc3838cba32daa7b37fb5494bd055fd2445b48 group=sys mode=0644 owner=root path=kernel/drv/iser.conf pkg.content-hash=file:sha512t_256:16b9616dcb3b5fc4ed59b6d626fba9227f08420739781d1d1427c10ce54a777d pkg.content-hash=gzip:sha512t_256:ac3aecd68f598cef82bde6f0e84b7a58b7190a4e006fff9d2b279008f956c2a9 pkg.csize=549 pkg.size=943 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb/amd64 variant.opensolaris.zone=global
+file 7b41a9a8137297218fba9bd529c665214e49a25e chash=1931bc154a1969ec3944287fcc090117665a77d3 elfarch=i386 elfbits=64 elfhash=9d4a00197d9b324c060b89a3b5ea1cb27486a3ac group=sys mode=0555 owner=root path=kernel/kmdb/amd64/idm pkg.content-hash=gelf:sha512t_256:dfc5b02db052ef3fe0086381aea4fe8559ccb97c51634586ff7f20de2b0ec55e pkg.content-hash=gelf.unsigned:sha512t_256:dfc5b02db052ef3fe0086381aea4fe8559ccb97c51634586ff7f20de2b0ec55e pkg.content-hash=file:sha512t_256:9210e4b6657ed9346049e68e8d4c8bf684a70009f89e0f7969e1306133e4d28a pkg.content-hash=gzip:sha512t_256:f3b94ffbcd6b5e9c80e3debec4e78583a62fa4889bcf800dea64fe0639af9f75 pkg.csize=83793 pkg.size=143856 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file c506b60ca8d01f0fdf5f1e4e3e631d7860461e0c chash=e7e68097487ad4cd034a0b17276d5185f8a974ff elfarch=i386 elfbits=64 elfhash=9586ea2c038fb4398063ddcda5cc1aef3e924e7a group=sys mode=0755 owner=root path=kernel/misc/amd64/idm pkg.content-hash=gelf:sha512t_256:2a9b83365bb6a599eb40d99908b86d2329bf175d3b8b1d9730ca025576e961da pkg.content-hash=gelf.unsigned:sha512t_256:2a9b83365bb6a599eb40d99908b86d2329bf175d3b8b1d9730ca025576e961da pkg.content-hash=file:sha512t_256:2e999a04e0bed2c748cc0d6bc9c10b1764c0a8c6de0f05c8d5febb87fa720a52 pkg.content-hash=gzip:sha512t_256:a4ade6d8e5efd750cbc98f1375d57fc05aac59206e451dfcb6f6033a56dfff9b pkg.csize=47189 pkg.size=130880 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/lib/mdb
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm/amd64
+file 2e9b12742408228d04161761340e46331f0212ca chash=6d203ceb9523cf8aa7c8d64d0e1b0506777e9ded elfarch=i386 elfbits=64 elfhash=301c131782cc598e3228d12117d12d08bc264804 group=sys mode=0555 owner=root path=usr/lib/mdb/kvm/amd64/idm.so pkg.content-hash=gelf:sha512t_256:92eb0e27e1c65de0dbce75c8ade64e263f7113ddb2b2ea2493d147c623b813a1 pkg.content-hash=gelf.unsigned:sha512t_256:92eb0e27e1c65de0dbce75c8ade64e263f7113ddb2b2ea2493d147c623b813a1 pkg.content-hash=file:sha512t_256:7aab01696ee7b694594d3ff41e66f251846ae5edfc23e3ff5f6500fc6b2025af pkg.content-hash=gzip:sha512t_256:7efc48fca1e477d0cdfacf0fb8da539b750b7d26ccd0ee00dd354edbe6ce6435 pkg.csize=90646 pkg.size=230288
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ade45c30ca75cccc215fe50a99f5049d9365f7ff chash=69eb5f284296592768d9a290bcbd3198dcd324cf facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/iser.4d pkg.content-hash=file:sha512t_256:df7cb0dc38327c6840f0b66ca81e7743bee13e6fad64f1a6ed6dcdb97583b837 pkg.content-hash=gzip:sha512t_256:0a2f0d65178398eda14b54824f7b3b11596606ab092bfe65d0283bd4c3091a5b pkg.csize=1126 pkg.size=2242 restart_fmri=svc:/system/update-man-index:default
+driver name=iser perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Sun iSCSI Data Mover (Root)" hotline="Please contact your local service provider" name="Sun iSCSI Data Mover (Root)" pkg=SUNWiscsidmr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Sun iSCSI Data Mover (Usr)" hotline="Please contact your local service provider" name="Sun iSCSI Data Mover (Usr)" pkg=SUNWiscsidmu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

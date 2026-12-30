@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/serial/usbsacm@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="CDC ACM USB-to-serial driver"
+set name=pkg.description value="CDC ACM USB-to-serial driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 5af2f2fa516b5ede6ff9c5a7063e04f0c32dfe94 chash=a3b29235e245a1c69b7e4afc7b715b19fd70b432 elfarch=i386 elfbits=64 elfhash=94d45e4b8a7d987b3296cbf756c4b00d9fee9f4b group=sys mode=0755 owner=root path=kernel/drv/amd64/usbsacm pkg.content-hash=gelf:sha512t_256:e5c4d9e5e62f87b7f4e39bf543a9cdc1147e6c35f25ad3c201d6efb761944c12 pkg.content-hash=gelf.unsigned:sha512t_256:e5c4d9e5e62f87b7f4e39bf543a9cdc1147e6c35f25ad3c201d6efb761944c12 pkg.content-hash=file:sha512t_256:ece0400841d3a63b30a5eaf14bb5ae9d0d2665f92114c83a3e3ec527b6a49671 pkg.content-hash=gzip:sha512t_256:6a8ada9d49aae2444fef837cd0dc3c34a3e81563f8771a82e6294083fb85d6bd pkg.csize=15030 pkg.size=39096 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file e48ff218375fe86a022af4e89a2d612df0257cc2 chash=28db021318375a822db6c10b261fbc2545fa190c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/usbsacm.4d pkg.content-hash=file:sha512t_256:b17c6f736edf26419dcc009aaf59ecf7dfcd3e3bde1cc99ab3ef6b6219f1bef0 pkg.content-hash=gzip:sha512t_256:486d24f225ba6ff799f258d3aa7f1415ec098c72930656e625a8da2c4be159ae pkg.csize=3168 pkg.size=7607 restart_fmri=svc:/system/update-man-index:default
+driver alias=usbc88,17da alias=usb1410,1110 alias=usb,class2.2.0 alias=usbif,class2.2 name=usbsacm perms="* 0666 root sys"
+legacy arch=i386 category=system desc="CDC ACM USB-to-serial driver" hotline="Please contact your local service provider" name="CDC ACM USB-to-serial driver" pkg=SUNWuacm vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/serial/usbser@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

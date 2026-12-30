@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/bnx@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Broadcom NetXtreme II Gigabit Ethernet Adapter Driver"
+set name=pkg.description value="Broadcom NetXtreme II Gigabit Ethernet PCI-X/PCIE Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 457b905aa1bbd3528a6026ff2f3074bc414eeb34 chash=0b527c6f61dd83886e93c5295e20a60396ffcda9 elfarch=i386 elfbits=64 elfhash=6e0cae8120f43c6b44605909bbcf75635458207b group=sys mode=0755 owner=root path=kernel/drv/amd64/bnx pkg.content-hash=gelf:sha512t_256:3f7acbf9b8441811ce742228de5df75c08f864b0d99291199852adb41f3147d5 pkg.content-hash=gelf.unsigned:sha512t_256:3f7acbf9b8441811ce742228de5df75c08f864b0d99291199852adb41f3147d5 pkg.content-hash=file:sha512t_256:8173fd07f4d242abd262c88cf23548d8f5ee2b8f3724662fe7a208e8ee06cb63 pkg.content-hash=gzip:sha512t_256:6dd5ee3183806663fa0021879aea5c2846f9e1a7532c16f3ac128c404941cf7e pkg.csize=230348 pkg.size=501392 reboot-needed=true variant.opensolaris.zone=global
+file 84309b031b9cb0de7c8ab792572de73e85d0e2b4 chash=fededc4c8e4f19f8c53c7d5f5f49a614f9f9599f group=sys mode=0644 original_name=BRCMbnx:kernel/drv/bnx.conf owner=root path=kernel/drv/bnx.conf pkg.content-hash=file:sha512t_256:c042b6acc92e391fc7224d08d3afe6424447f22fd609453c4bb43a8eef275eb2 pkg.content-hash=gzip:sha512t_256:42f815513f76937606b984d0127b0cca70d3c0ae7440e24948a892506419cabe pkg.csize=347 pkg.size=529 preserve=renamenew variant.opensolaris.zone=global
+driver alias=pci14e4,1639 alias=pci14e4,163a alias=pci14e4,163b alias=pci14e4,163c alias=pci14e4,164a alias=pci14e4,164c alias=pci14e4,16aa alias=pci14e4,16ac name=bnx perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Broadcom NetXtreme II Gigabit Ethernet PCI-X/PCIE Adapter Driver" hotline="Please contact your local service provider" name="Broadcom NetXtreme II Gigabit Ethernet Adapter Driver" pkg=BRCMbnx vendor="Broadcom Corporation, Inc." version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

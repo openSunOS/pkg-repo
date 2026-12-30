@@ -1,0 +1,25 @@
+set name=pkg.fmri value=pkg://opensun/system/zones/internal@0.5.11,5.11-2026.1.0.0:20261228T074152Z
+set name=pkg.summary value="Solaris Zones Internal Files"
+set name=pkg.description value="Solaris Zones internal files"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 6cd0e46f27826f0f6655600afe710c7f7c3309c7 chash=4f48e74f6601c5319810d7c32f575af655c983a4 group=bin mode=0644 owner=root path=usr/include/libbrand.h pkg.content-hash=file:sha512t_256:d5969a7dcdfde7c1aedea65f22a19bde57329a83029655d317b77591b837ad77 pkg.content-hash=gzip:sha512t_256:84ab0f7fe7d8455448c74b9a6b668fc1d06bf90f4dc5e187cdea16170b39373c pkg.csize=1113 pkg.size=4922
+file 2fd716727afed4d6a7321597885c39b8bafe9103 chash=f929fa84ac144d6191071415c7813bcd5553f68a group=bin mode=0644 owner=root path=usr/include/libuutil.h pkg.content-hash=file:sha512t_256:fe5577e69fb4c8abafc64b40a9f58445aff32f339ee79a7db582310313301bed pkg.content-hash=gzip:sha512t_256:828676ce3ab7424f76d1d3f5d2a6f1ccd3ad5102d2f1970955d8c9bb7d125357 pkg.csize=3107 pkg.size=10366
+file 61c1805715be7793f912a729fc7e64ecc3965b98 chash=bc2a099c35d5c55686c47c23d73576f649f87140 group=bin mode=0644 owner=root path=usr/include/libzonecfg.h pkg.content-hash=file:sha512t_256:7f5e65f8635bc59c9637d2d53e6ec937f36441a2660973d95bf07f456da3d505 pkg.content-hash=gzip:sha512t_256:c308da3594495c2ee432d9fad97d2cd85e9362c94e7de1445010738ed5b0da40 pkg.csize=5593 pkg.size=22865
+file 45cb27f00b92646b36b28acc952ae656020133e7 chash=18217c2fb70866fec3ad4692964015aeb85d8851 group=bin mode=0644 owner=root path=usr/include/zonestat_impl.h pkg.content-hash=file:sha512t_256:8bc0617d57db4ff394f049ba498bf57bbe0f41e80f5207daaa1b80105372afbe pkg.content-hash=gzip:sha512t_256:88d93cbd6868eeb94c250631773b7cb66c6474aef21f5c5bc4360fcf7784c971 pkg.csize=1878 pkg.size=6004
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libbrand.so target=./libbrand.so.1
+link path=usr/lib/amd64/libzonecfg.so target=./libzonecfg.so.1
+link path=usr/lib/amd64/libzonestat.so target=./libzonestat.so.1
+link path=usr/lib/libbrand.so target=./libbrand.so.1
+link path=usr/lib/libzonecfg.so target=./libzonecfg.so.1
+link path=usr/lib/libzonestat.so target=./libzonestat.so.1
+legacy arch=i386 category=system desc="Solaris Zones internal files" hotline="Please contact your local service provider" name="Solaris Zones Internal Files" pkg=SUNWzoneint vendor=Illumos version=11.11,REV=2009.10.13
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

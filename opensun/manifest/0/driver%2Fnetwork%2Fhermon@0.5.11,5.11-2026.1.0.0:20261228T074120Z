@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/hermon@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Sun IB Hermon HCA driver"
+set name=pkg.description value="Hermon HCA driver"
+set name=info.classification value="org.opensolaris.category.2008:Drivers/Other Peripherals"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file aa01dfa255b6dfbe21955316f672ad69a74c63d8 chash=c3d8c08bbb1405f4e23c378713a62fdc749fe65b elfarch=i386 elfbits=64 elfhash=893530f438dfc399242887be8e4c6a520ef08ba8 group=sys mode=0755 owner=root path=kernel/drv/amd64/hermon pkg.content-hash=gelf:sha512t_256:01d0cbc4f1d121bdfb81ab98bf597ada8ee7b1a116fe5a18ee2b14a8f7d4e5ef pkg.content-hash=gelf.unsigned:sha512t_256:01d0cbc4f1d121bdfb81ab98bf597ada8ee7b1a116fe5a18ee2b14a8f7d4e5ef pkg.content-hash=file:sha512t_256:c38d3f5e56273fbdfd3eadc6b6ba347106f418c5a22355ca32141975c1d8477a pkg.content-hash=gzip:sha512t_256:0907bc741b8329781f20fb4556a97acc8f953969c7944fff7563f35b0007ea7b pkg.csize=164832 pkg.size=426672 reboot-needed=true variant.opensolaris.zone=global
+file 41a900bc912069810ed1877901794337a810dda4 chash=cc623ca4ad37064057f790a30da5d72964caa328 group=sys mode=0644 owner=root path=kernel/drv/hermon.conf pkg.content-hash=file:sha512t_256:7eceb50de80313a427937381311a72db23f023825a08eb187dd2498e57f27e53 pkg.content-hash=gzip:sha512t_256:52ce677cf9988aacb5a975aa63d30fac1d80de55fc0d22d4fadea2b42844a154 pkg.csize=595 pkg.size=1044 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 43eb08d8158b511f385c832bfa6d78f3b1e6f9ef chash=eb3fed6d733c4b6b0002ef640989ac948f219ff7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/hermon.4d pkg.content-hash=file:sha512t_256:b06be09c7908ecec731b4ff09517bd771fe7cf7c1a992a1091aa97f94adaff78 pkg.content-hash=gzip:sha512t_256:aa5a2e07883921365b7c4356569383819548b222bc05b1b2a9427d2494043a71 pkg.csize=1758 pkg.size=4104 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex15b3,6340 alias=pciex15b3,634a alias=pciex15b3,6732 alias=pciex15b3,673c alias=pciex15b3,6746 name=hermon perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Hermon HCA driver" hotline="Please contact your local service provider" name="Sun IB Hermon HCA driver" pkg=SUNWhermon vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

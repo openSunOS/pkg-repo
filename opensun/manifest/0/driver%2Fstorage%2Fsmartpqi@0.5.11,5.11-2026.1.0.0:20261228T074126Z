@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/smartpqi@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="Microsemi SmartPQI"
+set name=pkg.description value="Microsemi SmartPQI"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file fc01e8bf2866dcd0663b679e4ab7413fb97d28b6 chash=355b39694a3a4c4617958bcbe97c356f201ea65c elfarch=i386 elfbits=64 elfhash=d2fa22ded2367d7eb01306de47a0f7d9838c7ad8 group=sys mode=0755 owner=root path=kernel/drv/amd64/smartpqi pkg.content-hash=gelf:sha512t_256:7eefd201dcbaa26b99fdb8b922f703f47820bc857c994b200c950601aaf3b858 pkg.content-hash=gelf.unsigned:sha512t_256:7eefd201dcbaa26b99fdb8b922f703f47820bc857c994b200c950601aaf3b858 pkg.content-hash=file:sha512t_256:b20f7e6d30ddfbd0756a6dbdd3d1152db42b831630254ffd19afe0d9853fa7fd pkg.content-hash=gzip:sha512t_256:0c111397c79906a34583b651bb9a91203356f0db9d573afd1733af0de97e9dfd pkg.csize=38428 pkg.size=103224 reboot-needed=true variant.opensolaris.zone=global
+file 4c68fa222071277322452ab02732c28667d2ec33 chash=450e36bd0f51e88b24e70c42e6db08abea458e71 group=sys mode=0644 owner=root path=kernel/drv/smartpqi.conf pkg.content-hash=file:sha512t_256:2d39680122b34bc879bcab205b4652597658e5070e1e767bc0923f7ca26e643a pkg.content-hash=gzip:sha512t_256:94c953bfff84d9cb49fa65946cd142056919015be10bae40c400579beb5dc8d4 pkg.csize=392 pkg.size=617 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2ff220cd4871b3b400032f95164069603f14f0ce chash=e86a0d373d3e90e1c47975545b5c530dcb85dab7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/smartpqi.4d pkg.content-hash=file:sha512t_256:4169cd29f962ecc7a7c37a938af9325a3c0690067a30a4d1135ceed80e2f8d55 pkg.content-hash=gzip:sha512t_256:e30fb8f62bf6889dbc73bb79708eb9466355886509ecd6c17e40be7f7098bd3e pkg.csize=579 pkg.size=1061 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci9005,28f alias=pciex9005,28f class=scsi-self-identifying name=smartpqi
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

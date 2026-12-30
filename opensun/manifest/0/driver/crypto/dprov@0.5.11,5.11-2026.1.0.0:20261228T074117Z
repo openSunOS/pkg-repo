@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/crypto/dprov@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Kernel Crypto Framework Test Driver"
+set name=pkg.description value="Kernel Crypto Framework Test Driver"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/crypto variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/crypto/amd64 variant.opensolaris.zone=global
+link path=kernel/crypto/amd64/dprov target=../../../kernel/drv/amd64/dprov variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file dc48c8d19b1edf0a0ade67ab0b4587d8036578d2 chash=514437f5c6466b5505046730ca42aaa1021d9245 elfarch=i386 elfbits=64 elfhash=2890096acee14fd53e29341cb4c1aa782c9a02e9 group=sys mode=0755 owner=root path=kernel/drv/amd64/dprov pkg.content-hash=gelf:sha512t_256:ebe2061bc071d077e0197f5d5aa2414e9147a155662d75534fbce0dcc34e7e3a pkg.content-hash=gelf.unsigned:sha512t_256:ebe2061bc071d077e0197f5d5aa2414e9147a155662d75534fbce0dcc34e7e3a pkg.content-hash=file:sha512t_256:184d2947fab64e68ce90c3e48ba81546ef78aa9974dfadddc0025985bfaa54d3 pkg.content-hash=gzip:sha512t_256:caf3baf77494a0406b6e38b354340b646503e28915739e17cacff13f492ebea2 pkg.csize=34626 pkg.size=97456 reboot-needed=true variant.opensolaris.zone=global
+file 06e1ceb077ae2dcb4d80c0a911648a0ce300991d chash=232fad11e21746e3c024d0277796b8f49615dd5a group=sys mode=0644 owner=root path=kernel/drv/dprov.conf pkg.content-hash=file:sha512t_256:d0cd5ae29769b64466ea35fa7eccd03165c22c4d87a62b446e1dc1a96774ad01 pkg.content-hash=gzip:sha512t_256:cf384bcd3dbc114a9a121905f3007854b3d0bb062f422dc9fbe11054c07d6f71 pkg.csize=599 pkg.size=1009 variant.opensolaris.zone=global
+legacy arch=i386 category=system desc="Kernel Crypto Framework Test Driver" hotline="Please contact your local service provider" name="Kernel Crypto Framework Test Driver" pkg=SUNWcryptoint vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

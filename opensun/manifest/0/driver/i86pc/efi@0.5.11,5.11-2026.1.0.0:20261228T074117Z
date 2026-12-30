@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/i86pc/efi@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="UEFI Runtime Services driver"
+set name=pkg.description value="UEFI Runtime Services pseudo-driver"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file af8c436b53774aa583230ea9bee5a659feecd1ca chash=ad58d765d98fe0516067465c1cc34c75af29dbae elfarch=i386 elfbits=64 elfhash=aa64c6c30f82eb20306422d48c3212ecfa938a18 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/efi pkg.content-hash=gelf:sha512t_256:fbaf740e19e69f224e4f59d335934afde3f78f6d213dbb0be8bc388478da2dc3 pkg.content-hash=gelf.unsigned:sha512t_256:fbaf740e19e69f224e4f59d335934afde3f78f6d213dbb0be8bc388478da2dc3 pkg.content-hash=file:sha512t_256:22a1899e1332c1fa334684525f2431d79bc8b822e8b95ca14bafdcc104d93acd pkg.content-hash=gzip:sha512t_256:8f6322c5cb609b9783f3611717fc06bb73f7adb304d00c8b1887c14b307a7f7a pkg.csize=19848 pkg.size=29448 reboot-needed=true variant.opensolaris.zone=global
+file 984e0cea38c95a6fdbb022ebe7dd8d8168f2b808 chash=f267927a27bfa1223e5ebb4853cd4ebaea3b773a group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/efi.conf pkg.content-hash=file:sha512t_256:087ed90e3630ecf6ed67bdfec686f2284e8b817b151fc404ff366e4b654548e3 pkg.content-hash=gzip:sha512t_256:179d2d282c57df3f83867916d7f75e322845b897b2a7a865712904d7d253ab9c pkg.csize=323 pkg.size=482 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 4616bd60646c1227bed83811634352ca2b60dd77 chash=5c2b7c19bf5282a80637a81d01c62f2d8649390a facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/efi.4d pkg.content-hash=file:sha512t_256:32cdb2834c2fcb75c7d04437cb3caaa13c3880e27692c34cbbbe6c2f83493da4 pkg.content-hash=gzip:sha512t_256:ead6ccae2a6925cecadc87a021830581d86d45cd4c013c7d424ca8bc32172706 pkg.csize=951 pkg.size=1728 restart_fmri=svc:/system/update-man-index:default
+driver devlink=type=ddi_pseudo;name=efi\t\M0 name=efi perms="* 0600 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/igb@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel 82575 1Gb PCI Express NIC Driver"
+set name=pkg.description value="Intel 82575 1Gb PCI Express NIC Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 8655c3eafaf272e5915305c48cd5a5266ffc31b6 chash=e69e5f03d38928aa0c3cce0ce33151ca6902a573 elfarch=i386 elfbits=64 elfhash=404fe84c53e5cd4292632ccb5386d1dedab51732 group=sys mode=0755 owner=root path=kernel/drv/amd64/igb pkg.content-hash=gelf:sha512t_256:c63450bd5e6e4d1e57a385610655f925205061a35ea67f70f50323eb11177a7e pkg.content-hash=gelf.unsigned:sha512t_256:c63450bd5e6e4d1e57a385610655f925205061a35ea67f70f50323eb11177a7e pkg.content-hash=file:sha512t_256:0e671a42b10523f6bbf11d9629ea49d0d9f1980d0e02f8a016670f86aec6b7fb pkg.content-hash=gzip:sha512t_256:8b3fa19a3bee8d73c69b4793fff40218fad0954cacae4e2c3ea956a33842a7ff pkg.csize=130538 pkg.size=434888 reboot-needed=true variant.opensolaris.zone=global
+file 717b3d93c0a31ad4017fbac70a5100889d8a042c chash=5146855dfbf30679f4335b4b25d98b9eddb264d9 group=sys mode=0644 original_name=SUNWigb:kernel/drv/igb.conf owner=root path=kernel/drv/igb.conf pkg.content-hash=file:sha512t_256:9c7e4c119dc103e0e766c8390f895c99a32c9c2786fe0270a78328affc50e58e pkg.content-hash=gzip:sha512t_256:82530db24fe011e69920a6a810c1c48db83f3bb2bdcd07d01de4d4ba0e7ec386 pkg.csize=1869 pkg.size=5103 preserve=renamenew variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 0be52d183e68f83bdc01107488d3904e04d56b63 chash=6f9a488e145173796565c70e5ef1d3291be70100 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/igb.4d pkg.content-hash=file:sha512t_256:e3bce81b2b6f66da78014e2ecb0261a336c05e536aba93eade8281cb1976b1ff pkg.content-hash=gzip:sha512t_256:75bed4bb21cb1f6815297181e4ddd206e639235d39d724dea5119bc73d0d7eee pkg.csize=1423 pkg.size=2967 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex8086,438 alias=pciex8086,10a7 alias=pciex8086,10a9 alias=pciex8086,10c9 alias=pciex8086,10d6 alias=pciex8086,10e6 alias=pciex8086,10e7 alias=pciex8086,10e8 alias=pciex8086,150a alias=pciex8086,150d alias=pciex8086,150e alias=pciex8086,150f alias=pciex8086,1510 alias=pciex8086,1511 alias=pciex8086,1516 alias=pciex8086,1518 alias=pciex8086,1521 alias=pciex8086,1522 alias=pciex8086,1523 alias=pciex8086,1524 alias=pciex8086,1526 alias=pciex8086,1533 alias=pciex8086,1534 alias=pciex8086,1535 alias=pciex8086,1536 alias=pciex8086,1537 alias=pciex8086,1538 alias=pciex8086,1539 alias=pciex8086,1546 alias=pciex8086,157b alias=pciex8086,157c alias=pciex8086,1f40 alias=pciex8086,1f41 alias=pciex8086,1f45 clone_perms="igb 0666 root sys" name=igb perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel 82575 1Gb PCI Express NIC Driver" hotline="Please contact your local service provider" name="Intel 82575 1Gb PCI Express NIC Driver" pkg=SUNWigb vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

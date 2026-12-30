@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rtls@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="REALTEK Fast NIC"
+set name=pkg.description value="RTL Fast NIC"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file f6ba396a66812f90dab39b0dd0e905f823340e94 chash=509eb4e35e3f075b84570ad3972fe5e5ece8360d elfarch=i386 elfbits=64 elfhash=8403421aaff1a28521de3a4e40039705d5341558 group=sys mode=0755 owner=root path=kernel/drv/amd64/rtls pkg.content-hash=gelf:sha512t_256:5a02a402ec6ab8d1bd4f307bd6710bc728345e269762251296e57ba1c8c6809d pkg.content-hash=gelf.unsigned:sha512t_256:5a02a402ec6ab8d1bd4f307bd6710bc728345e269762251296e57ba1c8c6809d pkg.content-hash=file:sha512t_256:719cbb858a2a8dcf6fc3902acd49e6f8d9698aa25cf9c4ebc9f08c2557d6d5a3 pkg.content-hash=gzip:sha512t_256:a0760adf7bdfa1ee6ddfaf0c8e3d4ea9a4b163a6adbfa680e2bc04275a7a8c36 pkg.csize=10401 pkg.size=25440 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file a30be12ca5e8647ccfa54caf254a5390f08a2da5 chash=9a3b1a270b76332737a1c1fcf89f8487819f70c3 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/rtls.4d pkg.content-hash=file:sha512t_256:59edec0fb788974d0486d54c3f09a96c2e9368b84b77c5c117fd6ad7af41c118 pkg.content-hash=gzip:sha512t_256:7fe785be39fa1f08741e8ce1e58decef1759c4be24f14c71e8c72347295166a3 pkg.csize=1175 pkg.size=2207 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci10ec,8139 alias=pci1113,1211 alias=pci1186,1300 alias=pci1186,1301 clone_perms="rtls 0666 root sys" name=rtls perms="* 0666 root sys"
+legacy arch=i386 category=system desc="RTL Fast NIC" hotline="Please contact your local service provider" name="REALTEK Fast NIC" pkg=SUNWrtls vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,39 @@
+set name=pkg.fmri value=pkg://opensun/system/header/header-usb@0.5.11,5.11-2026.1.0.0:20261228T074140Z
+set name=pkg.summary value="USB Headers"
+set name=pkg.description value="USB Headers"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/audio
+file 690b7cd05c300a1173f942ea523bf2607175e163 chash=11205d95586df246698627d09a183cad54414207 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/audio/usb_audio.h pkg.content-hash=file:sha512t_256:a085c0b1078949ee65af93d3ddc044a770a4d435f33b35202b46330a920a77d9 pkg.content-hash=gzip:sha512t_256:f4c4c2d516b5b9368f9b1d1ee44832ff14d0fbb4193936ce3e01e0dcc213ec35 pkg.csize=4012 pkg.size=16969
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/hid
+file c5987d4a22c6a67beb63d315d736c4e916a9eb32 chash=92b6f1e2d7fa830a843466ce33a0d87c86323035 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/hid/hid.h pkg.content-hash=file:sha512t_256:cb7fc145d70c76e04a5eb0ed98f7d56b059e086904d0089d12ee6e1a20e0e833 pkg.content-hash=gzip:sha512t_256:f3a0eb3777e1a297b51b5e85673a452e4b3c0b07e7fd3531b973adcc92c51d4a pkg.csize=1971 pkg.size=4822
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/mass_storage
+file d403f84e2bdf389133f6e56f85fb910af9acc638 chash=a6be7c1b91eb4a92e988cd083f0856db36b575f1 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/mass_storage/usb_bulkonly.h pkg.content-hash=file:sha512t_256:2201617588f40d56d4f60049c227b8fd89fdc09d011c4b9fc07ac2f9aa2fdf15 pkg.content-hash=gzip:sha512t_256:57d3d097ab96a9aaa4e1fb6a4919c711d245694171a50dabfefe90f9d1c47eed pkg.csize=1479 pkg.size=3248
+file bf6335f7a2226a610adf8abda5919a23da602ba9 chash=e14acac7d3823e40f9a1c511d22ea82243811d21 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/mass_storage/usb_cbi.h pkg.content-hash=file:sha512t_256:2741a523b66e9c8406a18085a0b0d81736a809eb5435d880184081209385a5ec pkg.content-hash=gzip:sha512t_256:1e6de0d5c1c3012cd1f91cd9f5cd970d9ad2bac65daae505c2c657f833bdaa74 pkg.csize=932 pkg.size=1874
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/printer
+file c41f722911f425754d7e657481776c602b9180db chash=8e03cdfc9dba242f1200775d8e60dee9d6d5524e group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/printer/usb_printer.h pkg.content-hash=file:sha512t_256:13379ae1cff7659d159b0666e0fa1da5ff08958d2c60fb4d821a9e4aa89a5100 pkg.content-hash=gzip:sha512t_256:044ebce018947ade22430c0f07234a441c99aed2d0e6237ef81edd8dca48c1b2 pkg.csize=963 pkg.size=2011
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/usbcdc
+file e982ca3380a8de6a27f880a3161d724fba02fdf4 chash=d83561cca41b9a8a3655a25aa57987e39be9c553 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/usbcdc/usb_cdc.h pkg.content-hash=file:sha512t_256:55ecf9eacfbff3c84d516fb8d915c1627e138126e7af0fd1f95008f340727fe5 pkg.content-hash=gzip:sha512t_256:714a1e437cfd8a6009175ee3211d3d75be2901979e85aff1832db6b484bf6e97 pkg.csize=1601 pkg.size=4779
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/usbinput
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/usbinput/usbwcm
+file a8b286849f635f58250665cedf2a251186205b2f chash=8e61f026e453b913901f5872753afca805c537b9 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/usbinput/usbwcm/usbwcm.h pkg.content-hash=file:sha512t_256:ade01dce03c46034a359d75c516491926609b250073faa660b052c50c70e4a8c pkg.content-hash=gzip:sha512t_256:d87287a567ac8e832b375f264d233d2dc87d66e82600224d280f2a247c5f740d pkg.csize=3702 pkg.size=12763
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/video
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/video/usbvc
+file dc7a69a44d5348463d169a6530cb171c54dfed6f chash=dc5a6342a65dbc503634c0549c10513d2de95e2d group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/video/usbvc/usbvc.h pkg.content-hash=file:sha512t_256:54e76d7c6a3c9af3be1e8c8ac228e3f8c56d09728dcab059fe2fc1e113d86bd8 pkg.content-hash=gzip:sha512t_256:21deea5828eecf3d1afb8e1396f35a6e4b8c31946e1202bdf13fa7bcde678d2e pkg.csize=3775 pkg.size=13087
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/hubd
+file cc4cb9146f57b6f10751d0403c7646666dc5ac99 chash=264e839562207f31a187734bf2d253ed4c6eaf1d group=bin mode=0644 owner=root path=usr/include/sys/usb/hubd/hub.h pkg.content-hash=file:sha512t_256:498cda9888d0316a20629d90675324363d1c8375cd7cd5fa323f089b513890ba pkg.content-hash=gzip:sha512t_256:dee5d31976a67093c56cba639712482101c992c8af7015e27d65cf3a02be6515 pkg.csize=3015 pkg.size=8551
+file dec5296b00da8ef2243b3c595eaa6579e1671c7a chash=fe4affd692fb9ff54837556dde91153e9836cab1 group=bin mode=0644 owner=root path=usr/include/sys/usb/usba.h pkg.content-hash=file:sha512t_256:a6f69fb7788d8d91554f74190a4eb61a89cb68c5ce5488262d596fc095dea3bb pkg.content-hash=gzip:sha512t_256:3a9265eba98a5797ffecc2b95b2785c872c4afb57839a927396886ad9c0f24ac pkg.csize=696 pkg.size=1424
+file 7f11fe0808b49fe60f7cb0aa95d024a16f6d15a4 chash=3fb017d2ce6d5c5bf51bfd1829c599b0ae048622 group=bin mode=0644 owner=root path=usr/include/sys/usb/usbai.h pkg.content-hash=file:sha512t_256:cf562cce95760469e25bbb8933b1ce9e85e46759ccaa9b28ed6897a5863610ac pkg.content-hash=gzip:sha512t_256:e1454eeef4c2e39e60463a1efeb21719466b3668e2426210f4cdb4fc868f2e66 pkg.csize=22031 pkg.size=86453
+file 80f574634956eef8b62b027ed3aa7705adeee574 chash=c65800d74988993a6599758c0a0593bb3b95a44c group=bin mode=0644 owner=root path=usr/include/sys/usb/usbdevs.h pkg.content-hash=file:sha512t_256:47a579da0ce7a083e82a47faded5bcd195b11216d1275a7d45de78a036cfb5a0 pkg.content-hash=gzip:sha512t_256:bb3d9d8f164893a21494219226cc4909e86b7d4dc7ed45751730e65eee88b117 pkg.csize=59697 pkg.size=276905
+legacy arch=i386 category=system desc="USB Headers" hotline="Please contact your local service provider" name="USB Headers" pkg=SUNWusbu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license de9c0ec03b5fb8e39899d51febee58fa6b1a528c chash=73b84340a3aa8c929b92d68956cad0ddc7b0227a license=license_in_headers pkg.content-hash=file:sha512t_256:2edcb03b8e2400d0533106f1d7472e5bd389b23852fa03616d58ebf241af0254 pkg.content-hash=gzip:sha512t_256:1e2fe85d573c2a27410bf80ec6df0ca85d7e53ef91373e8a60d67ef9e892bd84 pkg.csize=179 pkg.size=271
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

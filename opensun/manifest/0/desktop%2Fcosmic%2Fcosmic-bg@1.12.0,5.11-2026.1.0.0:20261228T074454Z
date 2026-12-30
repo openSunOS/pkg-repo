@@ -1,0 +1,25 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-bg@1.12.0,5.11-2026.1.0.0:20261228T074454Z
+set name=pkg.summary value="COSMIC background (wallpaper) service"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-bg
+set name=info.source-url value=https://github.com/pop-os/cosmic-bg.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 43c863af0cb8c1c9f5f88ee4ea99e39da02cbe5e chash=2870516841ec4fe45f0fd132d7460ea46451685c license=MPL-2.0 pkg.content-hash=file:sha512t_256:173b506cc017d9eb8fb665f8a5b1f65d0552b38930d5f056d31ac1ae160aec7a pkg.content-hash=gzip:sha512t_256:dbe682bcda004d623123877082410526c90864bd518460ade7e27dfdaa5765e7 pkg.csize=5194 pkg.size=15348
+dir group=bin mode=0755 owner=root path=usr/share/cosmic
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Dark
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Light
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground/v1
+file 5d16834d323eaa04d7dc27cf79f5242c5d10cf24 chash=b867bb4f3c823431118cdb395b149440463c49c3 group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicBackground/v1/all pkg.content-hash=file:sha512t_256:67fc0c365cfb086e5d10a95f6861cd08741708293a419ecdd6b2e24bd64e4c10 pkg.content-hash=gzip:sha512t_256:36234f0b57064d011f47c68eea3c93ae4e5d883dac9d80d5d0380973b9ba3958 pkg.csize=208 pkg.size=275
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Dark/v1
+file cfaf9fcc744ecb72adf9bba4e6a5d6ee6c454b60 chash=dc56c5b0cd861bd2b577dbfe41bce7b3aa48c970 group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Dark/v1/all pkg.content-hash=file:sha512t_256:34e5e52ee0afd78cd0783e1d91aae576f831715b7cee3bf7d8682bd7b9a2058e pkg.content-hash=gzip:sha512t_256:72af3fcb9d35e7719deb55ad6232a3146403005b5aef0f659553301ab290d3d0 pkg.csize=208 pkg.size=275
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Light/v1
+file cfaf9fcc744ecb72adf9bba4e6a5d6ee6c454b60 chash=dc56c5b0cd861bd2b577dbfe41bce7b3aa48c970 group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicBackground.Light/v1/all pkg.content-hash=file:sha512t_256:34e5e52ee0afd78cd0783e1d91aae576f831715b7cee3bf7d8682bd7b9a2058e pkg.content-hash=gzip:sha512t_256:72af3fcb9d35e7719deb55ad6232a3146403005b5aef0f659553301ab290d3d0 pkg.csize=208 pkg.size=275
+file 8ef8cd171e019b8890d0e4939a9cd5f0052f9af1 chash=813893c77241a9b012c3289d4e5497b272ebd87f elfarch=i386 elfbits=64 elfhash=5eb44cefdec393337854804f8751a2aae99d1274 group=bin mode=0755 owner=root path=usr/bin/cosmic-bg pkg.content-hash=gelf:sha512t_256:9c6baa94dbe6d96b1b56deb8c722342c3dd951e8ca6da874f505f5ea1f4da72f pkg.content-hash=gelf.unsigned:sha512t_256:9c6baa94dbe6d96b1b56deb8c722342c3dd951e8ca6da874f505f5ea1f4da72f pkg.content-hash=file:sha512t_256:a583a06176fc8646c7aff54bac993a3b875bb9d2ee0864ae6bc28b6244f803c2 pkg.content-hash=gzip:sha512t_256:23b82ac5942169e588a8e666f5d3b1e13da09e39eeb6412ddee6e9d4dc2d6436 pkg.csize=9329675 pkg.size=37282128
+depend fmri=pkg:/library/video/dav1d@1.5.1-2026.1.0.0 type=require
+depend fmri=pkg:/release/name type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

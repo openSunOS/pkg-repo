@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/fp@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Sun Fibre Channel Transport layer"
+set name=pkg.description value="fctl module and fp device driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 70d3a4d26fd5ad8d0e5bd54d411604124d9c7589 chash=6d2bf21098390dab74fbbaa773ab1860a560a91c elfarch=i386 elfbits=64 elfhash=54c1ddc59d450e3f37526933bdccb81301c86e74 group=sys mode=0755 owner=root path=kernel/drv/amd64/fp pkg.content-hash=gelf:sha512t_256:6f30d95eb0a9fe1705898a25cebe805bf2b221c54b87586f1cc8cf1fe1cc3c45 pkg.content-hash=gelf.unsigned:sha512t_256:6f30d95eb0a9fe1705898a25cebe805bf2b221c54b87586f1cc8cf1fe1cc3c45 pkg.content-hash=file:sha512t_256:9be7b985bb7638a202f05b9ed424dd0a248a4f5944b9697db6449febd3e8fc6f pkg.content-hash=gzip:sha512t_256:c474fdf2a596a2bfa4b4576136e8efd7ed62feb3f33e7c073ddf70ef5ad9354c pkg.csize=68931 pkg.size=203256 reboot-needed=true variant.opensolaris.zone=global
+file 5f28f261d9d83be75cbe7f442993caace0e32f4c chash=123f2feb5b30bd4475abdea6026d89893290c6f9 group=sys mode=0644 original_name=SUNWfctl:kernel/drv/fp.conf owner=root path=kernel/drv/fp.conf pkg.content-hash=file:sha512t_256:6884f15977be06d39cc8fcec0dfec99bf271eda917a2ad9760f7da4284bcb236 pkg.content-hash=gzip:sha512t_256:a58dd8cd42a736109f44b77280d9c608b8df008c1d914bb302e1224f83c3ca64 pkg.csize=1469 pkg.size=3288 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 12584bfb3624aa27e06ab33d2f7ee4a2e995e2f5 chash=9d2af65ae668729242abca26669d582909fb9a02 elfarch=i386 elfbits=64 elfhash=eb8fa1da48a30f0588bcd3540405278661f8c2e5 group=sys mode=0755 owner=root path=kernel/misc/amd64/fctl pkg.content-hash=gelf:sha512t_256:76877687ebd406e3ecc34a3daa1f9d7e9d6f9d5e15455efe5be85da6de8f2bff pkg.content-hash=gelf.unsigned:sha512t_256:76877687ebd406e3ecc34a3daa1f9d7e9d6f9d5e15455efe5be85da6de8f2bff pkg.content-hash=file:sha512t_256:c1d1142c480cd4ff54b43dbd283ebd291a3cd5c72168d53c3917415f96555d3d pkg.content-hash=gzip:sha512t_256:b7d30b895e422628f54f3a71630aba4e0f61cabe2061823135352b05cf04098b pkg.csize=30854 pkg.size=85872 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 1cd2b71d44600489900effb1377c88d6b63c491a chash=9d7272e43193c259d961518ab0335bcf7d7b0acb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/fctl.4d pkg.content-hash=file:sha512t_256:469370530173182d90483fcb0452f9c85b666cb23be1e7e98c32d2742b11acad pkg.content-hash=gzip:sha512t_256:2816b5ee53c6e93e72ecb8dcc51020a106defaa4db09497560df90789e0a7ad6 pkg.csize=882 pkg.size=1668 restart_fmri=svc:/system/update-man-index:default
+file 0394cc069408f628c8be1e27742d2b3b157063cf chash=a52243dc41a38e2d7b81b841b62abf1fdbf969e8 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/fp.4d pkg.content-hash=file:sha512t_256:c514d6278155a163501efa2605d09399f68b3992a1d32a955a4b82724fdc25da pkg.content-hash=gzip:sha512t_256:6411af422c3da100ff04f6ac35b0039c7483a7d1e1e928f46a3ce11f73477278 pkg.csize=2223 pkg.size=5233 restart_fmri=svc:/system/update-man-index:default
+driver name=fp perms="* 0600 root sys"
+legacy arch=i386 category=system desc="fctl module and fp device driver" hotline="Please contact your local service provider" name="Sun Fibre Channel Transport layer" pkg=SUNWfctl vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/fcp@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

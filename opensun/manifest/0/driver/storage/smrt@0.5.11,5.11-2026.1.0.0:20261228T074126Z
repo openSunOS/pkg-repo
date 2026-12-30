@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/smrt@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="HP SmartArray SAS HBA Driver"
+set name=pkg.description value="HP SmartArray SAS HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+set name=variant.smrt.aliases value=false value=true
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 7dd8fba63dac5fd44891cb40896eb831b1791673 chash=305bfb652d3e3b82665e49bfda800c310864e533 elfarch=i386 elfbits=64 elfhash=b6d69b72466bceed0a788117b197b01e1c5f8cd0 group=sys mode=0755 owner=root path=kernel/drv/amd64/smrt pkg.content-hash=gelf:sha512t_256:7f68420177368ded612a514978ecc454e9566648104b53c4450f7a00ca5add06 pkg.content-hash=gelf.unsigned:sha512t_256:7f68420177368ded612a514978ecc454e9566648104b53c4450f7a00ca5add06 pkg.content-hash=file:sha512t_256:edb608e4ea51add35c7002b63b2a0490bc1c0661ce085386caddb90a00354c23 pkg.content-hash=gzip:sha512t_256:027eb285856d336cb2b02d069abecee82f9eba9e6e57a116fa5c74fe46445f5a pkg.csize=34210 pkg.size=104240 reboot-needed=true variant.opensolaris.zone=global
+file 3b82f449981bbf692d8291533418f3e32b25a8af chash=c7712cec59c2a3144b6d29683d5e2442b7281a41 group=sys mode=0644 owner=root path=kernel/drv/smrt.conf pkg.content-hash=file:sha512t_256:958e84ef6979523de3412b569a4a82fad6eaf12fd0f584685051111a69d1b142 pkg.content-hash=gzip:sha512t_256:4a7e14b81cf3f8d49c624bafff41c993e0c392e5d657d69ff09e0c91f3db4b1b pkg.csize=304 pkg.size=457 variant.opensolaris.zone=global
+driver alias=pci103c,1920 alias=pci103c,1921 alias=pci103c,1922 alias=pci103c,1923 alias=pci103c,1924 alias=pci103c,1926 alias=pci103c,1928 alias=pci103c,21bd alias=pci103c,21be alias=pci103c,21bf alias=pci103c,21c0 alias=pci103c,21c1 alias=pci103c,21c2 alias=pci103c,21c3 alias=pci103c,21c5 alias=pci103c,21c6 alias=pci103c,21c7 alias=pci103c,21c8 alias=pci103c,21ca alias=pci103c,21cb alias=pci103c,21cc alias=pci103c,21cd alias=pci103c,21ce alias=pci103c,3241 alias=pci103c,3243 alias=pci103c,3245 alias=pci103c,3247 alias=pci103c,3249 alias=pci103c,324a alias=pci103c,324b alias=pci103c,3350 alias=pci103c,3351 alias=pci103c,3352 alias=pci103c,3353 alias=pci103c,3354 alias=pci103c,3355 alias=pci103c,3356 class=scsi-self-identifying name=smrt variant.smrt.aliases=true
+driver class=scsi-self-identifying name=smrt variant.smrt.aliases=false
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

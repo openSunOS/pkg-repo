@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/security/bart@0.5.11,5.11-2026.1.0.0:20261228T074134Z
+set name=pkg.summary value="Basic Audit Reporting Tool"
+set name=pkg.description value="Basic Audit Reporting Tool (BART)"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file ee0b3b841b0ed8fcf73f856ee72989bfe5c08600 chash=1a3fd6673cf35f48e2819b091b19c35d93c19938 elfarch=i386 elfbits=32 elfhash=b32550ba6b42d07b5e60969f598cea95c571b21b group=bin mode=0555 owner=root path=usr/bin/bart pkg.content-hash=gelf:sha512t_256:e34c166f32cba9b54f8159111455543837832c26c10a723b8a55ac6b8d56cdf8 pkg.content-hash=gelf.unsigned:sha512t_256:e34c166f32cba9b54f8159111455543837832c26c10a723b8a55ac6b8d56cdf8 pkg.content-hash=file:sha512t_256:2acef8d71291e0f9bd0188809b6ee702bd24952b2f5de56aea502d2f16a70f71 pkg.content-hash=gzip:sha512t_256:1daa4eee70d724b77c58de98b5895026f2e725b458d711f4cab4c87387a40ca6 pkg.csize=14399 pkg.size=32464
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file e8c2e3a63bee92fc50dd64913f90f7129d7d46a6 chash=1c3913ab1e50cb36e429b80332acf7d0cc8d4846 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/bart_manifest.5 pkg.content-hash=file:sha512t_256:834199d1b7549bf979fda46d0166fa8db4693dd0ae016ce0d45ab5231ecafb06 pkg.content-hash=gzip:sha512t_256:3a45f220e3c790359e38ab0c0dbe0ca8f5fe51f67e9cb25c05a046f92ca3620c pkg.csize=2405 pkg.size=6263 restart_fmri=svc:/system/update-man-index:default
+file 288de66c252917f685b4ac149274f7964a3f6274 chash=f2ac1baf0b752954928a0b3aa5bc4b411dcc7283 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/bart_rules.5 pkg.content-hash=file:sha512t_256:d63bc63590d737be23b2def09371910dc0374bccd75b89e61d45e7c0d3b24cbe pkg.content-hash=gzip:sha512t_256:15931c0e665acd3b91c2bf738681f82b0a1a667b356d56423e36e46f7752e817 pkg.csize=3116 pkg.size=9056 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file cdd18c66f16f14dc3cac62e77d92001052968b03 chash=ce62279ec07d79bbaf01b91e77c83a7457dbb13f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/bart.8 pkg.content-hash=file:sha512t_256:bbaa0aa986a6c0207033f25e0972cb3e0358799d5ad8a4e10b20d140edc33b7e pkg.content-hash=gzip:sha512t_256:152811a771dcb6ab5b1bc3abc2f465de813d73cfc91a1c75cd2f6d3484646602 pkg.csize=4355 pkg.size=13541 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Basic Audit Reporting Tool (BART)" hotline="Please contact your local service provider" name="Basic Audit Reporting Tool" pkg=SUNWbart vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

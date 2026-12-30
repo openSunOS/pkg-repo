@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/mwl@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Marvell 88W8363 IEEE802.11b/g Wireless Network Device Driver"
+set name=pkg.description value="Marvell 88W8363 IEEE802.11b/g Wireless Network Device Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c2fdb725b0998abe8155ae2ae3d1381266257273 chash=b152d3caa1a4ea2d05a4342df363e601ba591242 elfarch=i386 elfbits=64 elfhash=33513b41621a5967cd867af7ac2bb9fc812ce150 group=sys mode=0755 owner=root path=kernel/drv/amd64/mwl pkg.content-hash=gelf:sha512t_256:dc385feaa6d4d31f0f71af5abdad2ce970bca1db38f4e5e781e18a0e0987c926 pkg.content-hash=gelf.unsigned:sha512t_256:dc385feaa6d4d31f0f71af5abdad2ce970bca1db38f4e5e781e18a0e0987c926 pkg.content-hash=file:sha512t_256:933d6b107e7740fbb16cc8c787360d0212ab7aeb61e40762ba6680019d4880d0 pkg.content-hash=gzip:sha512t_256:8697a8c5318e5c02f5db816abfbf3eb2101622ee562753306424d1e94acf63e1 pkg.csize=28481 pkg.size=56104 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 409b6b75caa33f656e08913ee3afbfda68140a45 chash=09c5c17b36846dcbc46e09344cbb2e7b1f3e09a7 elfarch=i386 elfbits=64 elfhash=802613afb2e2dd4154afdb36b88e59b696dd9d70 group=sys mode=0755 owner=root path=kernel/misc/amd64/mwlfw pkg.content-hash=gelf:sha512t_256:f018c736e9f6520a9df70ed749d092c8157961d409cb17a756b8bfb7d1a2750c pkg.content-hash=gelf.unsigned:sha512t_256:f018c736e9f6520a9df70ed749d092c8157961d409cb17a756b8bfb7d1a2750c pkg.content-hash=file:sha512t_256:ae09fb50ebe26f8888b7540504abab247e9aef552dcb4c1e372a720c5881d4fd pkg.content-hash=gzip:sha512t_256:477f1b01e282a2db067f6f6455f9fee0bf66fbe64b410b0dbe8067c67cbcfca7 pkg.csize=69803 pkg.size=100536 reboot-needed=true variant.opensolaris.zone=global
+driver alias=pci11ab,2a0a alias=pci11ab,2a24 clone_perms="mwl 0666 root sys" name=mwl perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Marvell 88W8363 IEEE802.11b/g Wireless Network Device Driver" hotline="Please contact your local service provider" name="Marvell 88W8363 IEEE802.11b/g Wireless Network Device Driver" pkg=SUNWmwl vendor=Illumos version=11.11,REV=2009.11.11
+license 130e6b356dca39c271c43389a8963db5bb3e1d58 chash=c4a1ca4fbf40f9ccac25290c6438c37f01c9eaea license=usr/src/uts/common/io/mwl/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:4ecf019c2d0e2f96609fc678553c3b4e5b6a3a4400018c3c2651291ca31cd208 pkg.content-hash=gzip:sha512t_256:0268b00d4e60d9a3d9286dd4e14a22b8918e888cf4a78e4f70ac8d263f38132b pkg.csize=829 pkg.size=1556
+license 976556f3558fc989abec00651a97cd7b9cef8935 chash=6423d3fc8767241a4b63a1c66c4a091a45733661 license=usr/src/uts/common/io/mwl/mwl_fw/LICENSE pkg.content-hash=file:sha512t_256:503488ff0c30d22cabc2395f7e9fc6185e5993b76f89f4b97c729d52b124e49a pkg.content-hash=gzip:sha512t_256:848cacb66840f304e4ac0dcdf14eaad836807a091347a3efca24e23147ff4d86 pkg.csize=1094 pkg.size=2037
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

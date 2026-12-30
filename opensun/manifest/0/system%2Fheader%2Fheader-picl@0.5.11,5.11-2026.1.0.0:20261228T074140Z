@@ -1,0 +1,15 @@
+set name=pkg.fmri value=pkg://opensun/system/header/header-picl@0.5.11,5.11-2026.1.0.0:20261228T074140Z
+set name=pkg.summary value="PICL Header Files"
+set name=pkg.description value="PICL Header Files"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 30b0c1a49862ebcf545cf7bcb596718b127ac12a chash=43b5a2e5994fdac9d377db848db834ad473ef2ac group=bin mode=0644 owner=root path=usr/include/picl.h pkg.content-hash=file:sha512t_256:64d26f504d664b8eef87716f18a9c2c2a7e486cc726f017afb0be0fd86810f3b pkg.content-hash=gzip:sha512t_256:a1a27afb29ea5b7aa5e2d8f73e1966ebcfbe8edd7eb1438c34adc3444657629d pkg.csize=2152 pkg.size=5792
+file 33b5caef92be04065ea86bb9ba17161ce207c936 chash=820a43326508714737608b12e652c4ba5045dcb0 group=bin mode=0644 owner=root path=usr/include/picltree.h pkg.content-hash=file:sha512t_256:ea6df70df89f8776893ff7211f123ddf80a6739a3966b6086b9a544ec95d32d6 pkg.content-hash=gzip:sha512t_256:c474e73fc242708b6ff08879d5ede068c3c9b159fea776bfb114c00063c34d09 pkg.csize=1817 pkg.size=5833
+legacy arch=i386 category=system desc="PICL Header Files" hotline="Please contact your local service provider" name="PICL Header Files (Usr)" pkg=SUNWpiclh vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

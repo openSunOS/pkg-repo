@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/system/library/python/solaris-39@0.5.11,5.11-2026.1.0.0:20261228T074143Z
+set name=pkg.summary value="solaris module, python 3.9"
+set name=pkg.description value="Solaris Python3 Module"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/python3.9
+dir group=bin mode=0755 owner=root path=usr/lib/python3.9/vendor-packages
+dir group=bin mode=0755 owner=root path=usr/lib/python3.9/vendor-packages/solaris
+file 9a2954a465bc7f67e6c79778aaf12d592e2cc281 chash=cd6afc880c3393d9f7919bc6094330b841c3eb3f group=bin mode=0644 owner=root path=usr/lib/python3.9/vendor-packages/solaris/__init__.py pkg.content-hash=file:sha512t_256:39a25c32064517639fef6795d1e25aae71155b86617c3767c72ca94c49785343 pkg.content-hash=gzip:sha512t_256:0816fd75b3d10c6fa71735130772dc139111ab6427bf10b08bd2a526fcdfd078 pkg.csize=566 pkg.size=974
+dir group=bin mode=0755 owner=root path=usr/lib/python3.9/vendor-packages/solaris/__pycache__
+file db10a315762753fd4013804fc0cac466b64cc9e6 chash=4e756e3920e3b6c7f429dc0a0f27371bc03b8ca1 group=bin mode=0644 owner=root path=usr/lib/python3.9/vendor-packages/solaris/__pycache__/__init__.cpython-39.pyc pkg.content-hash=file:sha512t_256:6f51bea8783443b92563e58fa4f1de1f1e6855feaa0fccfe0a06cb430de12872 pkg.content-hash=gzip:sha512t_256:d2a4b7b42947f24001cb70cd92462e607d54eec629ed4acea3a5368cf75d92f0 pkg.csize=231 pkg.size=256
+file 580894408b183dc5b6b96412b15b7a3ee24fee24 chash=c446920f35355563d699f847dcd842d486ea0b7a elfarch=i386 elfbits=64 elfhash=0a88db6c308622eba50f7bfe1028563211e5cb6d group=bin mode=0755 owner=root path=usr/lib/python3.9/vendor-packages/solaris/misc.so pkg.content-hash=gelf:sha512t_256:84f577c9fc1218d7d60c76b5d4841941661c22cc82e3a316f8168a44d0a78e3a pkg.content-hash=gelf.unsigned:sha512t_256:84f577c9fc1218d7d60c76b5d4841941661c22cc82e3a316f8168a44d0a78e3a pkg.content-hash=file:sha512t_256:886bdde6e945ebd6c8b2a3a31c881d4858a01f4b3d5af2c36dd24ae38a982b2c pkg.content-hash=gzip:sha512t_256:6a113bb5496bfc924f18d0f9d87ff3dc2c1e2163ff124e1d028fe99cc7a93633 pkg.csize=6236 pkg.size=19104
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/runtime/python-39@3.9.25-2026.0.0.1 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=runtime/python-39 type=require

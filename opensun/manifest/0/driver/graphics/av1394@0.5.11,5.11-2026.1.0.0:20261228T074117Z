@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/graphics/av1394@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="IEEE1394 AV Driver"
+set name=pkg.description value="IEEE1394 AV Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 5ec1a7fad079841150ebed32db987d5a89223137 chash=9e6134df88fa5e329b54f5b1226bd1ccb7411cb1 elfarch=i386 elfbits=64 elfhash=e625b01f35e707a7790caa2903cd8ab620307df5 group=sys mode=0755 owner=root path=kernel/drv/amd64/av1394 pkg.content-hash=gelf:sha512t_256:08c9fef2fe4d0180a4a6b6826d3830e60a0c870372f80fa50c3735ab931aba0f pkg.content-hash=gelf.unsigned:sha512t_256:08c9fef2fe4d0180a4a6b6826d3830e60a0c870372f80fa50c3735ab931aba0f pkg.content-hash=file:sha512t_256:15b23f376bec07d4a002ab61bbf247811f956dc1f5bdd8c850ff1fe85b25b8b3 pkg.content-hash=gzip:sha512t_256:f8ed7abb34085831050ca4ae3e5bbdec463ad4d983e63b37372bc8017fcecd17 pkg.csize=31882 pkg.size=79032 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file a4a53e96e2ea498cd822ba9212cf903ec67733fe chash=ec6b2fb15c86a7b2f772ed4fda7cabfba35efe1d facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/av1394.4d pkg.content-hash=file:sha512t_256:398a61b60169035b989a0d551007090d29cebaa6340c191fa0ebc4adb7531cd4 pkg.content-hash=gzip:sha512t_256:3598fcd904d543b40178e6fec9154fab42ff6fb008433fd8e32bf339051783c2 pkg.csize=1200 pkg.size=2304 restart_fmri=svc:/system/update-man-index:default
+driver alias=firewire00a02d,010000 alias=firewire00a02d,010001 name=av1394 perms="* 0600 root sys"
+legacy arch=i386 category=system desc="IEEE1394 AV Driver" hotline="Please contact your local service provider" name="IEEE1394 AV Driver" pkg=SUNWav1394 vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/firewire@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

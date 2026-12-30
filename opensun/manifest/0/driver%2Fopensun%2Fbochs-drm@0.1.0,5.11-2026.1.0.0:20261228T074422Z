@@ -1,0 +1,15 @@
+set name=pkg.fmri value=pkg://opensun/driver/opensun/bochs-drm@0.1.0,5.11-2026.1.0.0:20261228T074422Z
+set name=pkg.summary value="KMS driver for QEMU standard VGA (bochs dispi)"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Display
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+driver name=bochsdrm perms="card0 0600 root sys" perms="prime 0600 root sys"
+dir group=sys mode=0755 owner=root path=usr/kernel
+dir group=sys mode=0755 owner=root path=usr/kernel/drv
+dir group=sys mode=0755 owner=root path=usr/kernel/drv/amd64
+file 36d902c8cc651e71b7865af711c58afaa727d815 chash=79d833c3bd89adadc94f1e0fe481cdb6e23f6f5d group=bin mode=0644 owner=root path=usr/kernel/drv/bochsdrm.conf pkg.content-hash=file:sha512t_256:3d8d27a9de6aca16e946fe70750acb73cfd9bd1d3a4f8a4eb248ca96719c32fe pkg.content-hash=gzip:sha512t_256:b8955fe6889c555b6718606d13832c142bc4035e58d1f9b1abaf9a72ae41cb07 pkg.csize=64 pkg.size=44
+file ad8c1c4daa7965e4b2df13fe881822be00eda368 chash=ed2704ba77acc3020151515f87490836ed55ba9a elfarch=i386 elfbits=64 elfhash=8f0e16b8224e148c1fe6ab29117fb540f681539d group=bin mode=0755 owner=root path=usr/kernel/drv/amd64/bochsdrm pkg.content-hash=gelf:sha512t_256:609f6caeda9ff20e7920b9e187bf488d0200b8032fb1c8b9170a2d77522de5ca pkg.content-hash=gelf.unsigned:sha512t_256:609f6caeda9ff20e7920b9e187bf488d0200b8032fb1c8b9170a2d77522de5ca pkg.content-hash=file:sha512t_256:ade52bebae340942ed57515e8478d97f251c4d9e2204c981a58c3edd29631de0 pkg.content-hash=gzip:sha512t_256:96b0ae64d32d580778c3e259956fdde7d7d90b147e5868d99410245bdaabf6cd pkg.csize=12763 pkg.depend.bypass-generate=.*specfs.* pkg.size=44360
+set name=pkg.debug.depend.bypassed value=kernel/fs/amd64/specfs value=usr/kernel/fs/amd64/specfs

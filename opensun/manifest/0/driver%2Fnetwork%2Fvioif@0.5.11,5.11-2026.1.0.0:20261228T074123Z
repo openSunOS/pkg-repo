@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/vioif@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="VirtIO network driver"
+set name=pkg.description value="VirtIO network driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 9171e5e685efc9bb780eb53d0d31b9e4726a3e8b chash=7498bb61f61a33b4df1df74cc902502813f74314 elfarch=i386 elfbits=64 elfhash=2581393ac5f1d577880af4634a570a5eb643e541 group=sys mode=0755 owner=root path=kernel/drv/amd64/vioif pkg.content-hash=gelf:sha512t_256:46fae6f83dcc5fbd667976c8056c9d72f17ae93e923085e8d58aee42ce131652 pkg.content-hash=gelf.unsigned:sha512t_256:46fae6f83dcc5fbd667976c8056c9d72f17ae93e923085e8d58aee42ce131652 pkg.content-hash=file:sha512t_256:0896e201dc95d4c06508bbef2eb958285e7224cc8e27f2de249b3c2979912722 pkg.content-hash=gzip:sha512t_256:087629d2b307c247b687f06a4980101f6064857b6ee8f0123862f093c7b46a92 pkg.csize=23091 pkg.size=61992 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 18717a3a1f7bffaa6d5cc9a204700b817ef2e450 chash=16a92c5d5b14f335d632b753277ec78605a8541f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/vioif.4d pkg.content-hash=file:sha512t_256:37ef3b019144a116f1d59ffc60520d3f155e3d2b21875d5c9b6534868ce35d6d pkg.content-hash=gzip:sha512t_256:49189116455e16a3bdf09cb273bf67251075a877e1f8996c42311433dc05d02e pkg.csize=1136 pkg.size=2072 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1af4,1 alias=pci1af4,1000,p alias=pci1af4,1041,p name=vioif perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license cedb451eb687dc70ac9c9f2bf95217ae510fab98 chash=863903d25c4fa3d9a2d46285cbb503607d864e47 license=usr/src/uts/common/io/vioif/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:867d09a3b29afbe43d8b022aa972a227c5c1c1a455592e771bd75bf9b99c2785 pkg.content-hash=gzip:sha512t_256:0a8085e1df95b2c294b17ac255554a0114f3f277600aaf2ba4b5414e375dcbfa pkg.csize=730 pkg.size=1378
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/misc/virtio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ral@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Ralink RT2500 802.11b/g Wireless Driver"
+set name=pkg.description value="Ralink RT2500 802.11b/g Wireless Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 889090a23e37093b006cdf4c07aa1fca7578e6d7 chash=b9ff95f92ab9817ef3d24e3cdfe52645651331c7 elfarch=i386 elfbits=64 elfhash=c562448ec68d87512ad7a7895432cde1b6cc3eff group=sys mode=0755 owner=root path=kernel/drv/amd64/ral pkg.content-hash=gelf:sha512t_256:ac5f52ec8d31fb0a720fb822996a56d7a4d6d98ae3831c29148f933a566049b6 pkg.content-hash=gelf.unsigned:sha512t_256:ac5f52ec8d31fb0a720fb822996a56d7a4d6d98ae3831c29148f933a566049b6 pkg.content-hash=file:sha512t_256:607747171b70ab01abebbb51516e6af122914c33a6ad5efbfb4b1bb51efaf6a2 pkg.content-hash=gzip:sha512t_256:8bcfcf74a0375827953c21226802ba35f5b11edee3cb89663abcf9c0ac803acb pkg.csize=22478 pkg.size=54080 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 67294eed65cd0e33418bf2781126430398309bbd chash=8e19dcc8e3c83344fd401b76ad1ec5216a7d9787 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ral.4d pkg.content-hash=file:sha512t_256:afe3d7bcf70d910f95a8b4bd7ef825534882c46cb468b5df74c00b5f49333186 pkg.content-hash=gzip:sha512t_256:4f8e5963b10501a0cd7022fe277949b50ccfdb559fc4473ac798f663609234cb pkg.csize=1131 pkg.size=2063 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1814,201 clone_perms="ral 0666 root sys" name=ral perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Ralink RT2500 802.11b/g Wireless Driver" hotline="Please contact your local service provider" name="Ralink RT2500 802.11b/g Wireless Driver" pkg=SUNWralink vendor=Illumos version=11.11,REV=2009.11.11
+license 42e96b9d956acbc465d8521183e942fd5e213981 chash=a6be0d9e6aa1c58702b5d290a0f2d62a75376e9c license=usr/src/uts/common/io/ral/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:a178105d1baab5229d994d0c385f01b7c5d76b7e0d51eeb7b36cc5919e93780a pkg.content-hash=gzip:sha512t_256:37165106ec46e2550e0961971617fdc2910a7e61582f3c3349d9357a4b8dc69c pkg.csize=1087 pkg.size=2306
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

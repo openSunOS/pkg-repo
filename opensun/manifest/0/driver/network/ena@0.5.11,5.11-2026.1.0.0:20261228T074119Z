@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ena@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="AWS ENA Ethernet Driver"
+set name=pkg.description value="AWS ENA Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file b9f6e58212b826aa3f06836261c9d5961730bb81 chash=9cef766c36579125e0eb3eb8cb2d40078ea329f7 elfarch=i386 elfbits=64 elfhash=10204bc528f1af3c10d5e7f854b3cf50f2110383 group=sys mode=0755 owner=root path=kernel/drv/amd64/ena pkg.content-hash=gelf:sha512t_256:5254743b68087b9385096d5f3f70f69709e97e8d247e11d21d19114b36cb8876 pkg.content-hash=gelf.unsigned:sha512t_256:5254743b68087b9385096d5f3f70f69709e97e8d247e11d21d19114b36cb8876 pkg.content-hash=file:sha512t_256:d6789732377a64e56b8ba8e87d40a3b2281d3db2a5741205248ba521e985cf99 pkg.content-hash=gzip:sha512t_256:77483befbf48d67ae652309f776f0d8a94019dd0b183647af76c960251c8cf24 pkg.csize=41831 pkg.size=112312 reboot-needed=true variant.opensolaris.zone=global
+file 9342954c2a5950557510adcab5e3c0111dc36cbd chash=170efbd3e208b6ea448fbc946d41d8f5849a894d group=sys mode=0644 owner=root path=kernel/drv/ena.conf pkg.content-hash=file:sha512t_256:ec91ee0f0f23ef4d6236b4c24922b75cbca4e055c108761dd6d073d1e8fc9c8a pkg.content-hash=gzip:sha512t_256:ee74b2e3c007f45986b63139829805b0ef128623d8487c64bb673a4aa0dc086e pkg.csize=519 pkg.size=1073 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2200b88640ae9ae9bed980e90ac9630fec2d8962 chash=d264a91b79528d9aa325ff619a43710e4d52fa6a facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ena.4d pkg.content-hash=file:sha512t_256:03a1a931f0b969d4b2c937d637e90166566bec702deb73dcaf514632ba3f68a1 pkg.content-hash=gzip:sha512t_256:c1f006563afbc4fbd49964be7c0691eb0d26b6820683e2e6944505d307f3983e pkg.csize=1503 pkg.size=3472 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1d0f,ec2 alias=pciex1d0f,1ec2 alias=pciex1d0f,ec20 alias=pciex1d0f,ec21 clone_perms="ena 0666 root sys" name=ena perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

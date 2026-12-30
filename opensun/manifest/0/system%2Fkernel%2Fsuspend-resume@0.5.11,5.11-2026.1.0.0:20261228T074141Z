@@ -1,0 +1,27 @@
+set name=pkg.fmri value=pkg://opensun/system/kernel/suspend-resume@0.5.11,5.11-2026.1.0.0:20261228T074141Z
+set name=pkg.summary value="Suspend, Resume package"
+set name=pkg.description value="Suspend, Resume package"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 60e242bef9ccc492d2a48037d0f0b937cfd56b4b chash=b296e30b470c85e439b647fd98bf18fed5c15070 elfarch=i386 elfbits=64 elfhash=9868b68cf8edc248508969adc4082c80ff4013a1 group=sys mode=0755 owner=root path=kernel/drv/amd64/srn pkg.content-hash=gelf:sha512t_256:32e24ff85c2c0c400d8bc173f426d9c82b4a93ac780a774844598fbd74d4c95a pkg.content-hash=gelf.unsigned:sha512t_256:32e24ff85c2c0c400d8bc173f426d9c82b4a93ac780a774844598fbd74d4c95a pkg.content-hash=file:sha512t_256:82972ad174e6bd34009e2fa4af8ae6225542c3b71f7d60318ae208be458e8ab2 pkg.content-hash=gzip:sha512t_256:db1ecbf8c6853582a3a0898205462e8bb3d17f5ca8ffd463203250227504a039 pkg.csize=3749 pkg.size=12056 reboot-needed=true variant.opensolaris.zone=global
+file c982f63db4fdee5139fd99a76b25b069741c3e64 chash=49f572e93270203cd922f1142b1521c565cee006 group=sys mode=0644 owner=root path=kernel/drv/srn.conf pkg.content-hash=file:sha512t_256:cc6fbf4d256ae6343d08b576d85fa431ab600e15c37fb12ed32a7c505d19f9b5 pkg.content-hash=gzip:sha512t_256:ec1e6bfd86991b2003f48ccf57aeebc95819e4178eba085a6b1e1fad302e90fe pkg.csize=570 pkg.size=968 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc/amd64 variant.opensolaris.zone=global
+file a6aaaa872657c9bc3caf67977c74a68398fa42a8 chash=14663a0af509ee27516f352ffb0c69cbe66b39fc elfarch=i386 elfbits=64 elfhash=1ea183c5e32907f0318d9ba429097a51a6466048 group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc/amd64/cpr pkg.content-hash=gelf:sha512t_256:05be32dc26594ade062fba62373cf3b7bcd40ee253f18f8f0c618606f871c83d pkg.content-hash=gelf.unsigned:sha512t_256:05be32dc26594ade062fba62373cf3b7bcd40ee253f18f8f0c618606f871c83d pkg.content-hash=file:sha512t_256:1c923d3f8c44656839754287ef3ffcfc3c4c92541fbc6738d1f7103e08770b7a pkg.content-hash=gzip:sha512t_256:7adcdb4ed8f6a8508030833ad155694535f9f95fea01bafde998a81c59ff4211 pkg.csize=34516 pkg.size=68024 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4
+file d0d1c951379dd643c2170a48cff37af2b09fb8cd chash=adf66c3d244e8e1546788a2bddfd9ee50d16d4ac facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4/cpr.4 pkg.content-hash=file:sha512t_256:49e63b146468a56b3b654ca608f06c61f8b8d456e562bf17f26edfcc573424fb pkg.content-hash=gzip:sha512t_256:d77f98c6c03971c3606e067c6e4aaa1df631c23a1970e815465fcf9830e17cc0 pkg.csize=1902 pkg.size=4122 restart_fmri=svc:/system/update-man-index:default
+driver name=srn
+legacy arch=i386.i86pc category=system desc="Suspend, Resume package" hotline="Please contact your local service provider" name="Suspend, Resume package" pkg=SUNWcpr.i vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

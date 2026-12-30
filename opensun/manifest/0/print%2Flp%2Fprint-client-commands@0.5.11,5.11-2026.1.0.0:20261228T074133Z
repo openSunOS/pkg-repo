@@ -1,0 +1,60 @@
+set name=pkg.fmri value=pkg://opensun/print/lp/print-client-commands@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Solaris Print - Client"
+set name=pkg.description value="client configuration files and utilities for the print service"
+set name=info.classification value=org.opensolaris.category.2008:System/Printing
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+link path=usr/bin/cancel target=../sbin/print-service
+link path=usr/bin/desktop-print-management target=../sbin/print-service
+file 32cf713bca71b60a1c9b512af1540669f760bed2 chash=9d7e98857c9fd8d65f61605fd366a7320a9c24d8 group=bin mode=0555 owner=root path=usr/bin/desktop-print-management-applet pkg.content-hash=file:sha512t_256:518829d7f404939bd54a896de896db32bda49f7b4e21c6c55e84d8195e3bbefb pkg.content-hash=gzip:sha512t_256:204ce3b9671b01ff498400f11ad9b30becc07c058d1c93478de23211ce489e7c pkg.csize=1110 pkg.size=2303
+link path=usr/bin/desktop-print-management-prefs target=../sbin/print-service
+link path=usr/bin/disable target=../sbin/print-service
+link path=usr/bin/enable target=../sbin/print-service
+link path=usr/bin/lp target=../sbin/print-service
+link path=usr/bin/lpc target=../sbin/print-service
+link path=usr/bin/lpq target=../sbin/print-service
+link path=usr/bin/lpr target=../sbin/print-service
+link path=usr/bin/lprm target=../sbin/print-service
+link path=usr/bin/lpstat target=../sbin/print-service
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=lp mode=0755 owner=root path=usr/lib/lp
+dir group=lp mode=0755 owner=root path=usr/lib/lp/bin
+file 9ec6ca0a9553fee78537413b953b88ba33ecff34 chash=4b3e44bab07ada16c0cacabc04beb77b8d05f611 group=bin mode=0555 owner=root path=usr/lib/lp/bin/desktop-print-management pkg.content-hash=file:sha512t_256:9ddcc94f30112783cfad53de0a4e7ffa1f7ffd58bd6cd0a9941acd031f3e0657 pkg.content-hash=gzip:sha512t_256:0ac78fa6790e67bedfa1797691b7029d147957eb01c2be3641da31270761fb1d pkg.csize=642 pkg.size=1145
+file 75653f5894f049a50c1cc7ed031287ebb33647b4 chash=756e0de58f48a23a10398546040c6e2a08e3d428 group=bin mode=0555 owner=root path=usr/lib/lp/bin/desktop-print-management-applet pkg.content-hash=file:sha512t_256:9712dbbd9b98c150c6287bed1207ace9ccbb9acd5ad35b10a865921f94fd13bf pkg.content-hash=gzip:sha512t_256:577788344eb180ea8ff55fe5a0c075f239e2afb650c36817ef1afae82ddb38bd pkg.csize=617 pkg.size=1088
+file ee744e0f0ca42a25e164d69a751ca86e8a7f97f9 chash=67ee7da6d90886b11a3da19d4674375a0ed58f85 group=bin mode=0555 owner=root path=usr/lib/lp/bin/desktop-print-management-prefs pkg.content-hash=file:sha512t_256:634152b033ea35de943cfa5045e7d206b981b22be9d6e0e2a1c72358e48bfec2 pkg.content-hash=gzip:sha512t_256:8352555cfd0c3af694d6fae96f91216417bc8ace4215ba0a4a36666a70072388 pkg.csize=649 pkg.size=1171
+dir group=bin mode=0755 owner=root path=usr/sbin
+link path=usr/sbin/accept target=./print-service
+link path=usr/sbin/lpadmin target=./print-service
+link path=usr/sbin/lpmove target=./print-service
+file b6d0f8e4f8b47f10237b481bd0dbbebb3e1bff23 chash=6cf46759267ebeb289cf262f6ea9ee4bb4813ff8 group=bin mode=0555 owner=root path=usr/sbin/print-service pkg.content-hash=file:sha512t_256:bc31b0015e71de512519b67bba1989dc1ae5964072d00a8995242af97b4ef001 pkg.content-hash=gzip:sha512t_256:c817389190fdfb8594ff12b9bb7c4dfc1c5ccc466cfed8faad00cd6f8fdac797 pkg.csize=2688 pkg.size=7962
+link path=usr/sbin/reject target=./print-service
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=other mode=0755 owner=root path=usr/share/applications
+file 362a3e74ac0cc988999283267d49ffdd10cc10df chash=dbc14af4eb34a69e14c1d1bcb9b8494c9fd5472a group=bin mode=0444 owner=root path=usr/share/applications/desktop-print-management-prefs.desktop pkg.content-hash=file:sha512t_256:c9d5d4bd812771f93bb3199e4cdf0e582ec878418e4c44c09e243f4472b20e4d pkg.content-hash=gzip:sha512t_256:dd320692a31f6234a8414cb972ba2f72156ba1c0c79b6db9cd1addf5dcbe227b pkg.csize=1211 pkg.size=2090 restart_fmri=svc:/application/desktop-cache/desktop-mime-cache:default
+file 963de357760027b63d1e8ead502eb02df38d6b65 chash=6497fd4b28ca85cf45daabfef12f9e8294d0684c group=bin mode=0444 owner=root path=usr/share/applications/desktop-print-management.desktop pkg.content-hash=file:sha512t_256:0f841c0eafd31b5180edb8c81d0074a2388905d9a2c5c4c2e6acacb9c3dc2d13 pkg.content-hash=gzip:sha512t_256:78beb27162e474684fe34148a1dc8c31c668ad2c7f166e8742d30ba039af63ee pkg.csize=1100 pkg.size=1787 restart_fmri=svc:/application/desktop-cache/desktop-mime-cache:default
+dir group=other mode=0755 owner=root path=usr/share/gnome
+dir group=bin mode=0755 owner=root path=usr/share/gnome/autostart
+file 7507fa079c9bcc92ceeef2d2d5e099f855fa8ea8 chash=492d69ea990c831e329a7c86d578d162da00b558 group=bin mode=0444 owner=root path=usr/share/gnome/autostart/desktop-print-management-applet.desktop pkg.content-hash=file:sha512t_256:756008f0000cca342998cd114cfe8736567f3109e82498882bd18f3fbe05199d pkg.content-hash=gzip:sha512t_256:57693559cdfb30d407e1e7ea6cbeeed2798a894130db03a936ca1472330cbad3 pkg.csize=702 pkg.size=1199
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file cc5500e95b623ec25e04db6ee6296ccbffd3ca0f chash=691c55a7864971aa806cd4f71628d540d4764c40 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/cancel.1 pkg.content-hash=file:sha512t_256:073a411e0f755a65865d44b0dbf15c7bde53ea15b55aa59e08a6c7f7053f9c59 pkg.content-hash=gzip:sha512t_256:519be602138222eb78c297323e3f5f66411b7db63732717b32669cd8466a491f pkg.csize=1955 pkg.size=5270 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man1/disable.1 restart_fmri=svc:/system/update-man-index:default target=enable.1
+file a4273ba8303160b8e28e74854fba89633bf3a6d6 chash=d1317c975b6a0a2c63a37333253e56d392a6f2ee facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/enable.1 pkg.content-hash=file:sha512t_256:f87e4ae9c998cef47db18c5bd3d9143da8e6678f0b3f5b59876e4808f42fdd08 pkg.content-hash=gzip:sha512t_256:b3d06337d11af1775a497fac2afc40eb8dccaf422174ddc77092cffb68c28fba pkg.csize=1803 pkg.size=4333 restart_fmri=svc:/system/update-man-index:default
+file e14fb24ab701b0ae7e5338d11bbf31ff76afea3b chash=72c9d1c564dd825ec76e1b725431413526b517fc facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/lp.1 pkg.content-hash=file:sha512t_256:988639335dd78ce78b61ca481c9814a1259b6c95f39d1ddbf33f63935c6cb38e pkg.content-hash=gzip:sha512t_256:73e1d5c8ac4035aa602ad0f7fd5164e798e6411656090b4baf70df45fcf7003e pkg.csize=6478 pkg.size=20980 restart_fmri=svc:/system/update-man-index:default
+file 92856ad34c9b3cc158ce03a4ab5eda8c75abbbeb chash=3287e0a8ad9e1296f56fc141821423545e9bbc91 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/lpstat.1 pkg.content-hash=file:sha512t_256:feb159df4e706f37412528687e0d50d973a84e8e54302975a3c013eb1c1f23b6 pkg.content-hash=gzip:sha512t_256:17dd7869d79b88a49e0224e80ba795448ac272cc0080b6e95343833cc066f0ed pkg.csize=3514 pkg.size=11787 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 371e19b1fda5f69ffe8bd3a90d3510071c285157 chash=ce0c364387e3805fd58dedd440669f68db5a20b9 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/accept.8 pkg.content-hash=file:sha512t_256:3d1c4e7252042440f608acd7319f53223c4bbb1d18b100d604ff6ef53c3b0fca pkg.content-hash=gzip:sha512t_256:503407b599a1af96bd34fab97edb4f4ccb032809fd783d83de5153aabd3b37fc pkg.csize=1684 pkg.size=3962 restart_fmri=svc:/system/update-man-index:default
+file a3646035d45f7cc3df08bab6e2ca380be30976cf chash=f208e548548683ed28881f7610c1f5f5010dfd1f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/lpadmin.8 pkg.content-hash=file:sha512t_256:50c0475efa159d9575f1484d840093348a62abdb6d0e60ad3eb4217d491a605c pkg.content-hash=gzip:sha512t_256:3d2e71e8f7ecfdc8cf74f5ca3e86dc3ff4c1172fe3c4c92c9e2020d1dc8c517f pkg.csize=11645 pkg.size=41008 restart_fmri=svc:/system/update-man-index:default
+file d78ee731cf675ebaafe2429e3e092b370fdf3653 chash=cd0611854a2cac3ccb1272aff10699d1ba0c2358 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/lpmove.8 pkg.content-hash=file:sha512t_256:d73c9c862cfd09a515114a540157cbc45b8320240146c083e440c9b6a083087f pkg.content-hash=gzip:sha512t_256:8d37a52e40b3f83cfe38f829aee29ed571031cebd86899d32d762a7178a62bff pkg.csize=1803 pkg.size=4417 restart_fmri=svc:/system/update-man-index:default
+file dfc7998f0474218e49be5f6b35adcd1ffae17e74 chash=f4d8702f2bc1adcc00d61e6282937525936b1635 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/print-service.8 pkg.content-hash=file:sha512t_256:22929761dcfb892006e92afa8c29582a233cf722b581f22a5f26a9e3939014fc pkg.content-hash=gzip:sha512t_256:17d2652f8a6946b8e0eeb609a014083f0ac2dab96b8ec7a2db340bbfcbb61785 pkg.csize=1381 pkg.size=3556 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man8/reject.8 restart_fmri=svc:/system/update-man-index:default target=accept.8
+legacy arch=i386 category=system desc="client configuration files and utilities for the print service" hotline="Please contact your local service provider" name="Solaris Print - Client, (usr)" pkg=SUNWpcu vendor=Illumos version=13.1,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/runtime/perl-542@5.42.3-2026.0.0.1 type=require
+depend fmri=pkg:/runtime/perl@5.42-2025.0.0.2 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require
+depend fmri=runtime/perl-542 type=require

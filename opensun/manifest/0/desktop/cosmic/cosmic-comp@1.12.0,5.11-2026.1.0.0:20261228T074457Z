@@ -1,0 +1,30 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-comp@1.12.0,5.11-2026.1.0.0:20261228T074457Z
+set name=pkg.summary value="COSMIC Wayland compositor"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-comp
+set name=info.source-url value=https://github.com/pop-os/cosmic-comp.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0-only pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+dir group=bin mode=0755 owner=root path=usr/share/cosmic
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.WindowRules
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.WindowRules/v1
+file 367dd736c2d4191a6538b5b01ba6bcc2b87a1c22 chash=3ac858b5b4228f7abc60c99391a577d85bef9fb1 group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.WindowRules/v1/tiling_exception_defaults pkg.content-hash=file:sha512t_256:ba4584db78d41e4eda752f2da96f96ebb608ae0678c4743d1c80f2f71254ace7 pkg.content-hash=gzip:sha512t_256:edcc34cb8a9d592d58aa8805171455080fdeb348b29684b56b0801dfb02765c5 pkg.csize=659 pkg.size=1894
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/v1
+file fbf7eb581facfe20bc38a28826e0bfce8f95edc1 chash=c13ede3f365297637371b5ccfc709a11f40a3193 group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/v1/defaults pkg.content-hash=file:sha512t_256:3caf0af8c572c8c63e6cb3c585aac1591d7ceb60b91e0c25667742cbed083ec2 pkg.content-hash=gzip:sha512t_256:18aa7b0cd696f2e972b39b5eb23e5e9a8219ec7f625622679cccebd939be155a pkg.csize=1014 pkg.size=6925
+file 2c3847aada610ab4bce0de92c9a1f1c8d88b54e1 chash=58404f0798912aa95620df7185a9d138e9772299 elfarch=i386 elfbits=64 elfhash=c614a0adf2f5b0318e3bcf39fcedb8da27f0dc4e group=bin mode=0755 owner=root path=usr/bin/cosmic-comp pkg.content-hash=gelf:sha512t_256:9de178b57ff33f3cd5bec512e32b3005db80fdf92bd6574528d7ce32ab6c77b8 pkg.content-hash=gelf.unsigned:sha512t_256:9de178b57ff33f3cd5bec512e32b3005db80fdf92bd6574528d7ce32ab6c77b8 pkg.content-hash=file:sha512t_256:8ac1cf04dc7900fdb4947d94591d4b7085032ec777f85c31f8f9dbf91dd73766 pkg.content-hash=gzip:sha512t_256:ea3fcc35a88eaadbe42dd4fe86ccd99ef56bd74ded8e13450dccd060e5c1a5ee pkg.csize=29697954 pkg.size=101882848
+depend fmri=pkg:/driver/opensun/bochs-drm type=optional
+depend fmri=pkg:/driver/opensun/evdev type=require
+depend fmri=pkg:/library/graphics/pixman@0.46.4-2025.0.0.0 type=require
+depend fmri=pkg:/library/libdisplay-info@0.3.0-2026.1.0.0 type=require
+depend fmri=pkg:/library/opensun/libinput@1.33.1-2026.1.0.0 type=require
+depend fmri=pkg:/library/opensun/libudev@0.4.1-2026.1.0.0 type=require
+depend fmri=pkg:/library/opensun/seatd@0.9.3-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/keyboard/data-xkb type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require
+depend fmri=pkg:/x11/server/xwayland type=require
+depend fmri=pkg:/library/opensun/mesa@26.3.3-2026.1.0.0 fmri=pkg:/x11/library/mesa@21.3.9-2025.0.0.3 type=require-any

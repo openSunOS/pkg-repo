@@ -1,0 +1,36 @@
+set name=pkg.fmri value=pkg://opensun/system/network/udapl/udapl-tavor@0.5.11,5.11-2026.1.0.0:20261228T074147Z
+set name=pkg.summary value="Sun uDAPL for Tavor (User)"
+set name=pkg.description value="Sun uDAPL provider for Tavor"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/init.d variant.opensolaris.zone=global
+file 81e088e1f43b6075992516653243d4b6b215f212 chash=3c2b9a7ff5dd9c13aea328674121c06821bf5e47 group=sys mode=0744 original_name=SUNWudaplt:etc/init.d/dodatadm.udaplt owner=root path=etc/init.d/dodatadm.udaplt pkg.content-hash=file:sha512t_256:382b53bf24906c10bf5f1101b10e40c35004902792267ac7b1ee005d495c595d pkg.content-hash=gzip:sha512t_256:2934750351c1e532ab9fa344bd4936e004a4cd0fc721b68000149b94fa915d97 pkg.csize=855 pkg.size=1776 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/rc2.d variant.opensolaris.zone=global
+hardlink path=etc/rc2.d/S81dodatadm.udaplt target=../../etc/init.d/dodatadm.udaplt variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 3aa33d251ba682896a8b57a7e6a05a736c05dfad chash=d76e05d9f481b8f14de21f9ab836c9bdf972bace elfarch=i386 elfbits=64 elfhash=3b742f4d812d6fb79266d96b225dd14bd10d2052 group=sys mode=0755 owner=root path=kernel/drv/amd64/daplt pkg.content-hash=gelf:sha512t_256:3adb42d99ccdebed7cbfedf8d09d64b8c2be16b2732a587d162b5870361e8de8 pkg.content-hash=gelf.unsigned:sha512t_256:3adb42d99ccdebed7cbfedf8d09d64b8c2be16b2732a587d162b5870361e8de8 pkg.content-hash=file:sha512t_256:7b2fb857aee0c5db014dd47dc49a97d3a3bd080904693c703175e7eb80659d95 pkg.content-hash=gzip:sha512t_256:e1b53f45c3c768a054a125a46b5da8b5b093ceb0084183845988477b9cd6d645 pkg.csize=56381 pkg.size=154176 reboot-needed=true variant.opensolaris.zone=global
+file b6c291dd846cc44ad793236f45dc340f2d3ab043 chash=79d2acd9f62158a479734286baa42c975a4fdb5c group=sys mode=0644 owner=root path=kernel/drv/daplt.conf pkg.content-hash=file:sha512t_256:6f6c5709dcedbcf84c35f60da5a22266f64ad19b56045342c9a67a633d1ffe09 pkg.content-hash=gzip:sha512t_256:7ecc66b4da3649ed5d78bf8b7fc17f5631986700ddc75a5268b0ac2be26e5931 pkg.csize=551 pkg.size=945 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/amd64 variant.opensolaris.zone=global
+file 4ee629c2b6e55a6f13760330f336ca65d38c874b chash=3219ae5e3ad6c067d4d843d789e8488d5d030b38 elfarch=i386 elfbits=64 elfhash=7174946914663e6d537d46615547dde9b5148a82 group=bin mode=0755 owner=root path=usr/lib/amd64/udapl_tavor.so.1 pkg.content-hash=gelf:sha512t_256:9e2b4b2a4fd2dfc5126f85ffb4a6abcba72bd1d85abf87e74fc849629dfdfbf5 pkg.content-hash=gelf.unsigned:sha512t_256:9e2b4b2a4fd2dfc5126f85ffb4a6abcba72bd1d85abf87e74fc849629dfdfbf5 pkg.content-hash=file:sha512t_256:741699a7c7278ac4428a674441349fc0617a325ba37213d415c5c37c85eef385 pkg.content-hash=gzip:sha512t_256:b532c5222cecc3e7521dc771b526c34aea93c21ea9ae2f551c9e5436554ac235 pkg.csize=103777 pkg.size=258864 variant.opensolaris.zone=global
+file 8912729d28581cda62097f6d96079fc4aa7c258f chash=f0d454a6d249e7c8271b7764bf8c820f9bfbf6df elfarch=i386 elfbits=32 elfhash=d9ddcbe5c84c45c40a2b321546f8c8fdaf2caa43 group=bin mode=0755 owner=root path=usr/lib/udapl_tavor.so.1 pkg.content-hash=gelf:sha512t_256:d766178ab03ba9cea525b063f6e5a21b7db180fedbb9c88e5a4bc589a8a93de6 pkg.content-hash=gelf.unsigned:sha512t_256:d766178ab03ba9cea525b063f6e5a21b7db180fedbb9c88e5a4bc589a8a93de6 pkg.content-hash=file:sha512t_256:9d4e463e3bfe67d1484294f20598309a12f302cf62fcb6a8f15935fb89229132 pkg.content-hash=gzip:sha512t_256:7acde87da1a0071f6f0ef95bd96c7d9c15a672ba0ddc7ecb48b726f236b9a343 pkg.csize=92552 pkg.size=217176 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share/dat variant.opensolaris.zone=global
+file 35294e5371569824e01afb4ac25526274b35be04 chash=7991dc87f54be0526acddfab1b5c2b764dde832e group=sys mode=0644 owner=root path=usr/share/dat/SUNWudaplt.conf pkg.content-hash=file:sha512t_256:e2fd21e69277def8fb5480ec999824b9e4e03ca30a80a8a0ea311407b01f6244 pkg.content-hash=gzip:sha512t_256:82e1fdb19d12b6edb8a55a9918fad109c5fbf979cb1ceb5dd23793dbf0b38506 pkg.csize=590 pkg.size=1145 variant.opensolaris.zone=global
+driver name=daplt perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Sun uDAPL provider for Tavor driver and registration script" hotline="Please contact your local service provider" name="Sun uDAPL for Tavor (Root)" pkg=SUNWudapltr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Sun uDAPL provider for Tavor" hotline="Please contact your local service provider" name="Sun uDAPL for Tavor (User)" pkg=SUNWudapltu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/network/udapl@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

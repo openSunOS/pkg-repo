@@ -1,0 +1,39 @@
+set name=pkg.fmri value=pkg://opensun/locale/ta@0.5.11,5.11-2026.1.0.0:20261228T074131Z
+set name=pkg.summary value="Tamil language support"
+set name=pkg.description value="Tamil language support"
+set name=info.classification value=org.opensolaris.category.2008:System/Localizations
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/locale
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_COLLATE
+file 2ffc3a35d0b5df8b0c83ab43d5d8defe0d932096 chash=0faffa4b6fc9ab637f001ff75abdfd5381e5064d group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_COLLATE/LCL_DATA pkg.content-hash=file:sha512t_256:f4980b69fca8afb92ded4f7e3f6ffadeda3b374d968c47e861823ffdf62f2061 pkg.content-hash=gzip:sha512t_256:a5db35822242487b63688725d2db4b47917aff6e4c0cb1f4629acf096d00b671 pkg.csize=1892 pkg.size=18132
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_CTYPE
+file 5bcf4ea596daaf54ef247c87f5fa52c13d615a0c chash=47082c2a6c8e8c554ad95645364287108dcbcba4 group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_CTYPE/LCL_DATA pkg.content-hash=file:sha512t_256:aa17d4ac017dcbeab330dfc19bac9181b63d2198ebca69fe13629218f512b147 pkg.content-hash=gzip:sha512t_256:f5632e0ce85b4c75791b1c0c3b4c4fd251cc17ee00091088e940ac7ff5bb5fcb pkg.csize=18036 pkg.size=48860
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_MESSAGES
+file 44f1a34a468445365e2980742140cdb0c6a93703 chash=47818e3bc8acc7fd2a69026b3d3ebdc5e7dd399e group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_MESSAGES/LCL_DATA pkg.content-hash=file:sha512t_256:1acbf62ba0a6d34948453af9826e9beed552bd72ede0bee0536617d6b99e6153 pkg.content-hash=gzip:sha512t_256:a55558a3caf428467ff4c59e79267a6840d4ca3152cfdd80ab6ec7655e5609ac pkg.csize=93 pkg.size=120
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_MONETARY
+file ac964fac032747944d79e1def117da5e6ed5ecaa chash=91bf873aead68412a71b103c3b47d246dbfddb2e group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_MONETARY/LCL_DATA pkg.content-hash=file:sha512t_256:560d226de6f89ad356e8cb3bac2d3e092f6b0b7187f8b6bb39bfe0ad07a8164f pkg.content-hash=gzip:sha512t_256:6bcddb925797de126b524e46772ebc9f3ce9c3070b459f292484b0edfbf20f77 pkg.csize=45 pkg.size=48
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_NUMERIC
+file d0e9f5530d2cfc7b2d84c1075d2771832cca6525 chash=d7ce70250764e6a47aacd8b1d5ab9ce86243c7e0 group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_NUMERIC/LCL_DATA pkg.content-hash=file:sha512t_256:12cb4ca2be16f2a269727c7950148e3a0b5db17bde8fa14a7ca97f116b4c89eb pkg.content-hash=gzip:sha512t_256:2615a121c6eb6f68227ff895fa71423d7067e08b745673427cfb3ec9b72353a2 pkg.csize=28 pkg.size=8
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_TIME
+file 0cbce1971fa8baebfbbc5b5961019bf035a2f51a chash=b86b7ccafc9faa26eb4ea57da7a752a2120ede45 group=bin mode=0444 owner=root path=usr/lib/locale/ta_IN.UTF-8/LC_TIME/LCL_DATA pkg.content-hash=file:sha512t_256:83592f9b0f112f185306de17dc90e77b1144f65426945f5a8974fce67ec52535 pkg.content-hash=gzip:sha512t_256:8f1c6034558fe9ed6faa0bfec859b4bb640c396a34d7f4b7c06ce3ba4f9f56d0 pkg.csize=306 pkg.size=767
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_COLLATE
+file 2ffc3a35d0b5df8b0c83ab43d5d8defe0d932096 chash=0faffa4b6fc9ab637f001ff75abdfd5381e5064d group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_COLLATE/LCL_DATA pkg.content-hash=file:sha512t_256:f4980b69fca8afb92ded4f7e3f6ffadeda3b374d968c47e861823ffdf62f2061 pkg.content-hash=gzip:sha512t_256:a5db35822242487b63688725d2db4b47917aff6e4c0cb1f4629acf096d00b671 pkg.csize=1892 pkg.size=18132
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_CTYPE
+file 5bcf4ea596daaf54ef247c87f5fa52c13d615a0c chash=47082c2a6c8e8c554ad95645364287108dcbcba4 group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_CTYPE/LCL_DATA pkg.content-hash=file:sha512t_256:aa17d4ac017dcbeab330dfc19bac9181b63d2198ebca69fe13629218f512b147 pkg.content-hash=gzip:sha512t_256:f5632e0ce85b4c75791b1c0c3b4c4fd251cc17ee00091088e940ac7ff5bb5fcb pkg.csize=18036 pkg.size=48860
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_MESSAGES
+file 44f1a34a468445365e2980742140cdb0c6a93703 chash=47818e3bc8acc7fd2a69026b3d3ebdc5e7dd399e group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_MESSAGES/LCL_DATA pkg.content-hash=file:sha512t_256:1acbf62ba0a6d34948453af9826e9beed552bd72ede0bee0536617d6b99e6153 pkg.content-hash=gzip:sha512t_256:a55558a3caf428467ff4c59e79267a6840d4ca3152cfdd80ab6ec7655e5609ac pkg.csize=93 pkg.size=120
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_MONETARY
+file d0a8454872dd02a7c436500b6cd60ee478c4e7e5 chash=c058ff3a43ad951d707fe5354d1d8b73694e9955 group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_MONETARY/LCL_DATA pkg.content-hash=file:sha512t_256:a4085769405a3c3e677f8d1f7c41f45c9d356261a3630bd465dcbd77d4c2724d pkg.content-hash=gzip:sha512t_256:f53eea6352f2181217ee7c94055c3e1d71e9d95056935866a6a199aed7748e36 pkg.csize=45 pkg.size=48
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_NUMERIC
+file d0e9f5530d2cfc7b2d84c1075d2771832cca6525 chash=d7ce70250764e6a47aacd8b1d5ab9ce86243c7e0 group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_NUMERIC/LCL_DATA pkg.content-hash=file:sha512t_256:12cb4ca2be16f2a269727c7950148e3a0b5db17bde8fa14a7ca97f116b4c89eb pkg.content-hash=gzip:sha512t_256:2615a121c6eb6f68227ff895fa71423d7067e08b745673427cfb3ec9b72353a2 pkg.csize=28 pkg.size=8
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_TIME
+file 5765244c77f80ec7f7a86605eac3175d8fcd5441 chash=24b0461585b5f300152d1f8a019e57e61c7942d5 group=bin mode=0444 owner=root path=usr/lib/locale/ta_LK.UTF-8/LC_TIME/LCL_DATA pkg.content-hash=file:sha512t_256:d9d7d472cdf780d481c9bfa7d53d2f82cd96de85b26a3bba4d26bf380c2b8c48 pkg.content-hash=gzip:sha512t_256:1f5d9a13f0f220cc46e5ca3033b98f4915effc3dad8b31c9eec15bf72a63ef7e pkg.csize=308 pkg.size=758
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 9425122e79ef5515a69d92efb3ec1b2e6acc62e3 chash=9111988ed79ef7771dc10def87705749d80f7f9d license=usr/src/data/locale/data/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:00658c0896c5d4f12d2d2b027b6673e51ecb09e6b29e0f2d21e1aff5c9a4233c pkg.content-hash=gzip:sha512t_256:92dca8dd09ff0e106bff0f222430b3ec1cd02149638cfc2c0b3ef597c8c875f2 pkg.csize=1304 pkg.size=2848
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

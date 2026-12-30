@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/zyd@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="ZyDAS ZD1211 USB 802.11b/g Wireless Driver"
+set name=pkg.description value="ZyDAS ZD1211 USB 802.11b/g Wireless Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d0afc7025831e26d1636ef5de1dbddae116fa910 chash=61ff9a4453bbbe925e68f855f1d17b0f779e9f41 elfarch=i386 elfbits=64 elfhash=64ceb7ffdd28c98a0a901aa203a22aa5ac3e9a63 group=sys mode=0755 owner=root path=kernel/drv/amd64/zyd pkg.content-hash=gelf:sha512t_256:85732dbb650b7483a9706a092cad644d98348619bb36a04851655aa5105dd319 pkg.content-hash=gelf.unsigned:sha512t_256:85732dbb650b7483a9706a092cad644d98348619bb36a04851655aa5105dd319 pkg.content-hash=file:sha512t_256:9dbd4f6b8bb230183feb4e2145c4830cdd0a7e4cccd9c46d0fc66791d70bbc62 pkg.content-hash=gzip:sha512t_256:fd998597188b44f26480af66efd34e69342e778c05bb496b08f59caca1966748 pkg.csize=28843 pkg.size=68088 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file dd0e62bb08fd738fc5c36f710fd37de30eedfdd0 chash=3111bcf4347ecdb85d37f5f70b19d4814eb67d8f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/zyd.4d pkg.content-hash=file:sha512t_256:d9b42114f39ae28a9fa40b59e4a63e4542af440d88e6c1ee58d7587f396f3463 pkg.content-hash=gzip:sha512t_256:549c1882ceb324e0af3124c45b8c5fa49a64ffc57c5b5b0bbc33f91751de6ae4 pkg.csize=1232 pkg.size=2322 restart_fmri=svc:/system/update-man-index:default
+driver alias=usbace,1211 alias=usbace,1215 alias=usb13b1,24 clone_perms="zyd 0666 root sys" name=zyd perms="* 0666 root sys"
+legacy arch=i386 category=system desc="ZyDAS ZD1211 USB 802.11b/g Wireless Driver" hotline="Please contact your local service provider" name="ZyDAS ZD1211 USB 802.11b/g Wireless Driver" pkg=SUNWzyd vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 263fedc5474bc5adb7765e6caa3bd8ea865acb39 chash=75787ec50de7700573dc1497922e8b9a2759fe76 license=usr/src/uts/common/io/zyd/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:9dc093d1a7fd332e3e5f914b0bca701b638d67696ba997bc92cff5e01ebb17db pkg.content-hash=gzip:sha512t_256:7c1cab82e6c2ab24fbc364098cb7b1f43e77a162d62006d88c1dcf09c7f495c1 pkg.csize=1223 pkg.size=2607
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

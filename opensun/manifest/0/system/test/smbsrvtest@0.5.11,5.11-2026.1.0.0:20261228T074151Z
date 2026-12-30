@@ -1,0 +1,31 @@
+set name=pkg.fmri value=pkg://opensun/system/test/smbsrvtest@0.5.11,5.11-2026.1.0.0:20261228T074151Z
+set name=pkg.summary value="SMB Server Functional Tests"
+set name=pkg.description value="SMB Server Test Suite"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests
+file 5bc0360d623281eeeade5ceb85d1797f8cb1a739 chash=8f2f8e46c903d361771159de1ede16e92e7f030b group=bin mode=0444 owner=root path=opt/smbsrv-tests/README pkg.content-hash=file:sha512t_256:dd4a1ba243624c55a8731c0800df68652ed6f8e10b2b61ae75399b848b53e114 pkg.content-hash=gzip:sha512t_256:d85d636af8b7ff756eb064bad9f28bfad56a4494996b890a6dffe16a2cd21f3d pkg.csize=1598 pkg.size=3685
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests/bin
+file 29cd46dde635e06b3219542fb8063190efc627e9 chash=5554324b81b04ee96dea905011ce3ca362e30eae group=bin mode=0555 owner=root path=opt/smbsrv-tests/bin/run_smbtorture pkg.content-hash=file:sha512t_256:19a9fe9bd05db38bdacf80839ed73a2e6c5434069720415340d2d480f29a04d7 pkg.content-hash=gzip:sha512t_256:41e9dbb7f2c0d65eea13b14cda36360b507ebdbec6a2b2a1d343ebfdb7c5b48b pkg.csize=3050 pkg.size=8836
+file 5390690963c85ebf93ff6b642ebd756cc7d07864 chash=35601c9a62292f9f62139e5e710e2bc4c2b8883e group=bin mode=0555 owner=root path=opt/smbsrv-tests/bin/smbsrvtests pkg.content-hash=file:sha512t_256:39806a74c775824ceade6a35928610245dc373d9d5c5fa6d38cbe58d1da267e0 pkg.content-hash=gzip:sha512t_256:38e55a224495e78929f0f3ac05488fdea87d35abe09c3dc956e4be8b4f1ccb2d pkg.csize=630 pkg.size=1116
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests/include
+file 6b5bbf02923652d97ee615661502b12d0bf05d4a chash=4e52ba1548f89e5f595b1ec22746b1d6ed44d8f9 group=bin mode=0444 owner=root path=opt/smbsrv-tests/include/default.cfg pkg.content-hash=file:sha512t_256:855d61976ca2ac074e0e12572c9eadcf52e4b11cc4693d68ce46d97627470f07 pkg.content-hash=gzip:sha512t_256:960e04ac095031d5715cfa57ff5cdfc35996ad22c2184045b5bcce56e683e9ac pkg.csize=428 pkg.size=691
+file 7531a02ae2298447818299a1d5a46d2112aca921 chash=ac74ee4e519a06d4073db58ec27f0ca8fab053de group=bin mode=0444 owner=root path=opt/smbsrv-tests/include/smbtor-excl-rpc.txt pkg.content-hash=file:sha512t_256:b4f25b7becd626c6484236f6716902b72027993f0a25a556f8f05a8fcf50e26a pkg.content-hash=gzip:sha512t_256:27b7c70d2aaf536c82574f508cb4fc120a80110be2e352feef0d3ceaaf1ea581 pkg.csize=1035 pkg.size=2619
+file 03e9b1932b2b70e5f9f55b223aedf366e5777800 chash=5c2eab3ab184553cab61a92a1f83b4dd1a8a15a6 group=bin mode=0444 owner=root path=opt/smbsrv-tests/include/smbtor-excl-smb2.txt pkg.content-hash=file:sha512t_256:f11c2107fc9041e6f2587caaceabc3d02217f43813c0decfb3d9532ce6585816 pkg.content-hash=gzip:sha512t_256:f7a9daf93203bd7044e9fe19a833d48de1c72c8970b21172d7e968db5f6da281 pkg.csize=488 pkg.size=858
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests/tests
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests/tests/smb_sid
+file 79746d9d2af85821baafac062afa35257a1ee082 chash=50bd483ea8b54b0449cdca5fe62dd1151798cdcf elfarch=i386 elfbits=64 elfhash=9c0e2b158296bc96a0a743ea861685a71b15e865 group=bin mode=0555 owner=root path=opt/smbsrv-tests/tests/smb_sid/large_sids_kern pkg.content-hash=gelf:sha512t_256:60fefdb6b0818fbd807b8e23ebef85344b34090ee67acdb6230d68367cd7956a pkg.content-hash=gelf.unsigned:sha512t_256:60fefdb6b0818fbd807b8e23ebef85344b34090ee67acdb6230d68367cd7956a pkg.content-hash=file:sha512t_256:42dff9ccd2cee41a092cd2ee21e1be3c58e7e9087febdb18318be7e70e4f8429 pkg.content-hash=gzip:sha512t_256:d4f0806ef2bb144b441a330394cd4d57b384af5e9f3d6f73f31bb5c8d9e3ea40 pkg.csize=6049 pkg.size=19488
+file b26c94c07848913248ed18263d1791203920d644 chash=f8c4ebe8397a6da5a75bfc34bd73af8b61b1f12b elfarch=i386 elfbits=32 elfhash=870571aadcf1deb157ae8bfa7152ece6b7e4d7f3 group=bin mode=0555 owner=root path=opt/smbsrv-tests/tests/smb_sid/large_sids_lib pkg.content-hash=gelf:sha512t_256:cca8e3eac85b6a952833e563f0f50c16514f0acb62919ea8bfafde826412b494 pkg.content-hash=gelf.unsigned:sha512t_256:cca8e3eac85b6a952833e563f0f50c16514f0acb62919ea8bfafde826412b494 pkg.content-hash=file:sha512t_256:f534ae3fa338e3d1f55b20f3cc2b13ad97fad37b2f47c21a2aeb0fc71f1adca8 pkg.content-hash=gzip:sha512t_256:da5aeae76b5ec82d9baffb08cdc727e735001760f4b10d1bed43c77b31bbd95d pkg.csize=4052 pkg.size=12752
+dir group=bin mode=0755 owner=root path=opt/smbsrv-tests/tests/smbtorture
+file 404d7fd942d9efa2707e1caef409da68c289aabc chash=07f20ec9487992eb32f9cc6b07b3fade03e2802d group=bin mode=0555 owner=root path=opt/smbsrv-tests/tests/smbtorture/runst-rpc pkg.content-hash=file:sha512t_256:4b61d0263faeab90f6117010aae955b3c950f3d85aacca89133832ec55e19680 pkg.content-hash=gzip:sha512t_256:945ff79a54bdd80ea4c067a128fd51fccb5bcf714b40e06b929c6a1f86b141f9 pkg.csize=1036 pkg.size=1909
+file 942fdd02f7710f226b5b69885624bc331fd79fd4 chash=4e3cc9449eeb750b8d1191a47458c74f5e35adbf group=bin mode=0555 owner=root path=opt/smbsrv-tests/tests/smbtorture/runst-smb2 pkg.content-hash=file:sha512t_256:37ff2ec31ca69bd858f39e2abca2da6d0e2bb3e60c5f4c612b602b48915f3c95 pkg.content-hash=gzip:sha512t_256:5788634dde4a9aada59e5531e5a1ff761189155efe67642d5f664560be5c22d7 pkg.csize=1024 pkg.size=1910
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=service/network/samba type=optional
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/runtime/python-39@3.9.25-2026.0.0.1 type=require
+depend fmri=pkg:/service/file-system/smb@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=runtime/python-39 type=require

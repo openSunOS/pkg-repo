@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rtw@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="realtek 8180L 802.11b driver"
+set name=pkg.description value="realtek 8180L 802.11b driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file ac20c8a04a21b1ca7e240e1b5e686aa0b7751247 chash=7026ddb136a0615cca909f6a64b4b1b8617c31a6 elfarch=i386 elfbits=64 elfhash=cf63bbe552595f14a0aa8bbc727ed10ae5936d01 group=sys mode=0755 owner=root path=kernel/drv/amd64/rtw pkg.content-hash=gelf:sha512t_256:3004240b7fdcb8b61052f0b7e1a19fa6a1fe5a91e5a5eb677586bf032e5d8437 pkg.content-hash=gelf.unsigned:sha512t_256:3004240b7fdcb8b61052f0b7e1a19fa6a1fe5a91e5a5eb677586bf032e5d8437 pkg.content-hash=file:sha512t_256:b1fed07a3c05d84c4b76c675448e108393198480c1b1c722af6472f6a94be60d pkg.content-hash=gzip:sha512t_256:4508aa84e2aa7cb16a9be303be9973fef5a58ff4e5da808f426f36b58c6a2f4b pkg.csize=25787 pkg.size=61272 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 3dba2a54d6c428490ae02bbbbcb1cdf60be5eae2 chash=0a89d689568ff8780248be01d4a143e571b89983 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/rtw.4d pkg.content-hash=file:sha512t_256:0b2a4727c9514d207746b286690e22308429f7e6eedbc41689250aad97c4486a pkg.content-hash=gzip:sha512t_256:947a2473452d7dc80660824f8a03c696c6bb71a0dbd84a087efe4b287798fa27 pkg.csize=1166 pkg.size=2173 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci10ec,8180 clone_perms="rtw 0666 root sys" name=rtw perms="* 0666 root sys"
+legacy arch=i386 category=system desc="realtek 8180L 802.11b driver" hotline="Please contact your local service provider" name="realtek 8180L 802.11b driver" pkg=SUNWrtw vendor=Illumos version=11.11,REV=2009.11.11
+license bf1965e72a5f0b3af2dbf8d63c1a16f25d08a46f chash=f13ee35e4975cd4309910f6e1548eb8eeab4e53f license=usr/src/uts/common/io/rtw/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:2da0402ac9e804ec00adf9814d77c81d612f29ad43b7d07d42ce19513cf48bd1 pkg.content-hash=gzip:sha512t_256:63baf6ac707f721f2072305d070e50c7490b297631548f72d82327baa6d13e7e pkg.csize=1366 pkg.size=4151
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

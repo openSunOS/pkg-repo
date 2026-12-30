@@ -1,0 +1,29 @@
+set name=pkg.fmri value=pkg://opensun/service/network/telnet@0.5.11,5.11-2026.1.0.0:20261228T074135Z
+set name=pkg.summary value="Telnet Server Daemon"
+set name=pkg.description value="Telnet Server Daemon"
+set name=info.classification value=org.opensolaris.category.2008:System/Services
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/default
+file 0e972710a9ff9e2c0cc974a8c53e82af985585b3 chash=8cae41f8ca2610e5ef46038bd41e683360a84313 group=sys mode=0644 original_name=SUNWtnetd:etc/default/telnetd owner=root path=etc/default/telnetd pkg.content-hash=file:sha512t_256:4b3ec9b43867828b1b459f78227039391ccccc597f60016f9da26c0ff2f8b647 pkg.content-hash=gzip:sha512t_256:d4c2f759f8382b58e666e9ccb5ed550312cf95726073f98482596247068b2524 pkg.csize=717 pkg.size=1311 preserve=true
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 00088c745236376812164db20344d16d33254466 chash=14ac6f8e0f94d58a21bdf4662f81459f7f7ef19a group=sys mode=0444 owner=root path=lib/svc/manifest/network/telnet.xml pkg.content-hash=file:sha512t_256:135f12dc56355e3f56a312c8ba44cc5e0043f4c83605ea866107be20cd7e4322 pkg.content-hash=gzip:sha512t_256:85954a8e26509a348a7fc4deddc9bc1ba310318cbb378198321c922ec62de44c pkg.csize=1394 pkg.size=3421 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file b685f4a15ee317e194fd81cb06fd354c8ba5b5b2 chash=90e9bd984837f9b7aeb90d58166fef93218ff8e9 elfarch=i386 elfbits=32 elfhash=84ed035bd3e7b326be3e2a663f8531045e53d7e5 group=bin mode=0555 owner=root path=usr/sbin/in.telnetd pkg.content-hash=gelf:sha512t_256:8243960024207e51ec67b1b279b39a82dff5bd220fc33268d30aee5777d71aad pkg.content-hash=gelf.unsigned:sha512t_256:8243960024207e51ec67b1b279b39a82dff5bd220fc33268d30aee5777d71aad pkg.content-hash=file:sha512t_256:43bb0c5dbbb3e65c895758d22f66ca9448344bab77c9a455f2939f9696045f04 pkg.content-hash=gzip:sha512t_256:5ec2e873c017785bfba070c9c72c0442a573eb87d3e414c04c5a17e422725dd3 pkg.csize=26394 pkg.size=57336
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 87975d1a9b4a11cb651d66c87b037f428c8689ae chash=ec1df71f2a4a7b95994c438b737fee309df29399 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/in.telnetd.8 pkg.content-hash=file:sha512t_256:344233d6a643aba4515902057b215ef3a5f143fe354d578c83b151aac57b50bd pkg.content-hash=gzip:sha512t_256:b6625926de93addacc61de244fd420bffb4914adb5e84048b8bef382261aae84 pkg.csize=4293 pkg.size=12256 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man8/telnetd.8 restart_fmri=svc:/system/update-man-index:default target=in.telnetd.8
+legacy arch=i386 category=system desc="Telnet Server Daemon (Usr)" hotline="Please contact your local service provider" name="Telnet Server Daemon (Usr)" pkg=SUNWtnetd vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Telnet Server Daemon (Root)" hotline="Please contact your local service provider" name="Telnet Server Daemon (Root)" pkg=SUNWtnetr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/telnet value=svc:/network/telnet:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/security/kerberos-5@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

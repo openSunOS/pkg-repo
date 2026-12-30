@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/igc@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel I225/226 Ethernet Driver"
+set name=pkg.description value="Intel I225/226 Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 1ac5d16b53592f21c318ba6e47f83308929e5924 chash=0afa4f6e1024af6feb0065bb58a5fca31ac1e82a elfarch=i386 elfbits=64 elfhash=3f7433bc298709308a5eaea9e5d0533719365f7d group=sys mode=0755 owner=root path=kernel/drv/amd64/igc pkg.content-hash=gelf:sha512t_256:97e68a692f04180b1a28882627b6badb443b27132ca412d32532bbfaadc4733f pkg.content-hash=gelf.unsigned:sha512t_256:97e68a692f04180b1a28882627b6badb443b27132ca412d32532bbfaadc4733f pkg.content-hash=file:sha512t_256:cafa8985f95bfd9d10ac777290ab45a5adcbbada7f90081e7d2fe9b22211e984 pkg.content-hash=gzip:sha512t_256:aa94861d08821fd5e706767e6143050111ac90c53c57e9bfab00b1d7bec5bf51 pkg.csize=45625 pkg.size=133456 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 1e33c6e047ed56d9fbb45bfc8ba250d2cbb99a5b chash=41579a4d29e1d569fdb99ca07b24f5df8a4298aa facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/igc.4d pkg.content-hash=file:sha512t_256:517667708cf4ac6b9f3025656514fbc74a228475a3d9b9a62106e22816672660 pkg.content-hash=gzip:sha512t_256:87824e4ffb5261d6881dc7892146dba674d832cb23b80e890b0e339a7cd3a30a pkg.csize=968 pkg.size=1734 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex8086,d9f alias=pciex8086,125b alias=pciex8086,125c alias=pciex8086,125d alias=pciex8086,125e alias=pciex8086,125f alias=pciex8086,15f2 alias=pciex8086,15f3 alias=pciex8086,15f7 alias=pciex8086,15f8 alias=pciex8086,15fd alias=pciex8086,3100 alias=pciex8086,3101 alias=pciex8086,3102 alias=pciex8086,5502 alias=pciex8086,5503 name=igc
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 853a7c5f003ceca25cfb99356b316c5021bf65c8 chash=292c2577338d6aa719e5853f2d515451b154cb0f license=usr/src/uts/common/io/igc/core/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:6b66cda6baca06d4989f367e98ab9f89e87a6094e6d0371bf6ab3756514342a8 pkg.content-hash=gzip:sha512t_256:342778b5beb3ff939f3f4242c9a4244a7d668f892b006fdb7dea28ef53c64fea pkg.csize=827 pkg.size=1602
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

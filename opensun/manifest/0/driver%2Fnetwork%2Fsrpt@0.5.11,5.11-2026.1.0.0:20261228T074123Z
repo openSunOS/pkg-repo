@@ -1,0 +1,52 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/srpt@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Sun SRP COMSTAR Port Provider"
+set name=pkg.description value="Sun SRP COMSTAR Port Provider"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file a2508c0a94b8b058c2e99cdc15ccf05b87611948 chash=4cee0f730ff9144ed1dc072c64734c1293579c23 elfarch=i386 elfbits=64 elfhash=0d486a961f3c1f65363d5c34642a2c58fde6becc group=sys mode=0755 owner=root path=kernel/drv/amd64/srpt pkg.content-hash=gelf:sha512t_256:011df40b76eefc9191f0d553e5b62226fe26f72afb135834fad578c0552541b4 pkg.content-hash=gelf.unsigned:sha512t_256:011df40b76eefc9191f0d553e5b62226fe26f72afb135834fad578c0552541b4 pkg.content-hash=file:sha512t_256:5fe326441083c7ea2615281f458d1f06a992bf2b86b76bbe5644573c80e308b2 pkg.content-hash=gzip:sha512t_256:016a55b1ad189b2c19cb8c2ec9f6ad6ad363409d7a187706ae4b573cc6150c3a pkg.csize=39887 pkg.size=96704 reboot-needed=true variant.opensolaris.zone=global
+file 51655275841b0950cd9640853bb6edc073fc1ff7 chash=db7b998ca28b14503c72b1581cee7ef3056c32df group=sys mode=0644 owner=root path=kernel/drv/srpt.conf pkg.content-hash=file:sha512t_256:a84ad519e38d22fd669955825a18b0080af1c2b739b4e85b06d768cad4652713 pkg.content-hash=gzip:sha512t_256:1c4d7294564a87139f34d79f5ed7ff8d0c7e566c2b0388cf25ade075603823a1 pkg.csize=551 pkg.size=943 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb/amd64 variant.opensolaris.zone=global
+file 9a69c5127bd452278b947c605a082f3fc4e70254 chash=8b4140126ccf45a1dff5c112bc13ed80e843522b elfarch=i386 elfbits=64 elfhash=afef4b9f987e38f33d3fb6971b7bc13cf6175158 group=sys mode=0555 owner=root path=kernel/kmdb/amd64/srpt pkg.content-hash=gelf:sha512t_256:15ecb1ade8e9afa00c3b5fcd8ab355cc5cc22ee5fdbc68a1ffe6791db520f685 pkg.content-hash=gelf.unsigned:sha512t_256:15ecb1ade8e9afa00c3b5fcd8ab355cc5cc22ee5fdbc68a1ffe6791db520f685 pkg.content-hash=file:sha512t_256:993b39047fffd0e4f33831f56ddbf20e8efefc3d8aaa491a8d661e6f7a11992a pkg.content-hash=gzip:sha512t_256:568cf6a6368d3537d674c1ae99780de799bd45a814b40d0767a4395713008cca pkg.csize=12945 pkg.size=19120 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system/ibsrp variant.opensolaris.zone=global
+file d2a84f1e18680229c65c279800bc737e8abb5a27 chash=689f7990f2b4eb3da7b55de84646417d315bffcf group=sys mode=0444 owner=root path=lib/svc/manifest/system/ibsrp/target.xml pkg.content-hash=file:sha512t_256:46399d2a153e50418cd1bf7556eddaad6364b61a32d51bc857c6a4b7c2f70520 pkg.content-hash=gzip:sha512t_256:bae17ff70e2bf34ace61581785c6dd1780adefec24d2208d0f47856c2c8b763b pkg.csize=1126 pkg.size=2452 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file 14f909e4d85ed37fba2316d11cd211b633db7ecc chash=53f6376760935d7e0d900f079567cb1df55dfcce elfarch=i386 elfbits=32 elfhash=fff1fa6ad1c37d684b89961419e0eca2b39d61eb group=bin mode=0555 owner=root path=lib/svc/method/svc-srpt pkg.content-hash=gelf:sha512t_256:2b1f0ccdb4da24b7efc3ca52842ed24b3481383c61c6ecbae8fd68519043a661 pkg.content-hash=gelf.unsigned:sha512t_256:2b1f0ccdb4da24b7efc3ca52842ed24b3481383c61c6ecbae8fd68519043a661 pkg.content-hash=file:sha512t_256:26e8c8a6d9f908b2528b5073bfe8054d5b14bb83d6ced52340de8b7595cf6b17 pkg.content-hash=gzip:sha512t_256:c78ecfb9fb1f7df2274e2b3ac6696ed80eca82fbe4372b26ef8d70d5cff98094 pkg.csize=3869 pkg.size=12656 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 604d981dbb6120df45bee8a6abff60c0cec4445f chash=e7a58153fee73689eb96c82174855d717b550e01 group=bin mode=0644 owner=root path=usr/include/libsrpt.h pkg.content-hash=file:sha512t_256:dc9ec54df65d0abeecbf5f443c5194ade45191ad87c0362de27b1d7058c391f3 pkg.content-hash=gzip:sha512t_256:d78fa068cbf921279af20b876b8e7c405fb95dbc800328e4f566a3e46ddc1fdb pkg.csize=1494 pkg.size=4924
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libsrpt.so target=libsrpt.so.1
+file bb64f81d186d64742d3e68e500a8cab34c7bab8d chash=a68454dd66e3908b187b3ac0385eacaf8bee8aca elfarch=i386 elfbits=64 elfhash=27df12a83d2d96012c01c02ac2cc6611c66c9afe group=bin mode=0755 owner=root path=usr/lib/amd64/libsrpt.so.1 pkg.content-hash=gelf:sha512t_256:a0e4f3938040dcb26b1872ac6030f4214d8c95763a116495fd7a3df8b3ccf3a4 pkg.content-hash=gelf.unsigned:sha512t_256:a0e4f3938040dcb26b1872ac6030f4214d8c95763a116495fd7a3df8b3ccf3a4 pkg.content-hash=file:sha512t_256:9ef8ea6d59beae2f129a74c2f00f86c1992aa910578d6dd583e42d76a87b8357 pkg.content-hash=gzip:sha512t_256:1200b8200261f43e0c0f7156014deef23dab96af66e856c96ef3d984d21d49a3 pkg.csize=5189 pkg.size=18936
+link path=usr/lib/libsrpt.so target=libsrpt.so.1
+file 97732c7f486a885dfca2dfb3f7984d74d2489bb7 chash=770ab48f598133ea3a0be7517bc244e3f971e889 elfarch=i386 elfbits=32 elfhash=f8a4acb3d8b7acadac2d0a8f9bccca607440313c group=bin mode=0755 owner=root path=usr/lib/libsrpt.so.1 pkg.content-hash=gelf:sha512t_256:76a7f573f3ed07ce4228cfdbc0eda91b575c767fb7ee75c3a0e5c4dd6be713ff pkg.content-hash=gelf.unsigned:sha512t_256:76a7f573f3ed07ce4228cfdbc0eda91b575c767fb7ee75c3a0e5c4dd6be713ff pkg.content-hash=file:sha512t_256:14dff348b5032d6be3760b95108ac7bd51022c5e42c6168dbb39d959edc4462f pkg.content-hash=gzip:sha512t_256:41ad0a58d8fbdc6fd6598ed2bea8d3f532b6052f708a03549e1e8ceedc0ca71b pkg.csize=4759 pkg.size=13316
+dir group=sys mode=0755 owner=root path=usr/lib/mdb
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm/amd64
+file dddebb8d44618e7aa7bb6db3ad76585372e4c852 chash=caa41e6b5c27507bcfc33e52dbbb72e4f7133fe7 elfarch=i386 elfbits=64 elfhash=abf48bb08e7f294c4ea2b00f8ca20a4e377b0f4a group=sys mode=0555 owner=root path=usr/lib/mdb/kvm/amd64/srpt.so pkg.content-hash=gelf:sha512t_256:7489b630e5937b08ce57a2e29f02992f73c8c56bf2d0b08cdfee9576549d9b01 pkg.content-hash=gelf.unsigned:sha512t_256:7489b630e5937b08ce57a2e29f02992f73c8c56bf2d0b08cdfee9576549d9b01 pkg.content-hash=file:sha512t_256:81fdbe8abbc48e1cbcfca5de43412f51380b981c99da2aa4c1a8c17c2aa566b7 pkg.content-hash=gzip:sha512t_256:896f7a1e71a4fbcd9909c53cfda917f81a5826644bd80e99facf53137e22960f pkg.csize=15159 pkg.size=39768
+dir group=bin mode=0755 owner=root path=usr/sbin
+file cd78e5e2f39fdd10716ed34ea2e803ec05e1d153 chash=d3c644ed8f6d379faaf129752a7fdbbfd7e9de41 elfarch=i386 elfbits=32 elfhash=fc727416cf7e9f363e04af312c35ffca3fe44bb0 group=bin mode=0555 owner=root path=usr/sbin/srptadm pkg.content-hash=gelf:sha512t_256:be652b3072613cb2db52d51bac05ecaa474d9959cbb328e23d8f8acf738c9858 pkg.content-hash=gelf.unsigned:sha512t_256:be652b3072613cb2db52d51bac05ecaa474d9959cbb328e23d8f8acf738c9858 pkg.content-hash=file:sha512t_256:59a85d63c045377370b43acbafbe76dc9be2cde8f41a8f0c11e805b9e00f86d8 pkg.content-hash=gzip:sha512t_256:faf8014334cf2d91e20347b4a9b61fd9d07c0dbe56885ac06a739386b04ff95d pkg.csize=6706 pkg.size=18100
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file f0761177aa246084121f43fde6349f68b2a08d60 chash=6a3e583e23641fc16b7c853354fbe09fdd74d34e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/srpt.4d pkg.content-hash=file:sha512t_256:a09f05d3197ed6b11ffdf3d24d064151ec28abec0f67a47ab26bbcca85e491f2 pkg.content-hash=gzip:sha512t_256:e175023e73055ac7a4a2ff69a2c9cb82f74483b60c3d2fd27b29be36f85dfed2 pkg.csize=1144 pkg.size=2289 restart_fmri=svc:/system/update-man-index:default
+driver name=srpt perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Sun SRP COMSTAR Port Provider (Root)" hotline="Please contact your local service provider" name="Sun SRP COMSTAR Port Provider (Root)" pkg=SUNWsrptr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Sun SRP COMSTAR Port Provider utilities (Usr)" hotline="Please contact your local service provider" name="Sun SRP COMSTAR Port Provider utilities (Usr)" pkg=SUNWsrptu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/ibsrp/target value=svc:/system/ibsrp/target:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/storage/stmf@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

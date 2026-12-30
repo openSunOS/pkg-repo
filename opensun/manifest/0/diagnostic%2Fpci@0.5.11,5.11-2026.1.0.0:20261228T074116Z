@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/diagnostic/pci@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="PCI Utilities"
+set name=pkg.description value="PCI Utilities"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/pci
+file c5a97cf7021ba5e5f567c29cc2bd29020944a7c7 chash=6f484294f62dc2d198e1360ebb9ced357a5ac3b7 elfarch=i386 elfbits=64 elfhash=a4a11c745c3ec7ceaceb297b7ac78f6202a9ccf4 group=bin mode=0555 owner=root path=usr/lib/pci/pcidb pkg.content-hash=gelf:sha512t_256:d85b20e9606702a252d1a8b8d30710b56989413779a3d98005fc2c9f398edc05 pkg.content-hash=gelf.unsigned:sha512t_256:d85b20e9606702a252d1a8b8d30710b56989413779a3d98005fc2c9f398edc05 pkg.content-hash=file:sha512t_256:5b16e230b86280b290fde157bb904463c27b8ff89b2508fd8ba72405ea606467 pkg.content-hash=gzip:sha512t_256:864136788d7b0a443256571dd3070e07830d29ef52855f5959ba603044b6b2c4 pkg.csize=13507 pkg.size=38752
+file 15b1bb28554af0d8d7a09cefe31e0a5dd28ea6e1 chash=aa993e4ef3a21ec25f3283a10b5c1fb8a2ffba5a elfarch=i386 elfbits=64 elfhash=5e64a7ec12f2d871fd3bd4f130f4cd8ec4263cb2 group=bin mode=0555 owner=root path=usr/lib/pci/pcieadm pkg.content-hash=gelf:sha512t_256:e8b652a5259440b8bcffb14493c844149e487d97f851a8102c8476748200bbd5 pkg.content-hash=gelf.unsigned:sha512t_256:e8b652a5259440b8bcffb14493c844149e487d97f851a8102c8476748200bbd5 pkg.content-hash=file:sha512t_256:389946813044ad038b5913695ff52ae9a476c1f833df7c8c6db7f2a1e7871541 pkg.content-hash=gzip:sha512t_256:065e535202e5489d41cf8c3918fbf1400b9adee810f7f5436e617d5a612f45a0 pkg.csize=88270 pkg.size=1413424
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/fault-management@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

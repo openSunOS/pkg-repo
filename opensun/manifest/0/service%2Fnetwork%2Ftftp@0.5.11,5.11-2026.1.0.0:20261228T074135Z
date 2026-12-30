@@ -1,0 +1,30 @@
+set name=pkg.fmri value=pkg://opensun/service/network/tftp@0.5.11,5.11-2026.1.0.0:20261228T074135Z
+set name=pkg.summary value="Trivial File Transfer Server"
+set name=pkg.description value="Trivial File Transfer Server"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file a3e48ac52bfb27dc9dff09be12fc3bcbe4285179 chash=038eb051a1d064330d13c299187157af4b1583bf group=sys mode=0444 owner=root path=lib/svc/manifest/network/tftp-udp6.xml pkg.content-hash=file:sha512t_256:5d6697a814b968d8b08e06311fe5c6da04771678c6b786e9b90fc564552f9a29 pkg.content-hash=gzip:sha512t_256:f9ecbde921b064e6a600bb3707a817b41625099e68f472aaab95f45e7069a79c pkg.csize=943 pkg.size=2086 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 23c48e0dd5d56534f953d849687a3298e08f994f chash=db3fb68fa07b08af9f3661cf75442d3858bfb227 elfarch=i386 elfbits=32 elfhash=ad38a30db92be13c4b6ff3e41395aef651bc8989 group=bin mode=0555 owner=root path=usr/bin/tftp pkg.content-hash=gelf:sha512t_256:6b4c4dcc1af5b1929959e024396ea38a422847f42883b4ace5941803d68112c2 pkg.content-hash=gelf.unsigned:sha512t_256:6b4c4dcc1af5b1929959e024396ea38a422847f42883b4ace5941803d68112c2 pkg.content-hash=file:sha512t_256:e538e94ccb9f24fe47e97b9a13390897ec976c6cf43bae9bc170274bbac624cc pkg.content-hash=gzip:sha512t_256:2ae862015f76c0b161f9898d18ef29b2d9b309733fad0891eb850a3e4cd837a3 pkg.csize=15946 pkg.size=38392
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 3a44e13cc06dc4998d5d3803d72107688a0c79e8 chash=7dbffdfd95844eb9ae9c3da075fd402c8c5493f8 elfarch=i386 elfbits=32 elfhash=65fefdb0b1f90ec20656c3a5c2f5df2c700196f9 group=bin mode=0555 owner=root path=usr/sbin/in.tftpd pkg.content-hash=gelf:sha512t_256:31f964e3e712fbcdc92333742efeabcadd200b08e4c12de53a67ce08885cef27 pkg.content-hash=gelf.unsigned:sha512t_256:31f964e3e712fbcdc92333742efeabcadd200b08e4c12de53a67ce08885cef27 pkg.content-hash=file:sha512t_256:e2d407718ce5f5c88324adbfbb6ac4450a7bb7560078d5f06c1c45f2ddd88a4f pkg.content-hash=gzip:sha512t_256:22039c17289b8cb94832c87530b4323c26c5cb27c8b4ad9d6369d697245b778f pkg.csize=13642 pkg.size=32616
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file 8115ab78ec7d85999264a810ed5f6e82308b587c chash=e39ce9e39862b4740dde5b2981b51ac89161456c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/tftp.1 pkg.content-hash=file:sha512t_256:06fad38a680acca90807f1ea07dfad7cdd484f369fb33e2d04480ae9963d3798 pkg.content-hash=gzip:sha512t_256:1479737c349600fc1cdc34a54706759fc8389952f8eddc5ebd5368a11ce7b3ff pkg.csize=2823 pkg.size=7610 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 1bec29a666361198f096f9bb79ef723f7133d2e7 chash=8e66c7a35771ae4fef708ec2e2d9c40c503cee3b facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/in.tftpd.8 pkg.content-hash=file:sha512t_256:5570b2688cf0c65e34fa19f602a2bb641602a094b789d226f722ac372e84db02 pkg.content-hash=gzip:sha512t_256:8f2c60e22fcc960e60d3b8d2f8df85e09e9a0cb508f67022bde570a6a4340857 pkg.csize=1951 pkg.size=4175 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man8/tftpd.8 restart_fmri=svc:/system/update-man-index:default target=in.tftpd.8
+legacy arch=i386 category=system desc="Trivial File Transfer Server" hotline="Please contact your local service provider" name="Trivial File Transfer Server" pkg=SUNWtftp vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Trivial File Transfer Server (Root)" hotline="Please contact your local service provider" name="Trivial File Transfer Server (Root)" pkg=SUNWtftpr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/tftp/udp6 value=svc:/network/tftp/udp6:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/library/libtecla@1.6.0-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

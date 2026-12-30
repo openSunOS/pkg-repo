@@ -1,0 +1,32 @@
+set name=pkg.fmri value=pkg://opensun/driver/opensun/evdev@0.1.0,5.11-2026.1.0.0:20261228T074756Z
+set name=pkg.summary value="evdev and uinput for illumos (libinput input devices)"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:Drivers/Other Peripherals"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+driver name=evdev perms="event* 0600 root sys" perms="uinput 0600 root sys" perms="evdev-info 0644 root sys"
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=bin mode=0755 owner=root path=lib/svc/method
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file edd2237ec43489745a89eb784cc34c447cd5020f chash=564adfac9dd208725f128acc788fac05554e311e group=bin mode=0644 owner=root path=lib/svc/manifest/system/opensun-input.xml pkg.content-hash=file:sha512t_256:dfbfca9c01aabdaa7bbf07b0b8ea89e1335ba6c34a2f8acf2f3058087cda1891 pkg.content-hash=gzip:sha512t_256:e640146b0f8d100fd71ac7abd121f3473e5db979eec85ee9559b31334fddd8a6 pkg.csize=582 pkg.size=1165
+file a475726d1cfc97aa16c56d9652907167646bbc4e chash=a7f879c28032f9937481ff60115281b1265c7d96 group=bin mode=0555 owner=root path=lib/svc/method/opensun-input pkg.content-hash=file:sha512t_256:b0626051f145577c992a6f6c606d2d1ebaa057afdb0d5b10ae274a37cb8cb386 pkg.content-hash=gzip:sha512t_256:cfad21a45e6e9ecf7690da5e5e3d7ffecb14fd37c4c43261c6c8894fd5533c95 pkg.csize=352 pkg.size=610
+dir group=sys mode=0755 owner=root path=usr/kernel
+dir group=sys mode=0755 owner=root path=usr/kernel/drv
+dir group=sys mode=0755 owner=root path=usr/kernel/drv/amd64
+file d4428854afaf0cf147e641f1df9b26efc4c4bf4c chash=6bc7191b10394b32e1f6011a577cccead53d6b2f group=bin mode=0644 owner=root path=usr/kernel/drv/evdev.conf pkg.content-hash=file:sha512t_256:2432ae912cf353b23a8088b211e96f204c0013aa370bf4e716e27c5b1687e302 pkg.content-hash=gzip:sha512t_256:a9d270a66529c62e33442b6cd0d4164c94eb6a7f92b47a8f0f8017220deeb6e8 pkg.csize=107 pkg.size=110
+file c23b2b91b157c7ed585c2f5fcdb4687d37aa18d2 chash=ef2e3731cee4fefb84081c2eb3b6055de44625cf elfarch=i386 elfbits=64 elfhash=f96caada3816dbfa8ba90feb2d57f5efb067c608 group=bin mode=0755 owner=root path=usr/kernel/drv/amd64/evdev pkg.content-hash=gelf:sha512t_256:7a30551e7550f291090bcabf04b075365ac08c4fdd0d19d02c6067ae0d20c02f pkg.content-hash=gelf.unsigned:sha512t_256:7a30551e7550f291090bcabf04b075365ac08c4fdd0d19d02c6067ae0d20c02f pkg.content-hash=file:sha512t_256:e82b91eca7dbdde9260c51e3cbb249f68decb23b9bd153640913ff00ff4cdc96 pkg.content-hash=gzip:sha512t_256:9c34f6123ae0f52c160ca33e4ac8ff94ba3063266bed988d79a8ae43a4eba4bd pkg.csize=8071 pkg.size=33696
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/bin
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/libexec
+file c70c72643839ac85e48db6db6ed4ec75da791801 chash=005908c9366d0b6342e7cb27499d6c9316c30c87 elfarch=i386 elfbits=64 elfhash=4e132bd7b5d4d406942708c1f1d9ad563bae41e3 group=bin mode=0755 owner=root path=usr/lib/opensun/bin/evdev-dump pkg.content-hash=gelf:sha512t_256:0a6a0bd2a7399c8b1e428635a94cfdab14e316038edd17fa31af9b7ad50196ca pkg.content-hash=gelf.unsigned:sha512t_256:0a6a0bd2a7399c8b1e428635a94cfdab14e316038edd17fa31af9b7ad50196ca pkg.content-hash=file:sha512t_256:96abc57c471f66f8c2a99f30836314af956bcca113148c5d0c855f773e5e8009 pkg.content-hash=gzip:sha512t_256:d1be740db1fa1ce069c9ef28217d690af1bab3e28fc4fb269198baff92c1bb44 pkg.csize=4103 pkg.size=12680
+file 6460dc03dcad5059a1eb83a5213c907ad43e9f21 chash=b64242877e089ceeea7719e8e96077611d979628 elfarch=i386 elfbits=64 elfhash=54eefe2a571859bf54e2a027a289c10eb7b955f4 group=bin mode=0755 owner=root path=usr/lib/opensun/libexec/opensun-inputd pkg.content-hash=gelf:sha512t_256:547300b653bebde8ff1c173397ab386474010b49d8bc0840b7d8282279cc4dfc pkg.content-hash=gelf.unsigned:sha512t_256:547300b653bebde8ff1c173397ab386474010b49d8bc0840b7d8282279cc4dfc pkg.content-hash=file:sha512t_256:bef2642711def4402f2e553a1067191918dba8e1510d06d90c6dffec02b43be5 pkg.content-hash=gzip:sha512t_256:7a556e5b4bf5bda19466ed04180ff27edd1f62e83391c37d3518daa302a674cd pkg.csize=7331 pkg.size=19152
+set name=org.opensolaris.smf.fmri value=svc:/system/opensun/input value=svc:/system/opensun/input:default
+depend fmri=pkg:/SUNWcs@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library/g++-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

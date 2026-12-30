@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/system/library/storage/ima@0.5.11,5.11-2026.1.0.0:20261228T074145Z
+set name=pkg.summary value="Solaris IMA Software Initiator Plugin"
+set name=pkg.description value="SNIA iSCSI Managment API plugin library for iSCSI adapters"
+set name=info.classification value="org.opensolaris.category.2008:Applications/Plug-ins and Run-times"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libsun_ima.so target=libsun_ima.so.1
+file 2ebca6e3944286361679ac3285df3a8dc904e9dd chash=848d723e9efb9f11652419e27122a5fff6736c85 elfarch=i386 elfbits=64 elfhash=db7c0ca4169891cd22284bede3a94fc510fdbf1a group=bin mode=0755 owner=root path=usr/lib/amd64/libsun_ima.so.1 pkg.content-hash=gelf:sha512t_256:8836646082c5a9c15fe9baa40e47b060d660cca252b30b7c7a4541039ef34bbe pkg.content-hash=gelf.unsigned:sha512t_256:8836646082c5a9c15fe9baa40e47b060d660cca252b30b7c7a4541039ef34bbe pkg.content-hash=file:sha512t_256:362bc6c10811625f38ab94b2bc3c29f9362119b1eb1b1ba1bd825ea78ddc5d35 pkg.content-hash=gzip:sha512t_256:2a3438ef9f6880ab86be828807ce14bb78c518f16dbcd943a3e3e8342dbb9fc4 pkg.csize=31537 pkg.size=82472
+link path=usr/lib/libsun_ima.so target=libsun_ima.so.1
+file e28bfa9bb02637c8db5e0200469ccc26a14fcfac chash=72ad3a8811f08216136d4098e7838bf8ee5abe9c elfarch=i386 elfbits=32 elfhash=c032617669bb094019b9b6eeccf1801fdbb14e64 group=bin mode=0755 owner=root path=usr/lib/libsun_ima.so.1 pkg.content-hash=gelf:sha512t_256:3a42fda0437cfd88bb05c966b50e1e21af66a5296cdde1231b6fd4a8d16f247b pkg.content-hash=gelf.unsigned:sha512t_256:3a42fda0437cfd88bb05c966b50e1e21af66a5296cdde1231b6fd4a8d16f247b pkg.content-hash=file:sha512t_256:f88f036737d96cedd2bf12a104a45c44fbc2d99a9a04c6767a6106c05888d0e1 pkg.content-hash=gzip:sha512t_256:645e3a15454eaf222dc2e124d68cf8f9d3a867e82240b0ebf84857f5de8cb31f pkg.csize=27521 pkg.size=66640
+legacy arch=i386 category=system desc="SNIA iSCSI Managment API plugin library for iSCSI adapters" hotline="Please contact your local service provider" name="Solaris IMA Software Initiator Plugin" pkg=SUNWima vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="SNIA iSCSI Managment API plugin library for iSCSI adapters (Root)" hotline="Please contact your local service provider" name="Solaris IMA Software Initiator Plugin (Root)" pkg=SUNWimar vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license c371f1c0c6e5a5f59ff3d4c8ed567f2001498384 chash=8b3aa0262523758edabfb3eaf37c50f33111c489 license=usr/src/lib/libima/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:cf5b0b88527e32a392d4762074eba0b645fee409c6239dc644a498ae0380d8b4 pkg.content-hash=gzip:sha512t_256:5c4d5e973be1acaf3d8fd92042c88395b11b76ab34b71be8116d41d36c6af392 pkg.csize=7778 pkg.size=23959
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audiols@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="Creative Audigy LS Audio Driver"
+set name=pkg.description value="SunOS audio device driver for Creative Audigy LS"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 5cbac85e3bf19e39f7fa6ab947f50ffd16ee24ae chash=181854d5ebaa581e2f051c08da576037f179e78d elfarch=i386 elfbits=64 elfhash=66580d96c6023eb910e9b2ef08775bb9455b421b group=sys mode=0755 owner=root path=kernel/drv/amd64/audiols pkg.content-hash=gelf:sha512t_256:807d73fbf51bdeef5c509d2e38bac6f7e63274fbe502e2b1965264640398a13e pkg.content-hash=gelf.unsigned:sha512t_256:807d73fbf51bdeef5c509d2e38bac6f7e63274fbe502e2b1965264640398a13e pkg.content-hash=file:sha512t_256:c80dfd1c290e1f3ea5c8217a13d6c9d0dd18250bdd75b173cdfd428cfbd85efb pkg.content-hash=gzip:sha512t_256:d98bd3ecdfe2212728f4f823a77eee4c97b717377b47d03a7f227f43b3b1e7e1 pkg.csize=8826 pkg.size=23592 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 4faba9183f35c6d74078a16b90762e42e4dbfce8 chash=bdcffcb06090a3a49a7f45de1e828508f66ecfb6 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audiols.4d pkg.content-hash=file:sha512t_256:f9fcfb922836731f06eeef290796f50d4d9a89bc35521fb308a8d0c9bdb89f38 pkg.content-hash=gzip:sha512t_256:47f71c5d095e35570d626d7ff06e1f97a25beeaa4f652741e1f96bfd6f1cfd25 pkg.csize=874 pkg.size=1566 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1102,7 name=audiols
+legacy arch=i386 category=system desc="SunOS audio device driver for Creative Audigy LS" hotline="Please contact your local service provider" name="Creative Audigy LS Audio Driver" pkg=SUNWaudiols vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/aac@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="Adaptec AdvanceRaid Controller SCSI HBA Driver"
+set name=pkg.description value="Adaptec AdvanceRaid Controller SCSI HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 40ee6c6f3d09d1230dceea0be652b17026499c79 chash=509504cc11da543360fbd8373f23c5fe6c4f4cc4 elfarch=i386 elfbits=64 elfhash=13961cb1d8dd785388818d63abd6222c252c7e12 group=sys mode=0755 owner=root path=kernel/drv/amd64/aac pkg.content-hash=gelf:sha512t_256:9fc2b060c0a3b378c96a5b3ac876b1786dcae139ab8d34c120a437ca96cad0b4 pkg.content-hash=gelf.unsigned:sha512t_256:9fc2b060c0a3b378c96a5b3ac876b1786dcae139ab8d34c120a437ca96cad0b4 pkg.content-hash=file:sha512t_256:e608b1331b3471a763ce4753f5b9a4902a5f861dcb8a4fbd54c884af7d09799f pkg.content-hash=gzip:sha512t_256:81a9807bb7d2f5c502f9700a05be8b0df2c0678f27d7868d6bffbd116a56dffc pkg.csize=44796 pkg.size=109208 reboot-needed=true variant.opensolaris.zone=global
+file e6525132306af0007ffe572fe965c2b1e9572ea0 chash=d2faeab72227c937ff5141a40bd25189489e18e6 group=sys mode=0644 original_name=SUNWaac:kernel/drv/aac.conf owner=root path=kernel/drv/aac.conf pkg.content-hash=file:sha512t_256:1828e33ab0f62cbe24ef4b4c075a01c8790d88ba247f2ab09f3b046756f5f4b2 pkg.content-hash=gzip:sha512t_256:0c46900eca35b395872392f143f3de8d4b7fb5a615ab0fbdb83b83aab68aefc3 pkg.csize=681 pkg.size=1244 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ce45881c25fa6a0fef07ce6d315fd2f563defc9a chash=7c1dd543a18c283d5ce63dfc339d6c7bf7ef8250 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/aac.4d pkg.content-hash=file:sha512t_256:a30282e8daee99d8fc3a4b646184e225768dfe13e9a24b98699a2a69dc67afb5 pkg.content-hash=gzip:sha512t_256:7a857524d72441a41dc20df821518732fd60491700626e2c86379a37b10ee830 pkg.csize=1232 pkg.size=2447 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1028,3 alias=pci1028,a alias=pci9005,285 alias=pci9005,286 alias=pciex9005,285 alias=pciex9005,286 class=scsi name=aac
+legacy arch=i386 category=system desc="Adaptec AdvanceRaid Controller SCSI HBA Driver" hotline="Please contact your local service provider" name="Adaptec AdvanceRaid Controller SCSI HBA Driver" pkg=SUNWaac vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license d33703a9da500bd3b558cc5d7d2582f84f1e1f80 chash=28bb4c5d2e852838f89c4352fa0327c1ea391437 license=usr/src/uts/common/io/aac/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:87779b335baec78e25a684a3a872d66dfb43b7f739b54d89c339cd245bb7015d pkg.content-hash=gzip:sha512t_256:0969057ab7f7dd1551f552369f051a7c5e504356efff180bec31625d7714053c pkg.csize=758 pkg.size=1495
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

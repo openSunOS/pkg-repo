@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/system/data/hardware-registry@2026.11.16,5.11-2026.1.0.0:20261228T074138Z
+set name=pkg.summary value="Hardware data files"
+set name=pkg.description value="ASCII databases describing various PCI, USB and other hardware"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=org.opensolaris.incorp-facet value=true
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=sys mode=0755 owner=root path=usr/share/hwdata
+file 6608bcf3815c02f892d58ac3791764044e3f720a chash=9623ceea87d9957cc5710331aee87196e8878007 group=bin mode=0444 owner=root path=usr/share/hwdata/efi.fixes pkg.content-hash=file:sha512t_256:3cb2d9f088b1dd7d3fb847c77c12491c652b6ce25dd3387f02cf6ffdf85b3446 pkg.content-hash=gzip:sha512t_256:774596719172a27b9a58307ed8ce9786ae2c41f399a77344d35fda4e5894f487 pkg.csize=1543 pkg.size=3482 preserve=renamenew
+file a9a5fa8644dd1bf8c14ca8e77d73854c1374369d chash=ea8810c276be28f769db8a467048dae323e90fe8 group=bin mode=0444 owner=root path=usr/share/hwdata/pci.ids pkg.content-hash=file:sha512t_256:7b40cd5b84b7ce513801e32afca8b245f1df958889169e7afbb2b44e6c5cecb9 pkg.content-hash=gzip:sha512t_256:b9b623abc85a98b62d53a93759c4afc2ba0cac0254b9c14ee82a9472c774fed6 pkg.csize=376749 pkg.size=1683483
+file 1030374bb22be91b9b8009f76960ee61844abc4c chash=3fab9834e04b46f27863bdb032a838fe6d01528f group=bin mode=0444 owner=root path=usr/share/hwdata/usb.ids pkg.content-hash=file:sha512t_256:2b00664dc2c378f180145560f90bd6ac52a7deccbc3f9dd99c6ab6df3b7b323b pkg.content-hash=gzip:sha512t_256:564b3abc960e8027304634f58dde7924ae5468b156feab2ef58d155f726bd8ce pkg.csize=254568 pkg.size=730605
+legacy arch=i386 category=system desc="ASCII databases describing various PCI, USB and other hardware" hotline="Please contact your local service provider" name="Hardware data files" pkg=SUNWhwdata vendor=Illumos version=11.11,REV=2009.11.11
+license 04c88627bfa039f997a7e39d640f00f557454442 chash=c88b692973b081ba12d07f4a8f61fe4f02845902 license=usr/src/data/hwdata/THIRDPARTYLICENSE.efifixes pkg.content-hash=file:sha512t_256:41fa9d1ac5e8eb9518e44988743f72c246b0500012b031e2c6d0610ddb0d9514 pkg.content-hash=gzip:sha512t_256:54dc86bf1e681c6ccede1e14ff98d46ce21e7f473efe4d263a33b0e2da075c67 pkg.csize=952 pkg.size=1744
+license e482b2004fc5a0eaa9937371640f8ab0cf75eb69 chash=6b2bc973d512f3611b03d0fc58571e4e0974e8c8 license=usr/src/data/hwdata/THIRDPARTYLICENSE.pciids pkg.content-hash=file:sha512t_256:65871ee6d933e1417e8183c8d29a171279cdd5f6dd76541894003f268d127404 pkg.content-hash=gzip:sha512t_256:d21602d8c30cb7df89a23439f5355c6a03e88d66fe6b71ca601630b21a6c6b89 pkg.csize=1271 pkg.size=2471
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/developer/debug/ctf@0.5.11,5.11-2026.1.0.0:20261228T074114Z
+set name=pkg.summary value="CTF Tools"
+set name=pkg.description value="Compact C Type Format (CTF) Tools"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file f05a77311164a9df80c8bd71dc5fa15ad965f9b3 chash=090cd31fdaca6bac11c2cbbd905ef6f5e6bcf54e elfarch=i386 elfbits=32 elfhash=2278b3c4df243b975390581b743cf9d64dc7dd41 group=bin mode=0555 owner=root path=usr/bin/ctfdiff pkg.content-hash=gelf:sha512t_256:54d70576a7d9a76d1caba1a6722342710e8554735bd3440ca141ae120081c49b pkg.content-hash=gelf.unsigned:sha512t_256:54d70576a7d9a76d1caba1a6722342710e8554735bd3440ca141ae120081c49b pkg.content-hash=file:sha512t_256:4c7ac6425f34c36b6502e6ff6672867cce551dd761270924518ecff5fac7490c pkg.content-hash=gzip:sha512t_256:385bdf8212300133e5336a1d040e512434cfb191871e6f51e522bf6a26cbe9c8 pkg.csize=6695 pkg.size=18000
+file efd133ed51f729ed32b6366750af5fd6febe42ae chash=d3ca1a1e2e14871246c48e8904a2b3869a721508 elfarch=i386 elfbits=32 elfhash=1fc535515d3e5e18091651b29db92f1c75fb8a80 group=bin mode=0555 owner=root path=usr/bin/ctfdump pkg.content-hash=gelf:sha512t_256:88ea0587d31ad4657a3be96673a48bad8a58451a4d0447ed43db1dcc583ee65c pkg.content-hash=gelf.unsigned:sha512t_256:88ea0587d31ad4657a3be96673a48bad8a58451a4d0447ed43db1dcc583ee65c pkg.content-hash=file:sha512t_256:5fa773d1c59ab5a69141230daba71510a81d6931d886296eddf1e247e61418a2 pkg.content-hash=gzip:sha512t_256:8ee4d113dad9ad33424f06772077665db37b158db8ffbfd83514b4505520697e pkg.csize=12921 pkg.size=36000
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file ad12301138ae1106ed1f239a790ec6a422f574fd chash=9f2abc36739c060eaf81eaef404297161dd7e755 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/ctfdiff.1 pkg.content-hash=file:sha512t_256:bb2e2bc80e0d8c6a17fabfdb3bab521a8014ac76a537b7b2e82914adf74c5638 pkg.content-hash=gzip:sha512t_256:e1c91c6ffc655636ddd876de957fbbbe25348d2634ac3a98927c07fb54dfec74 pkg.csize=2538 pkg.size=8545 restart_fmri=svc:/system/update-man-index:default
+file 76267221db3a0ae41eaa4d72ac46c4203b765f5e chash=2d9bc4819bfd8b8429fc98e2031916c37c78b803 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/ctfdump.1 pkg.content-hash=file:sha512t_256:006d501eecb93d90b913f096f18526656e665cd7e7c45167dff5d7b3ada38672 pkg.content-hash=gzip:sha512t_256:3f47eb6565049c369d619a6be339254b9b23fc03e8d67139a02be9fc8ebda89f pkg.csize=4162 pkg.size=11294 restart_fmri=svc:/system/update-man-index:default
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

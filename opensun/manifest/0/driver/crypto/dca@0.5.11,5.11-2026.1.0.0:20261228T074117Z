@@ -1,0 +1,35 @@
+set name=pkg.fmri value=pkg://opensun/driver/crypto/dca@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="DCA Crypto Accelerator"
+set name=pkg.description value="DCA Crypto Accelerator Supplemental Files"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file cb8e1d2932acf3d19dc0e5120f1335b3a1b8e83e chash=93f01fe3f55586aec3d087a7fe72a36b3cf3f9eb elfarch=i386 elfbits=64 elfhash=5197017ff1486d8e9c4543c97b2f12ec1dfdf3d9 group=sys mode=0755 owner=root path=kernel/drv/amd64/dca pkg.content-hash=gelf:sha512t_256:b85c06e09b9a69be92a4024002fd13bcfd0425b71355a0fc158734c30592f72b pkg.content-hash=gelf.unsigned:sha512t_256:b85c06e09b9a69be92a4024002fd13bcfd0425b71355a0fc158734c30592f72b pkg.content-hash=file:sha512t_256:f1613d2e370a9a0606a7fbbf421d0fd29539f3bb7bf66f29afdbf19ba6dfda97 pkg.content-hash=gzip:sha512t_256:51bf71b1793f7a7f217558cae23b2189621b0537b0c080dda1b83be49fc88e8f pkg.csize=30918 pkg.size=85296 reboot-needed=true variant.opensolaris.zone=global
+file 5034177ebbd27b2cb74cc1abcd9578d588ea08e2 chash=fc336a2ab04aa87b42d6a0fe837cf936940400fe group=sys mode=0644 original_name=SUNWdcaf:kernel/drv/dca.conf owner=root path=kernel/drv/dca.conf pkg.content-hash=file:sha512t_256:fddeadb721ceecbc44423c3189260759ede9ac0ea35370bc23cc8ac67ede161c pkg.content-hash=gzip:sha512t_256:b43331ebae655ab53c8881ada024f8c328292c690ebc62ba89d7e4daa67fae83 pkg.csize=536 pkg.size=919 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/fm
+dir group=bin mode=0755 owner=root path=usr/lib/fm/dict
+file 5bcccba35d5a759588a3270e25043498d507db65 chash=751b3b7904421f804b2552da8af157cb2ffed731 group=bin mode=0444 owner=root path=usr/lib/fm/dict/SCA1000.dict pkg.content-hash=file:sha512t_256:19e7b0f4f5e78e84d41100faeb66e77fee62231e5c5cf5eab4914ad3734f039d pkg.content-hash=gzip:sha512t_256:f26ea3d9c7fbef3f92844509a0b626c1d44d527c737ae1da08bd1bd78fa95529 pkg.csize=602 pkg.size=1018
+file 6cc655194cc74f69e869e589a59b0944498dd426 chash=e78b2c877ec7853874a6418239ec60df261d4ea6 group=bin mode=0444 owner=root path=usr/lib/fm/dict/SCA500.dict pkg.content-hash=file:sha512t_256:0267e3c13088a27a558473c2a8c8a791bf3d79c86aeec60968542f419d37874a pkg.content-hash=gzip:sha512t_256:6cdaca7618fae06a6b7b100b812ab5dd3aba9c6b9d0075d888bf997776f20e44 pkg.csize=601 pkg.size=1015
+dir group=bin mode=0755 owner=root path=usr/lib/fm/eft
+file 4c55ae6fa89f04eec5c6499845db984e9dc89761 chash=6491eaac77fb8ee53e3effc7a01e11e672731433 group=bin mode=0444 owner=root path=usr/lib/fm/eft/sca1000.eft pkg.content-hash=file:sha512t_256:27a649dd9f05113eaa4779dd319fda01bd0ebbae23ed7de31fd458c9cbf29700 pkg.content-hash=gzip:sha512t_256:db6435d0338927b792052d0ce58128264a0ba1f70be2bce9ca1cca60a93c18bb pkg.csize=295 pkg.size=1319
+file e059d5675129f40e821c30ccf1ec73a281d3f51b chash=8d95731dfe4428b3c1827bb6bdad78f19846a8ff group=bin mode=0444 owner=root path=usr/lib/fm/eft/sca500.eft pkg.content-hash=file:sha512t_256:5679bfb131535df232e004f4fccad05b64b4f8e743ba021442bb188362ab1c6a pkg.content-hash=gzip:sha512t_256:5fdb025b24bb710b17e023fc2ff6f4399056ac8aec229ac4ffb08ed9d719ef5c pkg.csize=292 pkg.size=1296
+dir group=bin mode=0755 owner=root path=usr/lib/locale
+dir group=bin mode=0755 owner=root path=usr/lib/locale/C
+dir group=bin mode=0755 owner=root path=usr/lib/locale/C/LC_MESSAGES
+file 90b33dca50ba3dbccaca56cc5828352afb715751 chash=612e79217101ae54846108924ba21072d256d822 group=bin mode=0444 owner=root path=usr/lib/locale/C/LC_MESSAGES/SCA1000.mo pkg.content-hash=file:sha512t_256:f3ce16b328e4528e7cf6fa82179556fa34d86e05ee3dccace487654cba208306 pkg.content-hash=gzip:sha512t_256:9ebd94934241131be1dbf9b2d59501db13b77cc9b7f27a3289eb29b5611e2a19 pkg.csize=667 pkg.size=1207
+file fc185a2ddb4c77c142cc22089379471f503bcf4f chash=e793e74d43d82ce3d93017195c71ca791036ff92 group=bin mode=0444 owner=root path=usr/lib/locale/C/LC_MESSAGES/SCA500.mo pkg.content-hash=file:sha512t_256:beef83659e731983a55f6a8c8d292f5bc56adce30d570af0513f0e13f1e8208a pkg.content-hash=gzip:sha512t_256:5b818f9048a9ea5fffa11ada008874e38e4f1a9067144a6350941e960bfaf611 pkg.csize=672 pkg.size=1199
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 08ac6dfc22dbd83d20a0a50623e6485ebad7dd17 chash=80d685acec1a2d721775da1023a0957242b39fac facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/dca.4d pkg.content-hash=file:sha512t_256:324f4acbc2dc6521c2d8e7dc54ddc2329c35c77b2ed0d827ea65515964d37b14 pkg.content-hash=gzip:sha512t_256:af78fc0065c84ad19d26893eea1428084501461195285504c33ddaf35a96d980 pkg.csize=1621 pkg.size=4409 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci108e,5454 alias=pci108e,5455 alias=pci108e,5456 alias=pci108e,5457 alias=pci14e4,5820 alias=pci14e4,5821 alias=pci14e4,5822 alias=pci14e4,5825 name=dca
+legacy arch=i386 category=system desc="DCA Crypto Accelerator Supplemental Files (usr)" hotline="Please contact your local service provider" name="DCA Crypto Accelerator (usr)" pkg=SUNWdcaf vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="DCA Crypto Accelerator driver" hotline="Please contact your local service provider" name="DCA Crypto Accelerator (Root)" pkg=SUNWdcar vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

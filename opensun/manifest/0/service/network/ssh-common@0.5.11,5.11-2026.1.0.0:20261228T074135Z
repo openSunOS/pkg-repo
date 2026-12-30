@@ -1,0 +1,25 @@
+set name=pkg.fmri value=pkg://opensun/service/network/ssh-common@0.5.11,5.11-2026.1.0.0:20261228T074135Z
+set name=pkg.summary value="Secure Shell (SSH) service."
+set name=pkg.description value="Provides SMF service for the Secure Shell (SSH) service which creates RSA and DSA host keys if they are not available and start or stop the sshd (Secure Shell daemon)."
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/ssh
+file 469a0c2df27dd64c484fdfc35147b5a0c1540e64 chash=9cba5d50a4ad91be5b539605e90b6fffec87c526 group=sys mode=0644 original_name=network/ssh:etc/ssh/ssh_config owner=root path=etc/ssh/ssh_config pkg.content-hash=file:sha512t_256:e882c50442f9388b7925420c584c0a86c15dcf5f2b4edd1ea5c7ac8502b90773 pkg.content-hash=gzip:sha512t_256:488cd17d3dba066ae6a078c43d3e952fa59feeef08361036463bd294a011695a pkg.csize=491 pkg.size=848 preserve=true
+file c91f72c4e63c3bac19e728e6ac2497f187d67f3d chash=c7be66509f0ce15fb68ce2ae771dd67ac195bb02 group=sys mode=0644 original_name=service/network/ssh:etc/ssh/sshd_config owner=root path=etc/ssh/sshd_config pkg.content-hash=file:sha512t_256:b558ebc0f2ce3ad0fa144aea167217a2bf8b8668896adedc7f74447fb8438cf5 pkg.content-hash=gzip:sha512t_256:b4392710d7f3c91c1cb35b0cdb0c3719947637863bf9bce9700c12a0d0570fe1 pkg.csize=2108 pkg.size=4609 preserve=true
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 6f3e313be113d012fbe1ff3e59355a8eaa6d4f45 chash=f1c9d0ed251026b98e89a7f76da4f4968322950b group=sys mode=0444 owner=root path=lib/svc/manifest/network/ssh.xml pkg.content-hash=file:sha512t_256:ac8e5b1f752c1f7d327194333d450a7d82a89ee0f8dd04d381b9f6630e7210ef pkg.content-hash=gzip:sha512t_256:ffd133839ccf64ede9f7d977beece8f33b60d15ef731dbd34399316b644ad28a pkg.csize=1621 pkg.size=4852 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=lib/svc/method
+file 2ff84589d6f25eec3591b9c054764b68644c99c5 chash=b20937cf995d0ae3d1badf004289f9c8e19339d9 group=bin mode=0555 owner=root path=lib/svc/method/sshd pkg.content-hash=file:sha512t_256:cb1ba2204aeace90a0e323ba4efef2635e78222cd091dcb9d9d616554b721ca5 pkg.content-hash=gzip:sha512t_256:afdc323317ac1c8573352b203b07a520147c81d9e2c0b5f3a213b4909e9f476a pkg.csize=1425 pkg.size=2943
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4
+license e692106ae2f2ce7d488f3e78ab7543a17bb551e9 chash=ded960db7c156955558dd8a2ca85e367ad9c3971 license=usr/src/cmd/ssh/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:b5fc0360c96adc3c3f40c63454a9bd43a2f31bba18fbea4c43a57fbc633097b2 pkg.content-hash=gzip:sha512t_256:1cd2527374fa654f8b6def000a399bdd6945f02deb12bef765c7b210ac77718f pkg.csize=3104 pkg.size=9945
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/ssh value=svc:/network/ssh:default
+depend fmri=pkg:/SUNWcs type=require
+depend fmri=pkg:/shell/ksh93 type=require

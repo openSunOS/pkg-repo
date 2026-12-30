@@ -1,0 +1,37 @@
+set name=pkg.fmri value=pkg://opensun/system/boot/network@0.5.11,5.11-2026.1.0.0:20261228T074137Z
+set name=pkg.summary value="Boot Server daemons"
+set name=pkg.description value="Boot Server daemons"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 0131d7fb86c630fb432e5c44fbba7e01030d1a93 chash=90c96cf7d355f386c2d2c9051c663bb9d41023f3 group=sys mode=0444 owner=root path=lib/svc/manifest/network/rarp.xml pkg.content-hash=file:sha512t_256:fea76a5333e00d0bdda8f7be977fa0605b48362acb96522a385779d11df42475 pkg.content-hash=gzip:sha512t_256:e32d1e11df44b7862e0c94221e5e84280db120b2ca3383d5e2291aa4f3bb3066 pkg.csize=1224 pkg.size=2793 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network/rpc
+file ca9251b59bed1a8d3b8aec7b5e173c2a2f179424 chash=d01872592fea9b0cbe015bf8fa19d73c7510759f group=sys mode=0444 owner=root path=lib/svc/manifest/network/rpc/bootparams.xml pkg.content-hash=file:sha512t_256:9ac9a10d5a24790e2ef179052020b32d1a2c7ca6e2ab07336beb56123cf41241 pkg.content-hash=gzip:sha512t_256:53ab09fd9abd28e1ce43340a0b346d08173d7d258a954b87d593df9e5f8a30d4 pkg.csize=1455 pkg.size=3701 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 474139f93b3ddbe6cdefbb31b779f13b777ff601 chash=b2f39aa30fd5bf0220a809f5bc2f78ab4f0a98f1 elfarch=i386 elfbits=32 elfhash=66e696c3e034429299ae27cd3d1b4156252b587a group=bin mode=0555 owner=root path=usr/sbin/in.rarpd pkg.content-hash=gelf:sha512t_256:48c118a04b7c966920c69dd451a8da8bb80a2e5683e61069a5cb1114f01645b5 pkg.content-hash=gelf.unsigned:sha512t_256:48c118a04b7c966920c69dd451a8da8bb80a2e5683e61069a5cb1114f01645b5 pkg.content-hash=file:sha512t_256:8c9e74963d73c1088c7edaf00430715990c64e4329e2c06e98bd9095db7bf72d pkg.content-hash=gzip:sha512t_256:6b7a292ae45a0fb39e5e0815b04d753587e892406a841d7d5b5e51b040c35739 pkg.csize=9716 pkg.size=22968
+file 221c191ee7e8f04dae03e94d1fe7686e9b98a16f chash=19ffd1ff7ab268935cdb06863384c2b149254955 elfarch=i386 elfbits=32 elfhash=f71148519b58d9988a367f61f08e73d7dc17b099 group=bin mode=0555 owner=root path=usr/sbin/rpc.bootparamd pkg.content-hash=gelf:sha512t_256:89af1a65a3c9ef0bf8f9acd6fe5b1d634293c9e06ee1b4eeecf06a588878e176 pkg.content-hash=gelf.unsigned:sha512t_256:89af1a65a3c9ef0bf8f9acd6fe5b1d634293c9e06ee1b4eeecf06a588878e176 pkg.content-hash=file:sha512t_256:9833e2dcde48ffa765570e1e760d58aef742c7c3db1d63611c1f15bb70d6e890 pkg.content-hash=gzip:sha512t_256:4324b63a52bfc12c786e2066f5f0d8c5b0aa21b35f98474eaf6f872a79500f1b pkg.csize=9550 pkg.size=23156
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4p
+link facet.doc.man=true path=usr/share/man/man4p/RARP.4p restart_fmri=svc:/system/update-man-index:default target=rarp.4p
+file f472c4e874d6aa43a4bcfa1b0a3021aa5ff5c995 chash=8bddde9f8a4c63ae6be63a64b1a33adfde59d922 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4p/rarp.4p pkg.content-hash=file:sha512t_256:68939575c8bf78c77a229c66c0fff922f80f8a8b069856574d3d81230ac060d3 pkg.content-hash=gzip:sha512t_256:8fe411c1eb8e224c90eb2829628b866a51c5fc768a4ee5c4523c1f47a929c7b7 pkg.csize=1154 pkg.size=2161 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file 6985cc6e0a99982c22a87efdfdb4cc1892659493 chash=e31479acc96d6ab1995e3fdf8f47d10ac41cf145 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/bootparams.5 pkg.content-hash=file:sha512t_256:b464df8338ca1a207a1ceb2fc4e740ccf04cf4f381b27f67ea6bbc463076e7bc pkg.content-hash=gzip:sha512t_256:416cffce43108f9ac2ed1376df9683083166cf418a50836055bd3dede2c2ec95 pkg.csize=2718 pkg.size=6958 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+link facet.doc.man=true path=usr/share/man/man8/bootparamd.8 restart_fmri=svc:/system/update-man-index:default target=rpc.bootparamd.8
+file 5eb4eaaa9acedacc50e0ede8ac139e1c880ebe8c chash=465d1a22a6acb599b31421eaba2552100b31fc18 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/in.rarpd.8 pkg.content-hash=file:sha512t_256:956eb49f9ecb68012e1f0147d32b4de9574c9b9229cb65cd93049a23e365b80d pkg.content-hash=gzip:sha512t_256:f4900237081a01ac92ddde9f26dbaaa035c539b54c329ddb3b84e7bcb9a3ef2d pkg.csize=1782 pkg.size=4169 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man8/rarpd.8 restart_fmri=svc:/system/update-man-index:default target=in.rarpd.8
+file 185aa35354ec24534252a3c7fa7f57d88ac5e017 chash=457c3a29790b2d555fc27ed693fc28856ce3c27d facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/rpc.bootparamd.8 pkg.content-hash=file:sha512t_256:400e0b0833f581744631620a73322fcf897572d8f453b1046fb93394ce89920b pkg.content-hash=gzip:sha512t_256:753b3df4d48c85ab4ecab40b29857a5fdd2c6f504bd063dab7a9ba6b5c4e315f pkg.csize=1273 pkg.size=2651 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Boot Server daemons (Root)" hotline="Please contact your local service provider" name="Boot Server daemons (Root)" pkg=SUNWbsr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Boot Server daemons (Usr)" hotline="Please contact your local service provider" name="Boot Server daemons (Usr)" pkg=SUNWbsu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/rarp value=svc:/network/rarp:default value=svc:/network/rpc/bootparams value=svc:/network/rpc/bootparams:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

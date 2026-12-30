@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/driver/misc/virtio@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Virtio core"
+set name=pkg.description value="Virtio core"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 99e2504c378f885fe0b7d3abeb8e6ee053d01982 chash=d2d25e4b1a3397697d2b3c0e079740f783c53b1f elfarch=i386 elfbits=64 elfhash=ed0b101a1c16c57fa1ffffb61da53c337276c37d group=sys mode=0755 owner=root path=kernel/misc/amd64/virtio pkg.content-hash=gelf:sha512t_256:a9d7f401afc71caa85d1285cf3a22e813905514a49a39ecd9910e21bc024751b pkg.content-hash=gelf.unsigned:sha512t_256:a9d7f401afc71caa85d1285cf3a22e813905514a49a39ecd9910e21bc024751b pkg.content-hash=file:sha512t_256:b63e2501f3b9ad1ba9c1030b65a7d84ffaf841eabbad935c06f2ec7fa5644b62 pkg.content-hash=gzip:sha512t_256:6aceb6a05607654ed7a48d8880a28999152f1c87f542c5305b6a4bd763c6f86a pkg.csize=19344 pkg.size=59792 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2110f5d58d75b6fdcae8e6ea5e3cd563c6263dbc chash=b6a884c365ab2539aceea891962dd003eaa30104 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/virtio.4d pkg.content-hash=file:sha512t_256:7564e2bcd58409ae4db82b05bcb8ec231fd4041cb6c575bbc383bb35e9d76b9e pkg.content-hash=gzip:sha512t_256:a091986c0bc7614ce939153121dd236e64644790210deb0560a41c7981c6304a pkg.csize=722 pkg.size=1257 restart_fmri=svc:/system/update-man-index:default
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

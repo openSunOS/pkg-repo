@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/system/library/security/gss/spnego@0.5.11,5.11-2026.1.0.0:20261228T074144Z
+set name=pkg.summary value="SPNEGO GSS-API Mechanism"
+set name=pkg.description value="SPNEGO GSS-API Mechanism"
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+dir group=bin mode=0755 owner=root path=usr/lib/amd64/gss
+file 54ff7e3ffbd1442af392caf22da89fe602fd9385 chash=41a72ef9212087f713d3e0cd0b0d6316225dba21 elfarch=i386 elfbits=64 elfhash=e6912105cae7ff59609df5e09b3d3adf6be73999 group=bin mode=0755 owner=root path=usr/lib/amd64/gss/mech_spnego.so.1 pkg.content-hash=gelf:sha512t_256:4595ef58c5732edfd56bb253887ccec7293fe1326797e11da648dab77c2e3fa5 pkg.content-hash=gelf.unsigned:sha512t_256:4595ef58c5732edfd56bb253887ccec7293fe1326797e11da648dab77c2e3fa5 pkg.content-hash=file:sha512t_256:169573b9509d796225c4ff04c95cd3b358f1368968569a4bdbd016b0e057181b pkg.content-hash=gzip:sha512t_256:84990587961006745ccfd693da8ef0b9d2a5464c49be8c8ba752fd4a69eed4cd pkg.csize=34091 pkg.size=88872
+dir group=bin mode=0755 owner=root path=usr/lib/gss
+file c8f17483dd0e654ca9ba944cc654e66575331534 chash=35003580c3893c567f328b823080fa2d98356c27 elfarch=i386 elfbits=32 elfhash=6af0812cbfa0a1e775898e524cd87ff990464ff7 group=bin mode=0755 owner=root path=usr/lib/gss/mech_spnego.so.1 pkg.content-hash=gelf:sha512t_256:82a2e64f8f2857126b12967fb003dfe2213dcfa0af8b5ca80b3f6e20682cf744 pkg.content-hash=gelf.unsigned:sha512t_256:82a2e64f8f2857126b12967fb003dfe2213dcfa0af8b5ca80b3f6e20682cf744 pkg.content-hash=file:sha512t_256:fea6ef75bd7e61405c55a5d7ab5bc0e405a0fd20059b61702ac5c35cbf00106a pkg.content-hash=gzip:sha512t_256:b74924584bdfbbca8fa98fffffa95822e93b3b9f0f63526b80390b4163c384ed pkg.csize=27021 pkg.size=62400
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man7
+file 1f2031eab4cf16787b5a247b3ed93e48ac38b031 chash=3d083d80a2693749e5026d8601b4d379f0d28d8f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man7/mech_spnego.7 pkg.content-hash=file:sha512t_256:567279e78467b7ced74edcd96374ccf1a18ebbed290df024ec1ee543a68bb837 pkg.content-hash=gzip:sha512t_256:69716be08ed00a6aaf1cc61189bbdb75f275a402da9486fe98e7e354f93e6494 pkg.csize=1623 pkg.size=3600 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="SPNEGO GSS-API Mechanism" hotline="Please contact your local service provider" name="SPNEGO GSS-API Mechanism" pkg=SUNWspnego vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/security/kerberos-5@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/security/gss@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

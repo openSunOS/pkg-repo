@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rwd@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Ralink RT2561/RT2561S/RT2661 IEEE802.11b/g Wireless Network Device"
+set name=pkg.description value="Ralink RT2561/RT2561S/RT2661 IEEE802.11b/g Wireless Network Device"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 001cb551f2d2711f257ca172b98d2dbfd1e4a1d7 chash=71be366bc4f4a9ff9429e7f983ffbcf4e3352b97 elfarch=i386 elfbits=64 elfhash=443e4d0b06b3be17bd014ebc7aee781f9fbefddf group=sys mode=0755 owner=root path=kernel/drv/amd64/rwd pkg.content-hash=gelf:sha512t_256:d0ad4a2d1a4ad88ec4278bd340cb6b57710132de9ce6e61f7821f7629e4ad5c7 pkg.content-hash=gelf.unsigned:sha512t_256:d0ad4a2d1a4ad88ec4278bd340cb6b57710132de9ce6e61f7821f7629e4ad5c7 pkg.content-hash=file:sha512t_256:0e518c3f01fec4ed27547e10d32ff3f80e97a9cf190b427768a5fde204233332 pkg.content-hash=gzip:sha512t_256:0f09ee47c94a73b4f47ce0b9414427626654cff7034bb79d6e4933e7ea8ded60 pkg.csize=27464 pkg.size=73968 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 9db5911e8e9b8066a82aa4a78ec00a96bf153952 chash=12999cccb4bead96a3c5bb3efa68403e7573a7e7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/rwd.4d pkg.content-hash=file:sha512t_256:f1eea0956c3abab2f7113b1d1114bebb5972f2c6e232753a4d23df1abf5b6000 pkg.content-hash=gzip:sha512t_256:c50e46a7215276cfbfbdf965fee741ead766f9ba06d623d8c53f3c24b0d5faca pkg.csize=1174 pkg.size=2250 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1814,401 clone_perms="rwd 0666 root sys" name=rwd perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Ralink RT2561/RT2561S/RT2661 IEEE802.11b/g Wireless Network Device" hotline="Please contact your local service provider" name="Ralink RT2561/RT2561S/RT2661 IEEE802.11b/g Wireless Network Device" pkg=SUNWrwd vendor=Illumos version=11.11,REV=2009.11.11
+license 8b37aa99b10f91ddf00a4923a219c77ac868b623 chash=7fe8b1b9c415f4a9ab916945c2d710d97f2c2e92 license=usr/src/uts/common/io/rwd/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:b81f65ce489adaafb1fe681d600b44efa0194a38bbb405c743291eba092217f9 pkg.content-hash=gzip:sha512t_256:baa2bb38834f602585ed468bb7f965a969fedbe9ae9a29b8f640e6559fac9483 pkg.csize=578 pkg.size=1641
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

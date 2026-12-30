@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/driver/graphics/dcam1394/devfsadm-dcam1394@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Sun IEEE1394 Video Conferencing Support"
+set name=pkg.description value="Sun IEEE1394 Video Conferencing support"
+set name=info.classification value=org.opensolaris.category.2008:System/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+dir group=bin mode=0755 owner=root path=usr/include/sys/dcam
+file 10cf7f3c596fbfc5854564d65abb21527c1dd80a chash=e0e8618dfe91edbfbf4036eb9ca363a85e8669c8 group=bin mode=0644 owner=root path=usr/include/sys/dcam/dcam1394_io.h pkg.content-hash=file:sha512t_256:0e06217144fa018d3d04a62bc46a32387135e7a793ead72f740f9c099778fc01 pkg.content-hash=gzip:sha512t_256:135ed51f9cd7063542e567f12b6d75006d5aa9afbe313286b1d4812d5b171c11 pkg.csize=1951 pkg.size=7324
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod variant.opensolaris.zone=global
+file a26f4a8f426d77808653b43bb0b0bfe5c29d5f75 chash=f0695b857d65c95d565091200a0e2ff377756165 elfarch=i386 elfbits=32 elfhash=c7844502b3772994a1f5d1399e3026db7b31a8e7 group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod/SUNW_dcam1394_link.so pkg.content-hash=gelf:sha512t_256:f4bae3ffce746c807744510547b9ef79dc4dc4584496d6d525830f34811ee45f pkg.content-hash=gelf.unsigned:sha512t_256:f4bae3ffce746c807744510547b9ef79dc4dc4584496d6d525830f34811ee45f pkg.content-hash=file:sha512t_256:22ff9656123d19bb46176abc8ced74dfacc834f11a1c43406b7a2eae60548eb5 pkg.content-hash=gzip:sha512t_256:4b81953d41eb5e76af5eef846b842affe8a3918c8d07c9b70f7824539c8c4956 pkg.csize=3499 pkg.size=12484 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 69486a85520c4810322772daef4636938b5e8de5 chash=35d972dfd1001904174197465293f95e9a5d980a facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/dcam1394.4d pkg.content-hash=file:sha512t_256:d8b39df1efbb496abd745c7efb0f7503405f4568945dcf2ec0851f831e7022f1 pkg.content-hash=gzip:sha512t_256:680d7225ca7885b8b7b9a274fbbb3fcbc4f44293e02b8dd154d44b2ef3754a99 pkg.csize=3903 pkg.size=18740 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Sun IEEE1394 Video Conferencing support" hotline="Please contact your local service provider" name="Sun IEEE1394 Video Conferencing Support (Usr)" pkg=SUNWfwdcu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

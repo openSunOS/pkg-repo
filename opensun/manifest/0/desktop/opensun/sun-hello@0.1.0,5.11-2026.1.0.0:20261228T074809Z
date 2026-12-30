@@ -1,0 +1,12 @@
+set name=pkg.fmri value=pkg://opensun/desktop/opensun/sun-hello@0.1.0,5.11-2026.1.0.0:20261228T074809Z
+set name=pkg.summary value="Minimal native Wayland client that draws the OpenSun sun"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:Applications/Graphics and Imaging"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+file ef0c1a74827d6921c822cabd1abcb60bb398f8d9 chash=1e55010650effebdc4b824eed61090bfa09ffb5e elfarch=i386 elfbits=64 elfhash=b60e4c6d70520fec9968fa26a71b66b75e54d63e group=bin mode=0755 owner=root path=usr/bin/sun-hello pkg.content-hash=gelf:sha512t_256:b694bd5e4d85b1a942448583803836fa1701b9cbc7d7440ed7f2a9b9e9d02d9a pkg.content-hash=gelf.unsigned:sha512t_256:b694bd5e4d85b1a942448583803836fa1701b9cbc7d7440ed7f2a9b9e9d02d9a pkg.content-hash=file:sha512t_256:ebbacd57bb043ee5262ead5c6c939bd47c690e435260d351c40fae7af2232128 pkg.content-hash=gzip:sha512t_256:fb54fce7bfc9257512036745170f070b9e11e26cd098bc28f719e4aeda190263 pkg.csize=9645 pkg.size=27520
+depend fmri=pkg:/library/wayland@1.26.0-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

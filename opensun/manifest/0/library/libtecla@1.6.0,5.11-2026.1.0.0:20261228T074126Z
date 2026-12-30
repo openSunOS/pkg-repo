@@ -1,0 +1,111 @@
+set name=pkg.fmri value=pkg://opensun/library/libtecla@1.6.0,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="Tecla command-line editing library"
+set name=pkg.description value="Tecla command-line editing library"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 0f81dd5f3f46f7e69369ee87d7f29ac4ad9e2c78 chash=514f75584e75a756847057f681ed824ec1277ba5 elfarch=i386 elfbits=32 elfhash=d64ea21516e3787e8e604ee88e0f9309eb8cf82d group=bin mode=0555 owner=root path=usr/bin/enhance pkg.content-hash=gelf:sha512t_256:a3c460654b7e5fd3f1912e43c10e01bccc34b05d2db882854b235cca9f3d37fe pkg.content-hash=gelf.unsigned:sha512t_256:a3c460654b7e5fd3f1912e43c10e01bccc34b05d2db882854b235cca9f3d37fe pkg.content-hash=file:sha512t_256:668113086cd3847a6ba14b3dd0d771a86a7b8cf4890a96b8f751f5da0d74e887 pkg.content-hash=gzip:sha512t_256:edca54c9c0d3b7a205eaa1a34351abc718c9a42328b5a3cb6e713ceda888b610 pkg.csize=6500 pkg.size=17920
+dir group=bin mode=0755 owner=root path=usr/include
+file 850036d5064f68b87cb89a3a6b44399ce65c180b chash=e7eabbb9a35caeb51f2c13da144ec7f91f6a585a group=bin mode=0644 owner=root path=usr/include/libtecla.h pkg.content-hash=file:sha512t_256:ae0d7a1829d444708402e8ad15878b5e01a7742ca5b416384777bb1dc989a479 pkg.content-hash=gzip:sha512t_256:7f7305dabfbe7641a95c103d492b7d2ca8d27fd06bb66e7cde7a9e5f89c1e6a3 pkg.csize=19867 pkg.size=83842
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libtecla.so target=libtecla.so.1
+file efe4714d4ca8c9996f5f93f6389339cc48dd0a5f chash=7c3f2b6445341dc5049808787c6cd77c927bdfdb elfarch=i386 elfbits=64 elfhash=814b4c6b390a0864ad107e5d54b1a2bad9df6575 group=bin mode=0755 owner=root path=usr/lib/amd64/libtecla.so.1 pkg.content-hash=gelf:sha512t_256:bbde0e7a32865487776026e4d6ea05e0c9618f6c3324aafbbd95191cd89a2e34 pkg.content-hash=gelf.unsigned:sha512t_256:bbde0e7a32865487776026e4d6ea05e0c9618f6c3324aafbbd95191cd89a2e34 pkg.content-hash=file:sha512t_256:a0a0ef2f8970399cc4278270920e28ea9ed1466788011ccdef3d8b853b90d87f pkg.content-hash=gzip:sha512t_256:f0bd08a229704056b491177f21e44f909006a2499c7b0df7d11ca22195f7020d pkg.csize=100985 pkg.size=257512
+link path=usr/lib/libtecla.so target=libtecla.so.1
+file 6a283fbe2d89df686fa9bdfcb18b2b5d66dadb5c chash=8430c31e1cd970de4586c04b34d56536c27df9b5 elfarch=i386 elfbits=32 elfhash=389bef94c947f6a5ad384e08f584f309fec6d89a group=bin mode=0755 owner=root path=usr/lib/libtecla.so.1 pkg.content-hash=gelf:sha512t_256:c2e0c37e8a545a07114c75d76848d0ab3c3d5ca8c9f333e8e45c8a2367415c95 pkg.content-hash=gelf.unsigned:sha512t_256:c2e0c37e8a545a07114c75d76848d0ab3c3d5ca8c9f333e8e45c8a2367415c95 pkg.content-hash=file:sha512t_256:b45a07788025bdcf4d87f68f201ca7b2399e6c5e85e2bc1d41e61ed9655c99ce pkg.content-hash=gzip:sha512t_256:c92636fd47417b5ebb0f10ea9260ef14b51ac9cbea08594a9967ba1ebe16929e pkg.csize=83375 pkg.size=189860
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file efe1b1b74c242d7f6b159bac387c6864e65fa726 chash=7a4bcc48f0a73813b853d5602f560b27fe6ee9f7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/enhance.1 pkg.content-hash=file:sha512t_256:c3a98ff30a5ddcc3e4580e4d9a9608ebf8eb239c365f14efec5cd763da0f8c52 pkg.content-hash=gzip:sha512t_256:c7b9ba80367cac07cc1170e687e54ea79f57e37c5cbda32dd8947768705b8c7c pkg.csize=1745 pkg.size=3648 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man3lib
+file c2e817e8d8a3d3db834b99caf569ea8833fd214e chash=7da12868ffc53644f0311d19f376d20b419f78ff facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3lib/libtecla.3lib pkg.content-hash=file:sha512t_256:5e10779a580599631e6e8aadf0295caee317a5d9d05cba39dfc614a92fa3b516 pkg.content-hash=gzip:sha512t_256:835a2f2ad48e4918868798bdb47cf0d68cdea9dfa09a12d7a370ca043147df99 pkg.csize=2350 pkg.size=5380 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cfc_file_start.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cfc_literal_escapes.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cfc_set_check_fn.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_add_completion.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_check_exe.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+file d4e0c9d8615350b75e21fb998830a938f3fe6ab6 chash=1eaaef17d76aa5e028eeb848600b3c0d6b20bddb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/cpl_complete_word.3tecla pkg.content-hash=file:sha512t_256:ba924d5650e85eede4acc600999be34619cfece5562ca91f311de2daa46926b2 pkg.content-hash=gzip:sha512t_256:76fde080adfd8ac4d63b1542b1e70514b77c654a10f2b7b515438bb042b8f485 pkg.csize=5744 pkg.size=17687 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_file_completions.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_last_error.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_list_completions.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_recall_matches.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/cpl_record_error.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_CplFileConf.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_ExpandFile.3tecla restart_fmri=svc:/system/update-man-index:default target=ef_expand_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_GetLine.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_PathCache.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_PcaPathConf.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/del_WordCompletion.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+file d6578aabe85c303e95a34fe6a2b91eb2f3e93cef chash=727cee6fec8e1029b47b322798182bf480527cbf facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/ef_expand_file.3tecla pkg.content-hash=file:sha512t_256:5ac43a9371438b1f5f53607506942629c6970b59d42a093be71802d738a5a8a3 pkg.content-hash=gzip:sha512t_256:25108a0a286629c2f046a0e22aa7d721b07b832e2049c1663b0a4f1721f44b4d pkg.csize=3909 pkg.size=9801 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/ef_last_error.3tecla restart_fmri=svc:/system/update-man-index:default target=ef_expand_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/ef_list_expansions.3tecla restart_fmri=svc:/system/update-man-index:default target=ef_expand_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_abandon_line.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_append_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_automatic_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_bind_keyseq.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_catch_blocked.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_change_terminal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_clear_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_completion_action.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_configure_getline.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_customize_completion.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_display_text.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_echo_mode.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_erase_terminal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_error_message.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+file 9999264f4f29ecb4300fe70c4875ce3bc88edbce chash=9d654625576064b7d87adf1f00d86a3500cec521 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/gl_get_line.3tecla pkg.content-hash=file:sha512t_256:a734dc39cf304ab9366f3197defe8bc22d1c7bb87a497249788a172f7bc6ad61 pkg.content-hash=gzip:sha512t_256:3f327bc102b5fc44fc586e23ccae9ddad5afbe5c0ab8eb44f34d60ea54e27d15 pkg.csize=24583 pkg.size=85599 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_group_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_handle_signal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_ignore_signal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_inactivity_timeout.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+file a62e224047cef73d3d5420d800d2a10509c712c7 chash=ce4b8329d2555c99af409c2b52427b8449f36aeb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/gl_io_mode.3tecla pkg.content-hash=file:sha512t_256:71901dc01791d09b1fb5084a492905e240fff0053f3e69550c97c39df082fbfc pkg.content-hash=gzip:sha512t_256:bde60d2d414f1a8ac7f9e457f4325c8c07d9d841700fe76347ddfbadf3f19c29 pkg.csize=7386 pkg.size=22173 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_last_signal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_limit_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_list_signals.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_load_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_lookup_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_normal_io.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_pending_io.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_prompt_style.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_query_char.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_range_of_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_raw_io.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_read_char.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_register_action.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_replace_prompt.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_resize_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_return_status.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_save_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_set_term_size.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_show_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_size_of_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_state_of_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_terminal_size.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_toggle_history.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_trap_signal.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_tty_signals.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_io_mode.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/gl_watch_fd.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+file 1b82c160b8bdb618ea0c7282e6d8fcc951734324 chash=75452937d2d1a5f70db563d2a162fd1bd914943b facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/libtecla_version.3tecla pkg.content-hash=file:sha512t_256:cccb11b4dcd3e23685415b27fb13e3778d82a909cb3067bcd83656b68f55a043 pkg.content-hash=gzip:sha512t_256:2e14b0896287f86936737f1a4ed993cd4c1cc994b6d554efda7734fcb8019114 pkg.csize=1638 pkg.size=3269 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/new_CplFileConf.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/new_ExpandFile.3tecla restart_fmri=svc:/system/update-man-index:default target=ef_expand_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/new_GetLine.3tecla restart_fmri=svc:/system/update-man-index:default target=gl_get_line.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/new_PathCache.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/new_PcaPathConf.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/new_WordCompletion.3tecla restart_fmri=svc:/system/update-man-index:default target=cpl_complete_word.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/pca_last_error.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+file 136bc1a799815475fb3a343c75a9bd12a632d580 chash=67100bfad1fdbc7bf2cafa8b7dc2aba310ebf779 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3tecla/pca_lookup_file.3tecla pkg.content-hash=file:sha512t_256:144a56225b15f9faab9aefe68bfd234d9640e426523a5f6ae667c7f264b5d481 pkg.content-hash=gzip:sha512t_256:b4c9f42f067b1241c421165163894bd23636da783adaf42f7d53a9eeec163fc6 pkg.csize=5192 pkg.size=13775 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3tecla/pca_path_completions.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/pca_scan_path.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/pca_set_check_fn.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/ppc_file_start.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+link facet.doc.man=true path=usr/share/man/man3tecla/ppc_literal_escapes.3tecla restart_fmri=svc:/system/update-man-index:default target=pca_lookup_file.3tecla
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man7
+file fbcc4554f8e3b7f8688baf895a7862542e5bfd88 chash=99b2b41bcbcb26efc753225cfe46a713bf9e21c5 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man7/tecla.7 pkg.content-hash=file:sha512t_256:3ce12a2eee53d7c0304c9ee3f19477f1bb22533865077af9d90fff2621666a2b pkg.content-hash=gzip:sha512t_256:67546711e5cef6427346c59ebd85f4ba7048243dffc854666e949a4e0d171cf0 pkg.csize=12457 pkg.size=53465 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man7/teclarc.7 restart_fmri=svc:/system/update-man-index:default target=tecla.7
+legacy arch=i386 category=system desc="Tecla command-line editing library" hotline="Please contact your local service provider" name="Tecla command-line editing library" pkg=SUNWtecla vendor=Illumos version=11.11,REV=2009.11.11
+license f46da461736d7101f38852c795d33543a0d39067 chash=419cb300216e076328a81257d4c2bd7caf5a7bc9 license=usr/src/lib/libtecla/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:9f56f5d0d62cb2953aaf0aba66c0c904a3e9b4a0bd454bdbf314f9f921b076a4 pkg.content-hash=gzip:sha512t_256:162663c8ae218bebef3b485a90ae55e93590a2f30c5ecab35f65e543f721b237 pkg.csize=878 pkg.size=1601
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

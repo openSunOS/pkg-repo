@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/system/library/storage/fibre-channel/libsun_fc@0.5.11,5.11-2026.1.0.0:20261228T074144Z
+set name=pkg.summary value="Sun Fibre Channel Host Bus Adapter Library"
+set name=pkg.description value="SNIA HBA library for Sun Fibre Channel adapters"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libsun_fc.so target=libsun_fc.so.1
+file bfdfaec17cfa747dd10acc959b397591ac8ff465 chash=f84858982645513c66bd7426d00a82a7375eefc8 elfarch=i386 elfbits=64 elfhash=793d174cc031f8b13c5dab3d8299a67aba1bc298 group=bin mode=0755 owner=root path=usr/lib/amd64/libsun_fc.so.1 pkg.content-hash=gelf:sha512t_256:8efe9db7a0d0b9f28ad513822f300fa66479b0d190861eb978b82c2ff29740ad pkg.content-hash=gelf.unsigned:sha512t_256:8efe9db7a0d0b9f28ad513822f300fa66479b0d190861eb978b82c2ff29740ad pkg.content-hash=file:sha512t_256:0c84d100bb493a495946b4062498ef3763b1afbb99c7b28ab8ba1ec3bf80349e pkg.content-hash=gzip:sha512t_256:def55e10579c89518b32ac090ce17e3417959dd688c7f61be6a788ad9c260ffc pkg.csize=102222 pkg.size=322128
+link path=usr/lib/libsun_fc.so target=libsun_fc.so.1
+file 7cf31be1f60ab1636cf1c25fe1c9386c4101021e chash=c286a7c4dcac1aa37d24d812a2cd86b658337219 elfarch=i386 elfbits=32 elfhash=4498c1f3708b7e7e4a040cd8a8f2daae6fcd50ff group=bin mode=0755 owner=root path=usr/lib/libsun_fc.so.1 pkg.content-hash=gelf:sha512t_256:5ab49548f2c4d77c1f3c5600c7932fd0641567d9001a90e555871463212939a4 pkg.content-hash=gelf.unsigned:sha512t_256:5ab49548f2c4d77c1f3c5600c7932fd0641567d9001a90e555871463212939a4 pkg.content-hash=file:sha512t_256:e0aa4558714575488a54d355bcce4845e7129c78d11e03597489adc7c6325734 pkg.content-hash=gzip:sha512t_256:f21d5fe3e66b03bb7a49cf04b26b1c6792b8c3c49bc58519ab3a9b9079ae2697 pkg.csize=107899 pkg.size=318292
+legacy arch=i386 category=system desc="SNIA HBA library for Sun Fibre Channel adapters" hotline="Please contact your local service provider" name="Sun Fibre Channel Host Bus Adapter Library" pkg=SUNWfchba vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="T11 FC-HBA library for Sun Fibre Channel adapters (root)" hotline="Please contact your local service provider" name="Sun Fibre Channel Host Bus Adapter Library (root)" pkg=SUNWfchbar vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library/g++-10-runtime@10.5.0-2026.0.0.3 type=require
+depend fmri=pkg:/system/library/gcc-10-runtime@10.5.0-2026.0.0.3 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

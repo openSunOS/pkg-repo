@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ntxn@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="NetXen 1Gb/10Gb NIC Driver"
+set name=pkg.description value="NetXen 1Gb/10Gb Ethernet Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 2d1f19467c7ef07f6253b7a94ba51ccfdc711766 chash=2194eee5d667c0395d8e9254f2a38ec01448fcac elfarch=i386 elfbits=64 elfhash=3d195764005758d364a192374db78a777a64713d group=sys mode=0755 owner=root path=kernel/drv/amd64/ntxn pkg.content-hash=gelf:sha512t_256:bfed9eaf52c941d1d3eaa641f647bf937869847b62f1a7abde64fe39a6e93eec pkg.content-hash=gelf.unsigned:sha512t_256:bfed9eaf52c941d1d3eaa641f647bf937869847b62f1a7abde64fe39a6e93eec pkg.content-hash=file:sha512t_256:2c5c97df427306394a07d3bc43fb121b409d5e34957fee3d68b0a3aa8ac3bdf4 pkg.content-hash=gzip:sha512t_256:058231e62558abd600c92827aa38d080fa52c7edc0da2d22b40044fe80727d63 pkg.csize=51538 pkg.size=151792 reboot-needed=true variant.opensolaris.zone=global
+file 86afa65ed3aa234279a310c0dbbf5426c553ad8a chash=11a58b869afe34439d031cd5c29602a6f045682f group=sys mode=0644 owner=root path=kernel/drv/ntxn.conf pkg.content-hash=file:sha512t_256:fb0c5cf2ecf3b1fa83ab02fba923bb820b53d1623838da1961938a7f06218379 pkg.content-hash=gzip:sha512t_256:6aa55ce23ccf3b87e82c7922eb7c887c98d1b05dc43087d30ffcf70168337419 pkg.csize=1279 pkg.size=3034 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file f10fd244fbfd8f6d58326e7b09281c64004462f3 chash=fbcb5a7faf6c3cfa7f48464c3c7a604eae8f9672 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ntxn.4d pkg.content-hash=file:sha512t_256:d5365139d8b448388257abd705920e3cfacb2ea2c1f523ab45a673891c579955 pkg.content-hash=gzip:sha512t_256:4f8b90d1597541df3a3c3353384af4019509965f30f28dafdcca7bba6171a8c8 pkg.csize=1644 pkg.size=3473 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci4040,1 alias=pci4040,2 alias=pci4040,3 alias=pci4040,4 alias=pci4040,5 alias=pci4040,24 alias=pci4040,25 alias=pci4040,100 name=ntxn
+legacy arch=i386 category=system desc="NetXen 1Gb/10Gb Ethernet Adapter Driver" hotline="Please contact your local service provider" name="NetXen 1Gb/10Gb NIC Driver" pkg=SUNWntxn vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 95f7fca74c9f71835961a5039739b2ca29f219d3 chash=dff1270ea844d005bb612e25552c9b1c9215c3df license=usr/src/uts/common/io/ntxn/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:67cd74ccade071088323b8a28ced0b75ed73ed6b64f605d9a18a88679991b91b pkg.content-hash=gzip:sha512t_256:eff0fda49f47bc596fee4dc6536a0f08149f08ae9527572f5e4307ec49b3652b pkg.csize=104 pkg.size=96
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

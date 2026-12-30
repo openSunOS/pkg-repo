@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/system/library/demangle@0.5.11,5.11-2026.1.0.0:20261228T074141Z
+set name=pkg.summary value="Symbol demangling support"
+set name=pkg.description value="Software libraries for demangling symbols"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file b534ab8c863a9584c59a36d1671e4496bc0a8644 chash=59594c697fb50f5cc6949cd8c8f4ce7d8bbfe6ab group=bin mode=0644 owner=root path=usr/include/demangle-sys.h pkg.content-hash=file:sha512t_256:bb9bbce0bc50507c5efdd5382db88a32ca2dfabed1b3b7bc97f8bea234521156 pkg.content-hash=gzip:sha512t_256:f63625c94c0994488a20cabb4ef00824936cb13ff4719289d10f722cc203cf03 pkg.csize=538 pkg.size=986
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libdemangle-sys.so target=./libdemangle-sys.so.1
+file cc815d3daa1130fb4236bf72764d4a338a2f2210 chash=59baff7e7e6c7c600c42c7f912d3adb77a186764 elfarch=i386 elfbits=64 elfhash=7bb5dee3303969d388eee9c9f6f7e54e2d140473 group=bin mode=0755 owner=root path=usr/lib/amd64/libdemangle-sys.so.1 pkg.content-hash=gelf:sha512t_256:7f79439dae63b0c21cdcc5470e0e9fa2742ac73ffca390976b7e8c08add862b9 pkg.content-hash=gelf.unsigned:sha512t_256:7f79439dae63b0c21cdcc5470e0e9fa2742ac73ffca390976b7e8c08add862b9 pkg.content-hash=file:sha512t_256:4094edd1b5e10b6e496057c93f5d02e16e478dccd6720e041c931bc840e9e31b pkg.content-hash=gzip:sha512t_256:9f0de3e9e4279d181bd70bf4ca4e520501449921e0236f058afc3e3e1e8f6a00 pkg.csize=57236 pkg.size=142192
+link path=usr/lib/libdemangle-sys.so target=./libdemangle-sys.so.1
+file b90ec04df149055159d8774a08981e9e21d4f8a5 chash=4bf1065d55a1e99d46a8f47f4778364f1431a824 elfarch=i386 elfbits=32 elfhash=e88fcb146a11af6257135b15046886f5fd6e970c group=bin mode=0755 owner=root path=usr/lib/libdemangle-sys.so.1 pkg.content-hash=gelf:sha512t_256:67df7e737ca2aa92a138cb16eba5869aa1fa79df66667c11d6b8cc5cc2b05089 pkg.content-hash=gelf.unsigned:sha512t_256:67df7e737ca2aa92a138cb16eba5869aa1fa79df66667c11d6b8cc5cc2b05089 pkg.content-hash=file:sha512t_256:b31a97cad7a55f3042de3028bed1c4a2a7df9b722ce520b488a3c717d46224f7 pkg.content-hash=gzip:sha512t_256:1340f52e8786932938aa94c0f8c3074c0c96126cba50fb28c171c8cb71bb6f84 pkg.csize=49643 pkg.size=111404
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 4e99b39ab52b6520a545a689d94e4fe9850d8c5a chash=e908edb87ddc6a0076239e8e831149ad2176ecdd license=usr/src/lib/libdemangle/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:a064856bde04c26713828b55e2ca3a45caee15f6e410decd04c9f3f827a72ef4 pkg.content-hash=gzip:sha512t_256:1e4f39e976bf5901674d23aa1f50fd62c92e402ee2a86c3f1bccf8c186362a4a pkg.csize=1203 pkg.size=3499
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

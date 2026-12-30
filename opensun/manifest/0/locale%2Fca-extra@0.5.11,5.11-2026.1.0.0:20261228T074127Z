@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/locale/ca-extra@0.5.11,5.11-2026.1.0.0:20261228T074127Z
+set name=pkg.summary value="Catalan language support extra files"
+set name=pkg.description value="Catalan language support extra files"
+set name=info.classification value=org.opensolaris.category.2008:System/Localizations
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/locale
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_COLLATE
+file 7fe6cfccaf94b9ccf376e70de64bbce085677d8c chash=d66f142aee77edb73f8b3c4c9cfc449dfeb60e48 group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_COLLATE/LCL_DATA pkg.content-hash=file:sha512t_256:aff19ec407e070c0ebb85e9d22543136f0b048cc4b595aa04736d5017a54638b pkg.content-hash=gzip:sha512t_256:58a6d02d1a63e469702d1a0afd930d7d6091ed5fae993682f7fde4ade267e1d6 pkg.csize=1407 pkg.size=12108
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_CTYPE
+file db9ca83b4de2583b5b2ff61b2c7fefd81106ce6e chash=a8ddcf6c3ff0c2ea4db41f16aea4f189effa0e4a group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_CTYPE/LCL_DATA pkg.content-hash=file:sha512t_256:666984e660d7b67753644fb70733331bb4d01aacbd0c8e56cc206b5d3bb14474 pkg.content-hash=gzip:sha512t_256:f0bc1add297e7694350d0ad551eeb7d9221354799ab7e40397c1dcdc7f99d8b9 pkg.csize=636 pkg.size=3128
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_MESSAGES
+file 77162b84a3bcc00e1855f8c600b7b1aa1595c254 chash=61f0448276d16d3323811c21f0ceb52c6c82c3d8 group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_MESSAGES/LCL_DATA pkg.content-hash=file:sha512t_256:e4e70c389b98d9e78e62a6af484008004a47667c12a6baff9c792182181a560f pkg.content-hash=gzip:sha512t_256:076fca79fc59ad0f1f702d3997f2b546b0ada196307d197c0de421c22c21ca2b pkg.csize=74 pkg.size=79
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_MONETARY
+file f6b37a58bd3153a0f0b4ea1054edb72e39261669 chash=5d49fb59f01691f3b38832ed2c177e6af03b0cb5 group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_MONETARY/LCL_DATA pkg.content-hash=file:sha512t_256:192a6b3c66fba61ff3b6b7a9f44ece029f88c449f96d4e12eb802911d8a028b4 pkg.content-hash=gzip:sha512t_256:a392a98de254b778c2385f8d8375085d6217c4ee39726ef2ddbc3483baba0af7 pkg.csize=49 pkg.size=44
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_NUMERIC
+file 6dcd5def0f243926f83ae20586db834fce58777a chash=362f34c9a148b7866c90e0797a34821f1e00fa89 group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_NUMERIC/LCL_DATA pkg.content-hash=file:sha512t_256:6bb06951957fe029c2628d2c141c589c6c27187654c9d7e76fe2023cfc3ebc47 pkg.content-hash=gzip:sha512t_256:dc986a67734e01ba688e2efe5bb288b27a3d44ecc496e2beee6345c8721c6f60 pkg.csize=26 pkg.size=6
+dir group=bin mode=0755 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_TIME
+file 9f4a1a5ad4bbb1d5a463dd31df64bfd529efdd02 chash=77d54363eb122423ce296d1a0c2a5484ab85e5b7 group=bin mode=0444 owner=root path=usr/lib/locale/ca_ES.ISO8859-15/LC_TIME/LCL_DATA pkg.content-hash=file:sha512t_256:0bb6ebe5170accf77d8f166b802e2331ca790d11504113847da854d7f04915fc pkg.content-hash=gzip:sha512t_256:03effb64c5355030885011f822d2bdbd8ca006d564fc0da6bc56fb70dacece53 pkg.csize=215 pkg.size=398
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 9425122e79ef5515a69d92efb3ec1b2e6acc62e3 chash=9111988ed79ef7771dc10def87705749d80f7f9d license=usr/src/data/locale/data/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:00658c0896c5d4f12d2d2b027b6673e51ecb09e6b29e0f2d21e1aff5c9a4233c pkg.content-hash=gzip:sha512t_256:92dca8dd09ff0e106bff0f222430b3ec1cd02149638cfc2c0b3ef597c8c875f2 pkg.csize=1304 pkg.size=2848
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

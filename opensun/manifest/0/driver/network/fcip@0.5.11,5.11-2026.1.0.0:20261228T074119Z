@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/fcip@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="Sun FCIP IP/ARP over FibreChannel Device Driver"
+set name=pkg.description value="Sun FCIP IP/ARP over FibreChannel Device Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 45d39e595444e3a0e24f8c015231526313c5c0ef chash=47ab70c78ebabc72f4a9c26332cfbbc7eeecdf0f elfarch=i386 elfbits=64 elfhash=d34b75cd2c80c97484e813909c032d84058ba9ca group=sys mode=0755 owner=root path=kernel/drv/amd64/fcip pkg.content-hash=gelf:sha512t_256:a764056ec44d6d8adcf9a025bde9cda5f64e3aa9f40e1c8a69e3746f2cc00e76 pkg.content-hash=gelf.unsigned:sha512t_256:a764056ec44d6d8adcf9a025bde9cda5f64e3aa9f40e1c8a69e3746f2cc00e76 pkg.content-hash=file:sha512t_256:50024ac706ba6c945b4784af3180ea939557be2560ebb6026494154955ad5ef2 pkg.content-hash=gzip:sha512t_256:b278c819e18dfe3201a1525b9b9205a4a78f26c57701eddc42d1051c673986e2 pkg.csize=27572 pkg.size=75968 reboot-needed=true variant.opensolaris.zone=global
+file 6d1b34007f36d9bfd167609e61c60a2969e0c77e chash=8599142fe0ba4ef880f00e2d42e1ca796f0dea9f group=sys mode=0644 owner=root path=kernel/drv/fcip.conf pkg.content-hash=file:sha512t_256:8cdbc9e7dce64a3a8a68be741d490cc6deb29cc25cac4a196aa930373603ead4 pkg.content-hash=gzip:sha512t_256:63cd7714d14805a7360b83d7490f9ea29cabb3fde7c6531ceac753afe8e56b2f pkg.csize=548 pkg.size=944 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 73678f458770d1b835ff49b56375f3492a125262 chash=2557b05af711529846041e2fb9930c77bcdf81cb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/fcip.4d pkg.content-hash=file:sha512t_256:a79441dc93e399ec0520a234e2f01850e790b81b5d1cb1bdf33890af4626bc69 pkg.content-hash=gzip:sha512t_256:b2f93fb09ae0b7f015c0c1b365e554bb696bc0236210884e9bee64d5ad762f48 pkg.csize=2971 pkg.size=7369 restart_fmri=svc:/system/update-man-index:default
+driver name=fcip perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Sun FCIP IP/ARP over FibreChannel Device Driver" hotline="Please contact your local service provider" name="Sun FCIP IP/ARP over FibreChannel Device Driver" pkg=SUNWfcip vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/fp@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

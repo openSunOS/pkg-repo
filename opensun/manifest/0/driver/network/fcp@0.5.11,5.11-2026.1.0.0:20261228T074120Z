@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/fcp@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Sun FCP SCSI Device Driver"
+set name=pkg.description value="Sun FCP SCSI Fibre Channel Device Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file fec5fdf3a1817b0b3e33c0f5e43ca83d44e64631 chash=200fbd8eb1bd40d10eaab4ddff76a379a1df203e elfarch=i386 elfbits=64 elfhash=d9a22e9a094d68f1c0502334b5287ec923fe522c group=sys mode=0755 owner=root path=kernel/drv/amd64/fcp pkg.content-hash=gelf:sha512t_256:f876feeae5fea74ceb0bf381c5ce4bec62d8c502fede29288d73f2bc7af122e7 pkg.content-hash=gelf.unsigned:sha512t_256:f876feeae5fea74ceb0bf381c5ce4bec62d8c502fede29288d73f2bc7af122e7 pkg.content-hash=file:sha512t_256:79c0286ee0562f211d9eb03a1053df2946e57ed0ac5bc0cb4ef93b571303317c pkg.content-hash=gzip:sha512t_256:0d2ca9cdb5b387821420da56c5b2e1ddd695d412e71bbb812a048b0591573498 pkg.csize=63243 pkg.size=179168 reboot-needed=true variant.opensolaris.zone=global
+file 87ac204e4cc62a5eeb052164e85052ddece7975b chash=545212c10b515feec7765fec5a60f8edd19b0a41 group=sys mode=0644 owner=root path=kernel/drv/fcp.conf pkg.content-hash=file:sha512t_256:cb63d0751d5e390bf5eeed4e651054ec45a321edc0f185595fb991983c910f02 pkg.content-hash=gzip:sha512t_256:aa2d62e266f7580e9d9f674486ca9a2fe6ed533a20457b34ff53b631b43a03e3 pkg.csize=547 pkg.size=943 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 7f7333a08ab9b165ba753b9604a58d0ce5c7b7a3 chash=0c61afb306ebf8a44107c498c341b37c3df96c68 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/fcp.4d pkg.content-hash=file:sha512t_256:f1cd5039f2c2d53d4a321905065e739c0837ca6dd77e7064cebda9c917718fe5 pkg.content-hash=gzip:sha512t_256:441db0548a3bfb933354441b50b4ccb4a17438b6dea34b8369b22bc1abe71a5a pkg.csize=1155 pkg.size=2332 restart_fmri=svc:/system/update-man-index:default
+driver name=fcp perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Sun FCP SCSI Fibre Channel Device Driver" hotline="Please contact your local service provider" name="Sun FCP SCSI Device Driver" pkg=SUNWfcp vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/fp@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

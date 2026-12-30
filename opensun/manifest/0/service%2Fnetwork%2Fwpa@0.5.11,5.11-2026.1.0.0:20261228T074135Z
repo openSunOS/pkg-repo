@@ -1,0 +1,27 @@
+set name=pkg.fmri value=pkg://opensun/service/network/wpa@0.5.11,5.11-2026.1.0.0:20261228T074135Z
+set name=pkg.summary value="Wireless WPA Supplicant"
+set name=pkg.description value="The service implements the IEEE802.11i (WPA/WPA2) specification."
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 2ef6de86fccbcc05577772f29ab6d309e764ca94 chash=3d4b6bae39b95d2cd7eebbfa60c3b97d4810b108 group=sys mode=0444 owner=root path=lib/svc/manifest/network/wpa.xml pkg.content-hash=file:sha512t_256:d03e12c316f9695b9e15346bd79bd32695024cda4f55b4ac5eb9667af2ff0ef9 pkg.content-hash=gzip:sha512t_256:93abb571acd6ca1bea26016fb0a048c8aff3f92dad4186e8cf1b7217459801eb pkg.csize=1281 pkg.size=2539 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/inet
+file 06986660a018a0154fd48297f0d771fffa6b66d7 chash=4c36de4c76d4f7b6a85371eaed3d72957797dc56 elfarch=i386 elfbits=32 elfhash=2705d543180199c291295d333e8346c485965902 group=bin mode=0555 owner=root path=usr/lib/inet/wpad pkg.content-hash=gelf:sha512t_256:b9b175820c15b0b453834b4fda14f1abbdd841f407fb363b9a66cc9584605a0c pkg.content-hash=gelf.unsigned:sha512t_256:b9b175820c15b0b453834b4fda14f1abbdd841f407fb363b9a66cc9584605a0c pkg.content-hash=file:sha512t_256:84c39b69d5cc04249b5632fc97313ac5e41daba002448574ff5599242c2e235f pkg.content-hash=gzip:sha512t_256:af50418689a261c1934d3f93623ff694de345f9742baf4c8c6a83e8da8179e35 pkg.csize=26054 pkg.size=60196
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 7bf887b819212660bdc17cd70c9eb3bdf2f7f7cc chash=c20e7fd64b75b57487fc33a1c6d83e40dfc4f271 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/wpad.8 pkg.content-hash=file:sha512t_256:7899a4b3257774c92be6bfea32efb1c625455e1fa460b83dcb9afc918292eaaa pkg.content-hash=gzip:sha512t_256:2fa5e65e147936ff9b6dfec635f5343b15dce6ea6d4660f6dbf827269548b950 pkg.csize=1591 pkg.size=3556 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="The service implements the IEEE802.11i (WPA/WPA2) specification." hotline="Please contact your local service provider" name="Wireless WPA Supplicant, (Root)" pkg=SUNWwpar vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="The service implements the IEEE802.11i (WPA/WPA2) specification." hotline="Please contact your local service provider" name="Wireless WPA Supplicant, (Usr)" pkg=SUNWwpau vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license d3265d9536f9afc97e4e22b5c586268367a6a4a5 chash=a17df3fde0b3316c6b823106a964b162692e864c license=usr/src/cmd/cmd-inet/usr.lib/wpad/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:5c6be10b6e9d916d244e6f616751ae181d53d2a166fa596fce4c0c194cceba69 pkg.content-hash=gzip:sha512t_256:54d7375844e2a1002e90bbe76d8c027fd01d05784ca3c2f525a58450f3c99c03 pkg.csize=950 pkg.size=1819
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/wpa
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/library/security/openssl@1.0.2.21-2026.0.0.19 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

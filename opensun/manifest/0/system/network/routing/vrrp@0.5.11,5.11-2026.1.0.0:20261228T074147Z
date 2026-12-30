@@ -1,0 +1,35 @@
+set name=pkg.fmri value=pkg://opensun/system/network/routing/vrrp@0.5.11,5.11-2026.1.0.0:20261228T074147Z
+set name=pkg.summary value="Solaris VRRP protocol"
+set name=pkg.description value="Solaris VRRP protocol service"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/inet
+file 060e24e936534d95cbd7abc9772d4d0f2e04c0af chash=dfc5c2c5c46494ecc1f288c04a6a4239ef2197d7 group=sys mode=0644 owner=root path=etc/inet/vrrp.conf pkg.content-hash=file:sha512t_256:863c6d495b8064c8718814c5a1b1884b2c2afaae38e019f7782a095e16904172 pkg.content-hash=gzip:sha512t_256:9986350dbb9cf06cb97188f75ba9fb01895cb6404a792c52b6e51aa2b8999cb5 pkg.csize=575 pkg.size=1002
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 3af71f2de57a4e77cb8d399aa3b490d4bb9d2bd6 chash=af3ee5665dd04a1e310a415fb25123e0f83fdd2f group=sys mode=0444 owner=root path=lib/svc/manifest/network/vrrp.xml pkg.content-hash=file:sha512t_256:b23564571aba3378db051410790e8d3d0547e715e91245afacf91225f84a38d8 pkg.content-hash=gzip:sha512t_256:1460b4b9db63e185b47a7e5d4d0786abd474d462b6fcba11b42337e6338828c6 pkg.csize=1453 pkg.size=3201 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=lib/svc/method
+file d13276caebf42fd6ac8915356264076f77a420e5 chash=e00f9b4d1ef9369330d807f7dada05a3484ea98e group=bin mode=0555 owner=root path=lib/svc/method/svc-vrrp pkg.content-hash=file:sha512t_256:7be6a16e7a467a7abd25de18bc6faef95fec65c37b021a6c8e6ff68842afe59b pkg.content-hash=gzip:sha512t_256:52c5baf2cb0c00f00fad6a9407fc387f0fc6b57d3861e444e0d9e3af7cb3019e pkg.csize=648 pkg.size=1136
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+file 782d63b89931d464c485d04d868e86cb9f4d0088 chash=7472329782895cb5432684ed99e729dea7d77bef elfarch=i386 elfbits=64 elfhash=1ee798960d465a2f044e1164b5a4fddb0ad2fbe6 group=bin mode=0755 owner=root path=usr/lib/amd64/libvrrpadm.so.1 pkg.content-hash=gelf:sha512t_256:a99afc30bb903cb1f637928bf207ed745ff403bdb3590d44bae03d255811ad71 pkg.content-hash=gelf.unsigned:sha512t_256:a99afc30bb903cb1f637928bf207ed745ff403bdb3590d44bae03d255811ad71 pkg.content-hash=file:sha512t_256:744fcdad7b5c5fb99e568c5c07b4bb8963a35850e3949690ad2c38e1537334f0 pkg.content-hash=gzip:sha512t_256:1f833c2ccd9c683e7bac80ba1f138cab2b3bad5031df1e981e7eee10e5bb8b62 pkg.csize=13662 pkg.size=36264
+dir group=bin mode=0755 owner=root path=usr/lib/inet
+file ea5becb79092622d521c022cc696aefb29eea8b7 chash=6de66c0cb1965981bf6003460b6964818ffbce25 elfarch=i386 elfbits=32 elfhash=119303047e4b9c905c4af773738ed9bd700a52a7 group=bin mode=0555 owner=root path=usr/lib/inet/vrrpd pkg.content-hash=gelf:sha512t_256:b986eaeeab838e8b052b8d7aa69773e63c61a8769e51d2189f7ca3be83c9c768 pkg.content-hash=gelf.unsigned:sha512t_256:b986eaeeab838e8b052b8d7aa69773e63c61a8769e51d2189f7ca3be83c9c768 pkg.content-hash=file:sha512t_256:beed07c0f76eea910452e9db1108216ecc9eb60672c68cd9f8cbc0d2bc897bb7 pkg.content-hash=gzip:sha512t_256:1475760e2c059fe6b62159c3d59f5b4b0a104d9f9ccae5ed7fa757a5b85e5ca5 pkg.csize=38576 pkg.size=88112
+file 7c02c37f39e4ee20e0e13f005c08de334fb58308 chash=956ad75f9b208ec14f943570009012c1527b7289 elfarch=i386 elfbits=32 elfhash=2e7956f06ead1707aef2c2f401e7434ad2f43d69 group=bin mode=0755 owner=root path=usr/lib/libvrrpadm.so.1 pkg.content-hash=gelf:sha512t_256:1878286ffb3bac734f1522dffabf6fac5497dcac8035ae47a61c6c0a821ad035 pkg.content-hash=gelf.unsigned:sha512t_256:1878286ffb3bac734f1522dffabf6fac5497dcac8035ae47a61c6c0a821ad035 pkg.content-hash=file:sha512t_256:d952f111ff9f222d1826890a5910c3495fd3bd3c5429da835aa67bf6ce99ffc1 pkg.content-hash=gzip:sha512t_256:22865babf548cdfe8fab034b18053645c558c5a14a8b8a6ef9b4437d7e4086f6 pkg.csize=12628 pkg.size=30780
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 4f48756f0f845aa7b02719a607f02e43132f6b77 chash=c3acb0c8e015d65856dc8ee0f943f34fa7fe0458 elfarch=i386 elfbits=32 elfhash=43b8e970aadc6a96dfe6a9d94037825969763a3d group=bin mode=0555 owner=root path=usr/sbin/vrrpadm pkg.content-hash=gelf:sha512t_256:514cb0b6ffd3ebe1e423007d6a26b46fa9c0c9cbaee14f6471fcda7edc4509d5 pkg.content-hash=gelf.unsigned:sha512t_256:514cb0b6ffd3ebe1e423007d6a26b46fa9c0c9cbaee14f6471fcda7edc4509d5 pkg.content-hash=file:sha512t_256:ed0cd52db72313d66ea1e52cb0775a06e61b0afeb24e09a4bba313c042af5247 pkg.content-hash=gzip:sha512t_256:1780b850c8789638566caf21b030e7d9229b81ba7a930969a8fa27e8b986c2c8 pkg.csize=8669 pkg.size=22164
+legacy arch=i386 category=system desc="Solaris VRRP Administration" hotline="Please contact your local service provider" name="Solaris VRRP protocol (Root)" pkg=SUNWvrrpr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Solaris VRRP Administration" hotline="Please contact your local service provider" name="Solaris VRRP protocol (Usr)" pkg=SUNWvrrpu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/vrrp value=svc:/network/vrrp:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

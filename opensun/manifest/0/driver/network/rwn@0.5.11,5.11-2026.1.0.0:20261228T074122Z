@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rwn@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Ralink RT2700/2800 IEEE802.11 a/b/g/n Wireless Network Device"
+set name=pkg.description value="Ralink RT2700/RT2800 IEEE802.11 a/b/g/n Wireless Network Device"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 8699bcc7d55fa6f319d264687346764236536abc chash=d000440be9bfa6632f03fc630a92d0af09d845cc elfarch=i386 elfbits=64 elfhash=be7c555b990cedf620fb6e34ecccc65be5c9e6d9 group=sys mode=0755 owner=root path=kernel/drv/amd64/rwn pkg.content-hash=gelf:sha512t_256:710220631e519e71a02ccdc5c6582803114df74b39e7ce22e05010168c75e481 pkg.content-hash=gelf.unsigned:sha512t_256:710220631e519e71a02ccdc5c6582803114df74b39e7ce22e05010168c75e481 pkg.content-hash=file:sha512t_256:12581486790bd4522b336dfc07a1d7be9f0bdcaf4d83be21a932b0bb1a71afa5 pkg.content-hash=gzip:sha512t_256:17adbf1754f9efa97b3e8fdbbea4398ae8815848d35b313fa8711c8ce73a44ee pkg.csize=24109 pkg.size=55320 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file f833bfe07e46a6c9611edd572bced8cd3b8f59af chash=469155773b33296965221243b8331d9fccca7cdf facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/rwn.4d pkg.content-hash=file:sha512t_256:ffc4519629bb86128807a0b2208c59fd3422555d332c775ca53025bfa15382bc pkg.content-hash=gzip:sha512t_256:b827d85257475e9462a6ac16e4813ab7fcdcefbc448d8c7680eb261729cc1a6d pkg.csize=1150 pkg.size=2227 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1814,601 alias=pci1814,681 alias=pci1814,701 alias=pci1814,781 alias=pci1a3b,1059 clone_perms="rwn 0666 root sys" name=rwn perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Ralink RT2700/RT2800 IEEE802.11 a/b/g/n Wireless Network Device" hotline="Please contact your local service provider" name="Ralink RT2700/2800 IEEE802.11 a/b/g/n Wireless Network Device" pkg=SUNWrwn vendor=Illumos version=11.11,REV=2009.11.11
+license 42e96b9d956acbc465d8521183e942fd5e213981 chash=a6be0d9e6aa1c58702b5d290a0f2d62a75376e9c license=usr/src/uts/common/io/rwn/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:a178105d1baab5229d994d0c385f01b7c5d76b7e0d51eeb7b36cc5919e93780a pkg.content-hash=gzip:sha512t_256:37165106ec46e2550e0961971617fdc2910a7e61582f3c3349d9357a4b8dc69c pkg.csize=1087 pkg.size=2306
+license 271c5092d92afb27660e36429f83bea35c304e4c chash=b9be81ca3f6fc8763f649dba90aab6849d3a641a license=usr/src/uts/common/io/rwn/fw-rt2860/LICENSE pkg.content-hash=file:sha512t_256:1d8112ec2011b65ed72fc0284e3b8cdacf74dbe7787af186bfbe2fc193ac99f7 pkg.content-hash=gzip:sha512t_256:659cbaa053a52870d8e5f5fada3391b062f657980de3fe770c77b92061bb9d97 pkg.csize=581 pkg.size=899
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

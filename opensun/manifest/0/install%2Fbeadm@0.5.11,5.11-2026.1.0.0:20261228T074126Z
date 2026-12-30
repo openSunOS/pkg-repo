@@ -1,0 +1,31 @@
+set name=pkg.fmri value=pkg://opensun/install/beadm@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="beadm utility"
+set name=pkg.description value="Boot Environment Management Tool"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=sbin
+file 1fffeb62d35e7bc666f54f3666fd34ed28246bf5 chash=85813e02aeef8e5c4ab69468b08b0fbb3ebd288c elfarch=i386 elfbits=32 elfhash=026e8a086172e828232f3089f869a0f0e259442f group=bin mode=0555 owner=root path=sbin/beadm pkg.content-hash=gelf:sha512t_256:cece31c54f7180f42dc002174035b7bcf629a9afacae43770a04014b29ba107f pkg.content-hash=gelf.unsigned:sha512t_256:cece31c54f7180f42dc002174035b7bcf629a9afacae43770a04014b29ba107f pkg.content-hash=file:sha512t_256:9617b1c3a8931c5b4e90c0198e3a9d831893cee9d2fdf3ed03f4b64641a16eb8 pkg.content-hash=gzip:sha512t_256:fa3fdd86fe0f00adda64374ca1cf8a83a965c982f134b0c4abdf2e9258f0faed pkg.csize=12795 pkg.size=31112
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file e87e1a750aa0bc2111a637648cea8dae28b9e272 chash=6e107d2e36dc759a02cd26a8646d21af986cb98d group=bin mode=0644 owner=root path=usr/include/libbe.h pkg.content-hash=file:sha512t_256:9b702ae2c7c80e2bd46c0bd907aba8dd3fb9227c1e3345c689db57cc5e8365a6 pkg.content-hash=gzip:sha512t_256:3045c085a5b9748dbd76ff3d71dc1268e5a4b5b1be639d45bc8cbb59d5cb604c pkg.csize=3180 pkg.size=9297
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libbe.so target=./libbe.so.1
+file 513049ca6549dd7923849f15ac83fd9cafbbd78e chash=18952890bb96af8082caaf55c5ccccb7c9daedf9 elfarch=i386 elfbits=64 elfhash=7bdd7d4355a7ffe712eff29c47ff7358a4dd90da group=bin mode=0755 owner=root path=usr/lib/amd64/libbe.so.1 pkg.content-hash=gelf:sha512t_256:281e4e142223ef640afae92924f77d58f717e0410973532a003207ef8d794f77 pkg.content-hash=gelf.unsigned:sha512t_256:281e4e142223ef640afae92924f77d58f717e0410973532a003207ef8d794f77 pkg.content-hash=file:sha512t_256:5788c7914a542e077f9f5729972f5e302b18fbf81086aa451f0d25833150de17 pkg.content-hash=gzip:sha512t_256:2ce95901761a1c01ca75d102319dc676fb61948092fc453f0591df82ac5c702f pkg.csize=87143 pkg.size=229720
+link path=usr/lib/libbe.so target=./libbe.so.1
+file 8c589769adadfd066c28cad296f33d7efd02be8d chash=0928bee4d724b9533c4702bb6007c6d4ad789f27 elfarch=i386 elfbits=32 elfhash=688bdb307bd628454bdc4583279b3d81252a3268 group=bin mode=0755 owner=root path=usr/lib/libbe.so.1 pkg.content-hash=gelf:sha512t_256:dbc5db49a28b3b0627464c5a3d74dca536be41a3dd5fc4fc1cc640b03845f9ae pkg.content-hash=gelf.unsigned:sha512t_256:dbc5db49a28b3b0627464c5a3d74dca536be41a3dd5fc4fc1cc640b03845f9ae pkg.content-hash=file:sha512t_256:73b013f7f0a2e133f79a156cb9eb766bc8fcae535fbdacc4c1afc186bebcb3c0 pkg.content-hash=gzip:sha512t_256:fc880a6e031141899e77c4c5cfacf80dc2549dcfbcbcff67f7755c2f373b633d pkg.csize=80715 pkg.size=213072
+dir group=bin mode=0755 owner=root path=usr/sbin
+link path=usr/sbin/beadm target=../../sbin/beadm
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 2b2f792c194e25573d1e9daa63092530f5741a3b chash=aed7f424494a9d4ac67fd28c7fd9a6c6c45c5806 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/beadm.8 pkg.content-hash=file:sha512t_256:55ebc00f3d22defdc7c71c135b04a287875d6d80b7ad170d1a84df0b0e81bb0e pkg.content-hash=gzip:sha512t_256:2631e98c8389aff3da3e98487d06b32ebf71a37a8a0d105f4aff54207b83fbf6 pkg.csize=4140 pkg.size=17391 restart_fmri=svc:/system/update-man-index:default
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/package/svr4@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/ficl@4.1.0-2026.1.0.0 type=require
+depend fmri=pkg:/system/file-system/zfs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

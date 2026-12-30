@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/yge@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Marvell Yukon 2 Gigabit Ethernet Driver"
+set name=pkg.description value="Marvell Yukon 2 Gigabit Ethernet Controller Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 76b9f3613e8615ca4bff6e7c5b94d6ff8b06c228 chash=2e0b32972c1e76ba89860df1c3ad3fc23e56b383 elfarch=i386 elfbits=64 elfhash=d0fce72d01bb976785359d8af31b2704eb3d6cdd group=sys mode=0755 owner=root path=kernel/drv/amd64/yge pkg.content-hash=gelf:sha512t_256:259925c65d9315592e9d95b13886b3d6f0135467703dfeb08780208f70def6bc pkg.content-hash=gelf.unsigned:sha512t_256:259925c65d9315592e9d95b13886b3d6f0135467703dfeb08780208f70def6bc pkg.content-hash=file:sha512t_256:aa5ba0597fbe60572d366a8497faaab445d6c8ca5894736cc7be364853a5a52d pkg.content-hash=gzip:sha512t_256:74b0acbb1a7570466fd4c97d4f0f3187db1c818a1b5e2b661cc3b59437f2205e pkg.csize=20792 pkg.size=59672 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file b102e61a9e93eb1d79572ef0f6b0c3afe755ed72 chash=3821ee5f7789a2332248762c920d73c1c3f22205 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/yge.4d pkg.content-hash=file:sha512t_256:c7984acdc1d17456fcc172009ecf69dec37f4aca19e1980431e2dfb2921cfcfd pkg.content-hash=gzip:sha512t_256:7a5ad5d4a5ce8f692633b19392851f567aeff4e73c19752e638810f9b1655a19 pkg.csize=1364 pkg.size=3275 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1148,9e00 alias=pciex1186,4b00 alias=pciex11ab,4354 alias=pciex11ab,4355 alias=pciex11ab,4362 alias=pciex11ab,4363 alias=pciex11ab,4364 alias=pciex11ab,436a name=yge perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Marvell Yukon 2 Gigabit Ethernet Controller Driver" hotline="Please contact your local service provider" name="Marvell Yukon 2 Gigabit Ethernet Driver" pkg=SUNWyge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 31272eb85884db59f4df4ec75e9186c1240a88b6 chash=41d8c2148a768a4849e18f8eb65aef83a980f12a license=usr/src/uts/common/io/yge/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:a9feef51e990f75505aec3e9f30fce6654a2cacf12a602b348dc139ec1c6b59e pkg.content-hash=gzip:sha512t_256:8bf0074a0e184e97da0dfa96cd485ad2a8f558b28ff9b61256c826af40d4b69e pkg.csize=1580 pkg.size=4312
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,41 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-edit@1.12.0,5.11-2026.1.0.0:20261228T074508Z
+set name=pkg.summary value="COSMIC text editor"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-edit
+set name=info.source-url value=https://github.com/pop-os/cosmic-edit.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0 pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+file 76d8f352929fee54fcce64d043780129e9e4799d chash=e986fa61f927331506c45f4f45b027aa74e7da24 elfarch=i386 elfbits=64 elfhash=7ddf1aeb0e69fccad3f79ff6e17ccd82d184c37b group=bin mode=0755 owner=root path=usr/bin/cosmic-edit pkg.content-hash=gelf:sha512t_256:eace546b7c09be5fa208db7b626ad734238f23dd7ab1a56cce00f4ea0de31d86 pkg.content-hash=gelf.unsigned:sha512t_256:eace546b7c09be5fa208db7b626ad734238f23dd7ab1a56cce00f4ea0de31d86 pkg.content-hash=file:sha512t_256:5ae86f55e40213bd4a83388eda388674dc07495298ab3db53564e042dab3bac8 pkg.content-hash=gzip:sha512t_256:fefaad294c34a3fa711796c7a15f8c558ed157f7e066fed718c49d62fe8f676a pkg.csize=49856590 pkg.size=154572192
+dir group=other mode=0755 owner=root path=usr/share/icons
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=bin mode=0755 owner=root path=usr/share/metainfo
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256/apps
+file 2017f16e358709a65f990b49dfed2cf7af5c198d chash=081d0fcfa23a6bc68b3e9dadf570363d78f8a83e group=bin mode=0644 owner=root path=usr/share/icons/hicolor/256x256/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:140ecb5105a0fb81f56612586010326499ab9aeaf2bb2abef19cbc0790ac04bb pkg.content-hash=gzip:sha512t_256:1a20bb31dd52614f7b07be70a76e16bace10a2d5d63583fd0dd78e64d91ad37b pkg.csize=1175 pkg.size=2916
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64/apps
+file 6f03f3362b40ec3b19fd652feaf7c77672f85b8b chash=49152643297d842d7d34e31bb7c0ed1f89e19d14 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/64x64/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:00b8ada0b8a178fd9f38151279d9c96cc35a1bdc1c91449530687d4c917e6e6c pkg.content-hash=gzip:sha512t_256:0e2b1ca1c562d489bbdfe88de88f56b7e48eb8732d28af28444b9c8d89f55094 pkg.csize=1085 pkg.size=2677
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48/apps
+file 867874a2623b8ce2927298fe503a9cd31cc772db chash=6baf7745b2f0ecbab918057ccb4a45596fbb6395 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/48x48/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:f6b3995f55f831e7b172a602e0c1953886947c990c227a3acf948d623a49e55a pkg.content-hash=gzip:sha512t_256:62380fa98b3e4a0407faaff04248cbe3a396d2e75d6ae7eae097deb651418572 pkg.csize=1145 pkg.size=2866
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24/apps
+file f5d6a22279c8dff62fa504c6a864ba93ff3b35ab chash=d3e65d93e9cf32c5596ca0058e4c7c93f82c4883 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/24x24/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:99abdc96544c096905dfe1361a98049d29c8e15d69ed89f528c38fb9eaf2a68e pkg.content-hash=gzip:sha512t_256:dec22a47b4792d849d1273f169a3641735adbbcc713df4ca37b637a177f1410b pkg.csize=1145 pkg.size=2876
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16/apps
+file 51ebb9ae84f6fba9e1cbb76e6935eba036b7f971 chash=2c37126b4494b4e02b4cb0490e700a8a3403c8dd group=bin mode=0644 owner=root path=usr/share/icons/hicolor/16x16/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:13c3dfb399e4b7853829d189cf611ecf68755d4f3185eb2933355f2c2ef8ff47 pkg.content-hash=gzip:sha512t_256:b0d7227601a032e1e5d16dbc455461d495e6b01a3bc41acad882d732ff8c0514 pkg.csize=1065 pkg.size=2727
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32/apps
+file dcb12563ba160d986b11325b0adb5bb46eb7a243 chash=5ba426d01c89460d64d7a49b2696324bf7819c9f group=bin mode=0644 owner=root path=usr/share/icons/hicolor/32x32/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:f7710d240717ee98a729dd46480f8291ff31fb1b0242f1f740891bde84efd965 pkg.content-hash=gzip:sha512t_256:da1cdd26158da5d676aa698901bd38b71ab4211db85b3cde1ff73366a449e0ab pkg.csize=1165 pkg.size=2878
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128/apps
+file 3c8f23910fc147af7bbe86f26c18b6c4d7c75dbb chash=5b6b855b5fc101e7dcab7b9c22ecb627ab8b4127 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/128x128/apps/com.system76.CosmicEdit.svg pkg.content-hash=file:sha512t_256:daa142543b0d4edebb7417eb0c18a63d9f41cec571365f26d18c4f55d38629b4 pkg.content-hash=gzip:sha512t_256:5e002b2c4905185407de28b30b7d2fafcf557efbc1be8e22189dbbc88c4804d1 pkg.csize=1163 pkg.size=2881
+file 37ca0ba034fe0bd9726e92fdbb35f7e40e5aed8d chash=5dc94231d51d11588c6927b507a35d8df19d836f group=bin mode=0644 owner=root path=usr/share/applications/com.system76.CosmicEdit.desktop pkg.content-hash=file:sha512t_256:82ddb09d96881172d0761efaa232fa7bd341ad84fcf83ec565e472c13c5627ef pkg.content-hash=gzip:sha512t_256:d900f35bd05444bfec3bc1685a9e5b7aa50b2003d6567ae94fb4fe048ec2a9eb pkg.csize=1935 pkg.size=4612
+file 9efc933fd3c26faa7b3c9c5f0c36d02d8361f999 chash=fea3350ebe703867281eb491d7aaa682c3742ce6 group=bin mode=0644 owner=root path=usr/share/metainfo/com.system76.CosmicEdit.metainfo.xml pkg.content-hash=file:sha512t_256:90e24eed200b43a3f3284a4adeb0a668b65445cc4ba166e7560af4d2fbbee75e pkg.content-hash=gzip:sha512t_256:a3281d5e0836db70657ccf2450a4f1d01e8610b7c487cbeafc616a00e88ba4e3 pkg.csize=4032 pkg.size=12087
+depend fmri=pkg:/library/glib2@2.86.5-2026.0.0.0 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

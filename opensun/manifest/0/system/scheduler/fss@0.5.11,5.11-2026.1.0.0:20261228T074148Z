@@ -1,0 +1,25 @@
+set name=pkg.fmri value=pkg://opensun/system/scheduler/fss@0.5.11,5.11-2026.1.0.0:20261228T074148Z
+set name=pkg.summary value="Fair Share Scheduler"
+set name=pkg.description value="core software for the fair share scheduler"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=sys mode=0755 owner=root path=usr/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/sched variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/sched/amd64 variant.opensolaris.zone=global
+file 4f93740ca5b998232365e7afbf425f424b8829b7 chash=d4c7733a634d0c36516990cca7412c2dfc025506 elfarch=i386 elfbits=64 elfhash=e49eb234c4fc5b76fdedef2e78c5bca85f9e50e2 group=sys mode=0755 owner=root path=usr/kernel/sched/amd64/FSS pkg.content-hash=gelf:sha512t_256:ca0198f0681c8cbdee78054cbc25191468ab5b1ef2d1a255f8a408d7ccb4e790 pkg.content-hash=gelf.unsigned:sha512t_256:ca0198f0681c8cbdee78054cbc25191468ab5b1ef2d1a255f8a408d7ccb4e790 pkg.content-hash=file:sha512t_256:c88ac46bd0507d024d49d67ce8362ec0ce923147caaad6cc0114877cb83d8d82 pkg.content-hash=gzip:sha512t_256:65d511525f8e173b65511f5be8d236d8e51c2023892cd0392869e7bfb970cb5e pkg.csize=10229 pkg.size=27656 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/class
+dir group=bin mode=0755 owner=root path=usr/lib/class/FSS
+file c0b939ebaad29bc8c73fda030e71d3e593594a12 chash=29351962b5c60a3c7ebb1cfa7607d262bf1ede9d elfarch=i386 elfbits=32 elfhash=b1ed37d27704efe5240bc302f30a7ec305a5fd7e group=bin mode=0555 owner=root path=usr/lib/class/FSS/FSSdispadmin pkg.content-hash=gelf:sha512t_256:817d4caa292d6e45efb73477a320d2dcf8714fc2a51a4b7dd20151f204ef5bde pkg.content-hash=gelf.unsigned:sha512t_256:817d4caa292d6e45efb73477a320d2dcf8714fc2a51a4b7dd20151f204ef5bde pkg.content-hash=file:sha512t_256:49d7800aa8c3281edb10346665cde3c7ca1f8a5b4fd4b49131b07748de68e24a pkg.content-hash=gzip:sha512t_256:8165132629d70aaaca131d2b001f5a546032137f866506b309ad980e9f0f6f3b pkg.csize=5836 pkg.size=17252
+file 1504d48c682b1eaec89f749ec719cd1185775e05 chash=9070847eb0241ca7b7433df85f315d1ea630efbc elfarch=i386 elfbits=32 elfhash=c08c7caddbeafea26fb2c8fa40546008b4132d6f group=bin mode=0555 owner=root path=usr/lib/class/FSS/FSSpriocntl pkg.content-hash=gelf:sha512t_256:e4bee9c5c40b9fb4054612421af0baa4fe2589b40d9a09c0a3d354fefcb62b30 pkg.content-hash=gelf.unsigned:sha512t_256:e4bee9c5c40b9fb4054612421af0baa4fe2589b40d9a09c0a3d354fefcb62b30 pkg.content-hash=file:sha512t_256:d9591fc699a65d493d26721baf0b6aced16a8bd494e5c22dea6714004b66df98 pkg.content-hash=gzip:sha512t_256:101090a805943d5ec866609a94229a29a25a80c0bbd7bc4af5bf10d767b952e2 pkg.csize=9127 pkg.size=22544
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4
+file 8045381a87d0cfabcbbf4047ec4d4deb8b23822b chash=af5f8a558e51454f87c1222fd4c815b7bc098ad1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4/FSS.4 pkg.content-hash=file:sha512t_256:af51d9ce1d1b1aff796916b232bc7de2c59c54c100c1b4b5340e8e473672a465 pkg.content-hash=gzip:sha512t_256:b34020f4280dba9a9408cfd709a2c5fab751d26787008ce64e411582503da472 pkg.csize=3296 pkg.size=8083 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="core software for the fair share scheduler" hotline="Please contact your local service provider" name="Fair Share Scheduler" pkg=SUNWfss vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

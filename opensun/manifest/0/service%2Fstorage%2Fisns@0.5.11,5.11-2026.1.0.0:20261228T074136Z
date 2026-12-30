@@ -1,0 +1,29 @@
+set name=pkg.fmri value=pkg://opensun/service/storage/isns@0.5.11,5.11-2026.1.0.0:20261228T074136Z
+set name=pkg.summary value="Solaris iSNS Server"
+set name=pkg.description value="Solaris internet Storage Name Service(iSNS) Server"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file 169f24cf6570317e8da220572df8060998df7521 chash=eccf8df19ca46c28eb69a8f27d55a8c22fa62ac8 group=sys mode=0444 owner=root path=lib/svc/manifest/network/isns_server.xml pkg.content-hash=file:sha512t_256:7c628aaa2601ce57744b86b61f3d9846fc016669ddfb49af3869b7080684d9f4 pkg.content-hash=gzip:sha512t_256:b581eb0157359c2cb67747d5734d147bab7274ab796558c829203c51cb04eb1d pkg.csize=1337 pkg.size=3316 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 267b756fae8236b1700811243878f3130acbe4c8 chash=d4b750426d68f83039935e20d2b1622a6617e1be elfarch=i386 elfbits=32 elfhash=ccb763d54fb95e3d9e50897102d9aa0be26df7d6 group=bin mode=0555 owner=root path=usr/sbin/isns pkg.content-hash=gelf:sha512t_256:306162fe4ecefe8761cf96be4be9e24288a3f09f73962c523b97050ac063ab18 pkg.content-hash=gelf.unsigned:sha512t_256:306162fe4ecefe8761cf96be4be9e24288a3f09f73962c523b97050ac063ab18 pkg.content-hash=file:sha512t_256:c3a0bc126ca287f32d0cc2f49df60dcf8be3591b5f041212838d27407d8a0817 pkg.content-hash=gzip:sha512t_256:cc2d01d46e66aecdf861d6d37e8d61db7b3c467c65006453c226c2b7354ea053 pkg.csize=85957 pkg.size=192104
+file 6c1bf1765f785ea782f29c28e38b35c85d682eae chash=4f25ec3359a82b442f38348cf00f33c011acaa6d elfarch=i386 elfbits=32 elfhash=1d10a52ed12223d87c83e833b40fa8a9972a235a group=bin mode=0555 owner=root path=usr/sbin/isnsadm pkg.content-hash=gelf:sha512t_256:e63dba81570a344808065de86214f836ac4b9e06b2962a618813379ca6aa3b4a pkg.content-hash=gelf.unsigned:sha512t_256:e63dba81570a344808065de86214f836ac4b9e06b2962a618813379ca6aa3b4a pkg.content-hash=file:sha512t_256:ad45e89ff7f0bc4acb20b701751616ef6362ccfee746ab19cdabea292ac4668d pkg.content-hash=gzip:sha512t_256:06aafa8c04b91deec344c2b5b4e4188cb6bfdac60a0f188061f6b0b9ee82ee47 pkg.csize=21710 pkg.size=55188
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file fd3579b6c6688fe6774cacde8babad8e4f5fced6 chash=a5e4d379a75e781f722dc884ebdf2dd9f4ee7a83 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/isns.8 pkg.content-hash=file:sha512t_256:2c6fd77ccc4989e6f9ee41c55815c820e1eb4ea6e8ce26153d13c92ac24befdc pkg.content-hash=gzip:sha512t_256:860d0147c4764e417fdfbfd615823edad41bc89d30b50d521616662fe1ecf950 pkg.csize=2683 pkg.size=7045 restart_fmri=svc:/system/update-man-index:default
+file 35e01c7a19fe65c55be1f34a0aae88a5f7f0a1ee chash=bce39952e3c4daa13c55bec664104a51702af614 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/isnsadm.8 pkg.content-hash=file:sha512t_256:71a0d8b5a7d9b228d6a8224ae2c745ae98196be0c7013cc80b16c0581fbddb67 pkg.content-hash=gzip:sha512t_256:ad3cb7670b0755ba8cd0a604a150044d58f022f9339d15516692d4d1a5d56ad5 pkg.csize=3397 pkg.size=14961 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Solaris internet Storage Name Service(iSNS) Server" hotline="Please contact your local service provider" name="Solaris iSNS Server" pkg=SUNWisns vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Solaris iSNS Server Administration Utility" hotline="Please contact your local service provider" name="Solaris iSNS Server CLI" pkg=SUNWisnsadm vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Solaris internet Storage Name Service(iSNS) Server" hotline="Please contact your local service provider" name="Solaris iSNS Server (Root)" pkg=SUNWisnsr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/isns_server value=svc:/network/isns_server:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/library/libxml2/32@2.15.4-2026.0.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

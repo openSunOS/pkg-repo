@@ -1,0 +1,36 @@
+set name=pkg.fmri value=pkg://opensun/service/network/load-balancer/ilb@0.5.11,5.11-2026.1.0.0:20261228T074134Z
+set name=pkg.summary value="Integrated IP layer 3/4 load balancer for Solaris"
+set name=pkg.description value="Integrated IP layer 3/4 load balancer for Solaris"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network/loadbalancer
+file a33eab29c1bb9847ecb336f54718897be9d44ea5 chash=dc95e459f20048c69472a1f8e49ed6310b967a99 group=sys mode=0444 owner=root path=lib/svc/manifest/network/loadbalancer/ilbd.xml pkg.content-hash=file:sha512t_256:b1efe9929eeb8b0566fbda6df780b8960747591031f78ca0fb1e4663a744125e pkg.content-hash=gzip:sha512t_256:016f344267e61c7af3addfd669a59cdf9c1cf2fe888d5ee038a780d63c3c39e4 pkg.csize=1371 pkg.size=3152 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 6e503edb82d7bb2f87d415ab153e477e695be8a0 chash=05d5db78e0ced9b5f7a97e4b81ef41e8445cd82f group=bin mode=0644 owner=root path=usr/include/libilb.h pkg.content-hash=file:sha512t_256:3c8e08c2b400e2077bd943ad11703cda028f84c807470e65a61825bd2ee754d0 pkg.content-hash=gzip:sha512t_256:8b31c4adc0e4143a59ffdd4320963643f90edfc366e9594dfb0a976435f8935c pkg.csize=4444 pkg.size=13767
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libilb.so target=./libilb.so.1
+file e453df5c5aad4740226057195941800890367e39 chash=024cda372d866e8e504a3207b2da6d074c327396 elfarch=i386 elfbits=64 elfhash=5b78311aec4434d59edcb4dc8f92a617ba647ed9 group=bin mode=0755 owner=root path=usr/lib/amd64/libilb.so.1 pkg.content-hash=gelf:sha512t_256:53288e13766f0afed087bd04526b035c206b638e6e5f1676c73acad129398190 pkg.content-hash=gelf.unsigned:sha512t_256:53288e13766f0afed087bd04526b035c206b638e6e5f1676c73acad129398190 pkg.content-hash=file:sha512t_256:f2a23dc8324232f5e9ae8bb4ead194f7afc5fb6f9ea6706c218f51a25febf5a3 pkg.content-hash=gzip:sha512t_256:9364b41e16e0d3239c53a1c41ee744a18d06e7e68634506042ffec764c74897d pkg.csize=17858 pkg.size=46168
+dir group=bin mode=0755 owner=root path=usr/lib/inet
+dir group=bin mode=0755 owner=root path=usr/lib/inet/ilb
+file 83e98d6d506214f8d9eba15c79265cc773157711 chash=d3744ed0b65c88dafecebf82043860fc04d45cf2 elfarch=i386 elfbits=32 elfhash=ee97a1c6f817f03a768eb2b5d70b8f9c5ca8eb53 group=bin mode=0555 owner=root path=usr/lib/inet/ilb/ilb_probe pkg.content-hash=gelf:sha512t_256:3c66ea79ead44b32e0998a176f7344dd8e205374e48b9d20ed7c1d8aa53de7aa pkg.content-hash=gelf.unsigned:sha512t_256:3c66ea79ead44b32e0998a176f7344dd8e205374e48b9d20ed7c1d8aa53de7aa pkg.content-hash=file:sha512t_256:2a12024cdd4006815f44bef9eecf43407243a75a8bd93e97bb260afc45e6b8ab pkg.content-hash=gzip:sha512t_256:2447354759dc9b9d50997abdc75a23646f2524b03e4a55b814ab5d64ab178073 pkg.csize=6959 pkg.size=17732
+file 5d23979b99c41757b3cf1ef913333a039a8adbaf chash=24c218ed090ddb58afd208ca573a995b20d74eeb elfarch=i386 elfbits=32 elfhash=f2e254eb57fc3f859b80290dd82ba78e47356bdc group=bin mode=0555 owner=root path=usr/lib/inet/ilbd pkg.content-hash=gelf:sha512t_256:b7e121aa51a965ee61382955b4b53ae0460cad26af0b065ebc63abd6e27f68a6 pkg.content-hash=gelf.unsigned:sha512t_256:b7e121aa51a965ee61382955b4b53ae0460cad26af0b065ebc63abd6e27f68a6 pkg.content-hash=file:sha512t_256:4b4738b87a2d4c8865049f988aaac5d55c5d52d72122fbd0e3cf4cabf88ffce1 pkg.content-hash=gzip:sha512t_256:6ee039d3068dd4a64c5acb579e8f77fa4678b98079f4590db2298ceac62c64e2 pkg.csize=57790 pkg.size=139140
+link path=usr/lib/libilb.so target=./libilb.so.1
+file d5f947e989c1d84500a2ab3d05422e8d5b1e5230 chash=cb038024527894e421980c4feae1383cef6c527f elfarch=i386 elfbits=32 elfhash=a03e3fa91e2f028468256555e433e61258f7f5c8 group=bin mode=0755 owner=root path=usr/lib/libilb.so.1 pkg.content-hash=gelf:sha512t_256:a2e05c548a039ae85b218d2b92c876d3e892d490186de100122fe2d4744f3dad pkg.content-hash=gelf.unsigned:sha512t_256:a2e05c548a039ae85b218d2b92c876d3e892d490186de100122fe2d4744f3dad pkg.content-hash=file:sha512t_256:e7f65c1723242032133f4a2e5cd8925d97f17d72be71d8b7a99c88db4057a485 pkg.content-hash=gzip:sha512t_256:1e8f1fd34243233c8ceaf0bd6544b65e1076c7d3a648b9596ae5fa6df48e5942 pkg.csize=16128 pkg.size=40644
+dir group=bin mode=0755 owner=root path=usr/sbin
+file c1a38d50b6a9a005d317b5bbc1f3a4a00b6b146b chash=624382c3eafa2445545db8e64b9102fcef159867 elfarch=i386 elfbits=32 elfhash=7004c58020a399feaa1b180879e9f774954248ec group=bin mode=0555 owner=root path=usr/sbin/ilbadm pkg.content-hash=gelf:sha512t_256:e08e57ae005a573823c762650aa51c42bfacd6c0f71b494c3c4b9736229a10d5 pkg.content-hash=gelf.unsigned:sha512t_256:e08e57ae005a573823c762650aa51c42bfacd6c0f71b494c3c4b9736229a10d5 pkg.content-hash=file:sha512t_256:60a0014e9e2e2487a05060e75614e7791d69428f0842850b7a8642a404ecac62 pkg.content-hash=gzip:sha512t_256:320ee624015fd14624d749d5fb6c68e74f8ec69ae49bc1a53635fb0c43ff8685 pkg.csize=39338 pkg.size=90040
+legacy arch=i386 category=system desc="Integrated IP layer 3/4 load balancer for Solaris (usr)" hotline="Please contact your local service provider" name="Integrated IP layer 3/4 load balancer for Solaris (usr)" pkg=SUNWilb vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Integrated IP layer 3/4 load balancer for Solaris(root)" hotline="Please contact your local service provider" name="Integrated IP layer 3/4 load balancer for Solaris(root)" pkg=SUNWilbr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/loadbalancer/ilb value=svc:/network/loadbalancer/ilb:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

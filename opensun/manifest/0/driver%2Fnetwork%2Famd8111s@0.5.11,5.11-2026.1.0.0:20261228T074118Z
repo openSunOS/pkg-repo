@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/amd8111s@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="AMD8111 Fast Ethernet Driver"
+set name=pkg.description value="AMD8111 FAST Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 7032419c3d904cabd68fd2e168f01b5b91ecd59f chash=83f5d963cd7b9c6f031e1bc46d2e0e05cdce17d0 elfarch=i386 elfbits=64 elfhash=43c381f23b5331f84c4455e9c21881375de2fee2 group=sys mode=0755 owner=root path=kernel/drv/amd64/amd8111s pkg.content-hash=gelf:sha512t_256:b71e96deda3d0276434f2cf136bdc87a545824621bf0005d8984da314e71601e pkg.content-hash=gelf.unsigned:sha512t_256:b71e96deda3d0276434f2cf136bdc87a545824621bf0005d8984da314e71601e pkg.content-hash=file:sha512t_256:3e0be9132b8e1597b4b6b0af7c9685fbf5ecb2d1055e3c0c50b15e3258cfe5ae pkg.content-hash=gzip:sha512t_256:0f3525e2c0e9787012e77254b9345a9e16e349576f0ff839826761a534dff48f pkg.csize=19328 pkg.size=44840 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 83b145d5913c0639ab1319f505c339dd36c4f8f6 chash=c45418bdaf127c9b11bac30580d3958fa1ae605c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/amd8111s.4d pkg.content-hash=file:sha512t_256:fdca89ea4d696dae027495c93776d95ecb46aedca7e9ed6493a295818de0b54f pkg.content-hash=gzip:sha512t_256:0685898e72b2eaaa1d02a3e852ed456998bf7d09d987e90b0d6f2df7a4a65cf7 pkg.csize=1360 pkg.size=2827 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1022,7462 name=amd8111s
+legacy arch=i386 category=system desc="AMD8111 FAST Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="AMD8111 Fast Ethernet Driver" pkg=SUNWamd8111s vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 081a62f43ac1e2d9c2061db9a3b77ea63f2f4fd0 chash=c2be7aa9928bff18cdb95d6b0482aaab4fc480b9 license=usr/src/uts/intel/io/amd8111s/THIRDPARTYLICENSE.amd8111s pkg.content-hash=file:sha512t_256:d69c298ccceeb00cd6b4cd939bb215fc0ca6ffa61ed09304f959904c6214165e pkg.content-hash=gzip:sha512t_256:cd6cf64df66a914ebad77283fc05af6cecb3cab899cf4d6476f8c58a9e40a93e pkg.csize=1215 pkg.size=2488
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

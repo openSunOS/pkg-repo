@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/serial/usbsksp@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="USB Keyspan serial driver"
+set name=pkg.description value="USB Keyspan serial driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 030466c7c362ba528df2ed782029d92ad745c3a2 chash=2a67a2ef567d3e3f1f9c735cf2dc4144fcee5c94 elfarch=i386 elfbits=64 elfhash=480684eb4f555575730775d1d4366659e79ea740 group=sys mode=0755 owner=root path=kernel/drv/amd64/usbsksp pkg.content-hash=gelf:sha512t_256:30f2deffcc191ae5ac1044da023dbe7fe2d7fd974fd907e3c300df71b5e11912 pkg.content-hash=gelf.unsigned:sha512t_256:30f2deffcc191ae5ac1044da023dbe7fe2d7fd974fd907e3c300df71b5e11912 pkg.content-hash=file:sha512t_256:6357d28f0dec4b11b70204760a3555c1ba758fc4fd382a19f066a98104ff9711 pkg.content-hash=gzip:sha512t_256:5f153744a3b4f8227d38b7ae4d5cdb5a267fc716f2fe6c23d81e96c1352bf9ed pkg.csize=23296 pkg.size=63160 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ba553ae094479cb5322d2f7cfac8d0056f9129cd chash=293c82ea9d08bc72789456749e2c85c42b732289 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/usbsksp.4d pkg.content-hash=file:sha512t_256:0a1322c690422d4c978c42d4dc6146df1a554925fccb6e9d36d5cab50448764b pkg.content-hash=gzip:sha512t_256:7a15b949f3f8bd6aafd5046ca1c0e00863844b24620d4e9202ef3a4dd8df96be pkg.csize=3244 pkg.size=8021 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb6cd,11a alias=usb6cd,121 alias=usb6cd,12a alias=usb6cd,131 name=usbsksp perms="* 0666 root sys"
+legacy arch=i386 category=system desc="USB Keyspan serial driver" hotline="Please contact your local service provider" name="USB Keyspan serial driver" pkg=SUNWuksp vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/serial/usbser@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/serial/usbsksp/usbs49_fw@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

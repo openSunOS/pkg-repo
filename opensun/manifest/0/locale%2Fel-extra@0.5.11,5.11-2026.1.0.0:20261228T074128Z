@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/locale/el-extra@0.5.11,5.11-2026.1.0.0:20261228T074128Z
+set name=pkg.summary value="Greek language support extra files"
+set name=pkg.description value="Greek language support extra files"
+set name=info.classification value=org.opensolaris.category.2008:System/Localizations
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/locale
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_COLLATE
+file 12e6e35db1375409f2a2e25ce36b81dc8834f67b chash=43f130b60f14fac069b8c448c902c3054bd9efdf group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_COLLATE/LCL_DATA pkg.content-hash=file:sha512t_256:ef230190982bd029b22ec88e03d4c59f12975d0dec2a963ec960c7037fb3f577 pkg.content-hash=gzip:sha512t_256:00503b576206f9ead30050a2bf630673eab20c4fa1b33217a7aab57c5ea816fa pkg.csize=1353 pkg.size=11508
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_CTYPE
+file 5629c7deec4e488cc17a94827c7c9e20aa781193 chash=66a7cf3cc2f8d2a501eabfd4bed1ff785f1ed497 group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_CTYPE/LCL_DATA pkg.content-hash=file:sha512t_256:373071641972a1d94f2d30f23e9c600f856b032e198201627b21ae8887073377 pkg.content-hash=gzip:sha512t_256:a1fb546b32d7e16b6a1d2835b6bc75c155ea938ab59bddc73065d3a69eba4802 pkg.csize=637 pkg.size=3128
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_MESSAGES
+file 2fba53f20635853807bf8e95d02097f838a93b32 chash=25d80426e24bb932db87fdf9805cf95c8a4c4789 group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_MESSAGES/LCL_DATA pkg.content-hash=file:sha512t_256:3f803f9897f506b2d921833b5e478101b63a45c037a5010caeab56fb9f3659f4 pkg.content-hash=gzip:sha512t_256:a7a878fea397bdbf24f21a7772c954edebc919d1e676c0191569b064e1a021d7 pkg.csize=96 pkg.size=110
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_MONETARY
+file f6b37a58bd3153a0f0b4ea1054edb72e39261669 chash=5d49fb59f01691f3b38832ed2c177e6af03b0cb5 group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_MONETARY/LCL_DATA pkg.content-hash=file:sha512t_256:192a6b3c66fba61ff3b6b7a9f44ece029f88c449f96d4e12eb802911d8a028b4 pkg.content-hash=gzip:sha512t_256:a392a98de254b778c2385f8d8375085d6217c4ee39726ef2ddbc3483baba0af7 pkg.csize=49 pkg.size=44
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_NUMERIC
+file 6dcd5def0f243926f83ae20586db834fce58777a chash=362f34c9a148b7866c90e0797a34821f1e00fa89 group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_NUMERIC/LCL_DATA pkg.content-hash=file:sha512t_256:6bb06951957fe029c2628d2c141c589c6c27187654c9d7e76fe2023cfc3ebc47 pkg.content-hash=gzip:sha512t_256:dc986a67734e01ba688e2efe5bb288b27a3d44ecc496e2beee6345c8721c6f60 pkg.csize=26 pkg.size=6
+dir group=bin mode=0755 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_TIME
+file 46ff5d4239dc059f18907b5c947e2b9050d9b555 chash=91b359a292d630b8c73e0726701d59aa4f6cc4db group=bin mode=0444 owner=root path=usr/lib/locale/el_GR.ISO8859-7/LC_TIME/LCL_DATA pkg.content-hash=file:sha512t_256:2ae7a78c0babed3ba885f7486d08942bb0bc10e6424f191177655dc8382261c2 pkg.content-hash=gzip:sha512t_256:0c30a1155417dc3d8533f932898f5d4fdd6f689b59415d9f0ced18ed27573b7d pkg.csize=234 pkg.size=343
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 9425122e79ef5515a69d92efb3ec1b2e6acc62e3 chash=9111988ed79ef7771dc10def87705749d80f7f9d license=usr/src/data/locale/data/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:00658c0896c5d4f12d2d2b027b6673e51ecb09e6b29e0f2d21e1aff5c9a4233c pkg.content-hash=gzip:sha512t_256:92dca8dd09ff0e106bff0f222430b3ec1cd02149638cfc2c0b3ef597c8c875f2 pkg.csize=1304 pkg.size=2848
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

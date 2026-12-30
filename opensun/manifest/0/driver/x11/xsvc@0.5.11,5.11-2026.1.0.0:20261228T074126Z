@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/x11/xsvc@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="Sun Xserver pseudo driver"
+set name=pkg.description value="Sun Xserver pseudo driver"
+set name=info.classification value=org.opensolaris.category.2008:System/X11
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file 3ae191ac2bd39cee9913f0a89bfa503aac5b1555 chash=e0c6a9ec37649ac7159a50986d7529be1f6659bc elfarch=i386 elfbits=64 elfhash=06d55cb7fc4496765ea4649a9fc78fa6f8e65028 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/xsvc pkg.content-hash=gelf:sha512t_256:a98f3cf89f689a89eff7120c85fa58d00b1033b443cadc35a2dc3cf16effd7f9 pkg.content-hash=gelf.unsigned:sha512t_256:a98f3cf89f689a89eff7120c85fa58d00b1033b443cadc35a2dc3cf16effd7f9 pkg.content-hash=file:sha512t_256:4951ffa62e49650254fb146b6fcde65955323cf940e25649fdb9dfe6801f5764 pkg.content-hash=gzip:sha512t_256:b413533eec2b591560f7a5deb0c0744509ed3ac81dff4c840816f3e7581b5439 pkg.csize=5753 pkg.size=15640 reboot-needed=true variant.opensolaris.zone=global
+file 9daf2e3b2bdb2f040937a85c703a5d76a2df60c5 chash=aaabb24a5bc49256999ed3c4d55594507e8fec6c group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/xsvc.conf pkg.content-hash=file:sha512t_256:f353802503e0c42759825f7d58ca3869b3d12916bd555ea69a670e1288381d0a pkg.content-hash=gzip:sha512t_256:dd88363db869bef83534263982ac239addadca89004c80ea2b08bd5bce3ab34a pkg.csize=664 pkg.size=1138 variant.opensolaris.zone=global
+driver devlink=type=ddi_pseudo;name=xsvc\t\M0 name=xsvc
+legacy arch=i386 category=system desc="Sun Xserver pseudo driver" hotline="Please contact your local service provider" name="Sun Xserver pseudo driver" pkg=SUNWxsvc vendor=Illumos version=11.11.0,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

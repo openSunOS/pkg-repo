@@ -1,0 +1,11 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-randr@1.12.0,5.11-2026.1.0.0:20261228T074655Z
+set name=pkg.summary value="COSMIC display configuration tool and library"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-randr
+set name=info.source-url value=https://github.com/pop-os/cosmic-randr.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license d22157abc0fc0b4ae96380c09528e23cf77290a9 chash=4ca73c108a9bd9684f2966e8d66fa7a28413a785 license=MPL-2.0 pkg.content-hash=file:sha512t_256:4ad122e8379a9ee3d341936fb08b694e0f39089fc9431b43f2afa8eb6f45d977 pkg.content-hash=gzip:sha512t_256:711dc734cd53402f7d8a37a27c4a4a2d2c10585cd58422fe78663dd8a1507375 pkg.csize=5311 pkg.size=16725
+file 48475da349a45dba499a0d120c424bc9fd54d4ed chash=3c0ad878ee653d881641a90dba710b11ccdcb915 elfarch=i386 elfbits=64 elfhash=2497ba7d5f67fe5c537f11b0f8b4b4a77d9420c3 group=bin mode=0755 owner=root path=usr/bin/cosmic-randr pkg.content-hash=gelf:sha512t_256:12f9d516719af12138f5be0736d1efdac51e27fea8bc9f87d81707bb4794b2cc pkg.content-hash=gelf.unsigned:sha512t_256:12f9d516719af12138f5be0736d1efdac51e27fea8bc9f87d81707bb4794b2cc pkg.content-hash=file:sha512t_256:603eae959b9c4bba19de7665605ce449ac37bc8e00f738feba0de0316ca603af pkg.content-hash=gzip:sha512t_256:32f97c2fd68223e10358cb1b6ea586a9ce486d7957494e2e382c750c1e2e3b99 pkg.csize=3201188 pkg.size=12574304
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

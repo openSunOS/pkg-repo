@@ -1,0 +1,13 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-notifications@1.12.0,5.11-2026.1.0.0:20261228T074626Z
+set name=pkg.summary value="COSMIC notification daemon"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-notifications
+set name=info.source-url value=https://github.com/pop-os/cosmic-notifications.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license fe730c98623666f92cc84478b1a5277381afea07 chash=bdd05b3066c61c9cc311a7a7ff3f72223dd23c49 license=GPL-3.0 pkg.content-hash=file:sha512t_256:8b712f3212698aa176c817338a22146eb7e3ca80b1caa955feaa27dd34ea493a pkg.content-hash=gzip:sha512t_256:5c4756b5aa8fff8fd637f30f8686c162948d0b180d74d34968625bbe7fcf0f1d pkg.csize=12126 pkg.size=34902
+file 6c7deb3799bf1ee9d115a619a23fc7fe48cefef2 chash=79a29dad726103732d78b41fdf6ce82766ef1df9 elfarch=i386 elfbits=64 elfhash=93015075728654d567495a0bf4a2ae9c77f42d81 group=bin mode=0755 owner=root path=usr/bin/cosmic-notifications pkg.content-hash=gelf:sha512t_256:99bab631a64bd1be010932a8c517632dda0bcea43bbc364c27ae2bbbcde8dd03 pkg.content-hash=gelf.unsigned:sha512t_256:99bab631a64bd1be010932a8c517632dda0bcea43bbc364c27ae2bbbcde8dd03 pkg.content-hash=file:sha512t_256:753bacd79a45411c87b965c8d2a9a779299e4b6e6d8e25a96167f3e50b99b314 pkg.content-hash=gzip:sha512t_256:c90fd12c08732b9c3e200057b1b307d630231a893f7655218c1c68e6ff1e9c42 pkg.csize=26743556 pkg.size=92901856
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

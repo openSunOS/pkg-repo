@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/elxl@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="3Com Etherlink XL Ethernet Driver"
+set name=pkg.description value="3Com Etherlink XL Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file aa5f3fc87a550655507417db415c1d8212f1f68a chash=df394ff7360db7fadb4bc209f4188df5ffc9137f elfarch=i386 elfbits=64 elfhash=b1ced679c114c23fe77a4275579dd1e87ac8c18b group=sys mode=0755 owner=root path=kernel/drv/amd64/elxl pkg.content-hash=gelf:sha512t_256:ea1252c8ce81065d4522a27e8ff4d9526bbcc3a7a595ba65876ba95a9b38f6b2 pkg.content-hash=gelf.unsigned:sha512t_256:ea1252c8ce81065d4522a27e8ff4d9526bbcc3a7a595ba65876ba95a9b38f6b2 pkg.content-hash=file:sha512t_256:eeff3f429afee17a81d1b0654eb9af07dfb28bafab2193882a237454e4cd1b37 pkg.content-hash=gzip:sha512t_256:dadf6ef00bcf67a6548e653e70dcdbdd2657c3e9cdebb962a3a0d6d1b5815398 pkg.csize=14489 pkg.size=39600 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file d9da17da83997f9d773fd6bff3a31bcc6da0e7ad chash=bd3e3f27400711b5c88177ade94bac6e881b4fab facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/elxl.4d pkg.content-hash=file:sha512t_256:1621487188b5edabd2fa12a39585e3a86878b03cbbbf52f3f385a692d0dcb2cb pkg.content-hash=gzip:sha512t_256:b34bee35b6ed0f9c8b343f1194cd4294e4bf0df79108bfb6ad6682e862eeb842 pkg.csize=1601 pkg.size=3267 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci10b7,9000 alias=pci10b7,9001 alias=pci10b7,9004 alias=pci10b7,9005 alias=pci10b7,9006 alias=pci10b7,9050 alias=pci10b7,9051 alias=pci10b7,9055 alias=pci10b7,9056 alias=pci10b7,905a alias=pci10b7,9200 alias=pci10b7,9201 alias=pci10b7,9202 alias=pci10b7,9800 alias=pci10b7,9805 clone_perms="elxl 0666 root sys" name=elxl perms="* 0666 root sys"
+legacy arch=i386 category=system desc="3Com Etherlink XL Ethernet Driver" hotline="Please contact your local service provider" name="3Com Etherlink XL Ethernet Driver" pkg=SUNWelxl vendor=Illumos version=11.11,REV=2009.11.11
+license 26729099341e5dcf83d0f6888c0650885d1a0d0b chash=f259350353b818b0783150db26064b44ec4c7ef8 license=usr/src/uts/common/io/elxl/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:a19ce8107fa383981e546d9e66e04617d805b56341ff9afd5d5881ecce8b5d97 pkg.content-hash=gzip:sha512t_256:44f9bcf8dde40b92107a948b267928588549ad6007299eb03edd1ef15c8493ec pkg.csize=757 pkg.size=1414
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

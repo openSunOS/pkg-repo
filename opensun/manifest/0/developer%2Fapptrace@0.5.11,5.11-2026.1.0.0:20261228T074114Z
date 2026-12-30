@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/developer/apptrace@0.5.11,5.11-2026.1.0.0:20261228T074114Z
+set name=pkg.summary value="Apptrace Utility"
+set name=pkg.description value="Apptrace utility for application tracing, including shared objects"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 95fa589e63eec9ac0a2039c7a4e0fc75a1cfcf07 chash=4cea4d9d5b2fabae9ef8bbf47494061316968305 elfarch=i386 elfbits=32 elfhash=d26873e13ca049e5a6ddbd34ea68edcc029f1ded group=bin mode=0555 owner=root path=usr/bin/apptrace pkg.content-hash=gelf:sha512t_256:8d344973b8154deb229a549255f28360ca29a19765164bebb0171d0a15f488af pkg.content-hash=gelf.unsigned:sha512t_256:8d344973b8154deb229a549255f28360ca29a19765164bebb0171d0a15f488af pkg.content-hash=file:sha512t_256:8c725a94a033b9c559603a44773b0dc8b3ffe63ce782e728a0573a9cf50a8d64 pkg.content-hash=gzip:sha512t_256:a41e8cd822b05abccf550a999164914d14560defd204a1245478d083add4c3e0 pkg.csize=5739 pkg.size=17368
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/abi
+dir group=bin mode=0755 owner=root path=usr/lib/abi/amd64
+file 460b37f1f922d47c8db2383c5a9bfc10157a90a1 chash=eed7c96b9fc273195876a6b9d999852e52fad974 elfarch=i386 elfbits=64 elfhash=ef60a6cea2ea87d0471e7444ab7197add5f4620c group=bin mode=0755 owner=root path=usr/lib/abi/amd64/apptrace.so.1 pkg.content-hash=gelf:sha512t_256:1ffb752be5982a806d43aa57f0a83df93376a5c831bec20c7076134aff624092 pkg.content-hash=gelf.unsigned:sha512t_256:1ffb752be5982a806d43aa57f0a83df93376a5c831bec20c7076134aff624092 pkg.content-hash=file:sha512t_256:b84ecacabd8eec001f6bffc1d6db5455b38e8d754c6f0b15d1c7e269d470165b pkg.content-hash=gzip:sha512t_256:da311e1b6229f1f8397bc058a9d01a2086906b0e9c1bdfe17c1741d8aac23e5c pkg.csize=15147 pkg.size=40584
+file 0962a5123db16a5e111cf7a482620bf327f1224a chash=b81c218045aee921997e189105b9ff3fcd0ae68d elfarch=i386 elfbits=32 elfhash=1a70984866eec4472d450aac20bbd7bd45481839 group=bin mode=0755 owner=root path=usr/lib/abi/apptrace.so.1 pkg.content-hash=gelf:sha512t_256:5f7a06b4a5f24ad3d5c2132baa9e0aa8c033bd1ff8e3792e3fb31057cb1ae446 pkg.content-hash=gelf.unsigned:sha512t_256:5f7a06b4a5f24ad3d5c2132baa9e0aa8c033bd1ff8e3792e3fb31057cb1ae446 pkg.content-hash=file:sha512t_256:d51bed2d254a7609d2c2d8a7e229178b7b9ea7c5f2026354b9787e9129c66565 pkg.content-hash=gzip:sha512t_256:d2df4df4173cdeb6cb75ef0e5a00a8e0b66ebfb7bb01c35d7d12717e7cd26d39 pkg.csize=13161 pkg.size=33156
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file 5ddd4166fcdd5e58d95c2244cb78a39a4beffa2e chash=7879f01482641e9e9ac22cad5c5000af61386e67 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/apptrace.1 pkg.content-hash=file:sha512t_256:b6eae0c7ddb06689c0e160850a4106ba44a9092d52d3686c028444dd77187ef3 pkg.content-hash=gzip:sha512t_256:c64ca98fe1c25a6c4253661b4d14dadcdb25cbc79a18cef36b8f5860df8d6816 pkg.csize=3445 pkg.size=10129 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Apptrace utility for application tracing, including shared objects" hotline="Please contact your local service provider" name="Apptrace Utility" pkg=SUNWcstl vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

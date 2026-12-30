@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/graphics/atiatom@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="ATI Framebuffer Drivers"
+set name=pkg.description value="Drivers for ATI framebuffer hardware"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Display
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c49b9c25f7d06f9ae2dacc94003645482e5fa382 chash=1c9d245549639c3fc12bcb247b6c986a021e08d4 elfarch=i386 elfbits=64 elfhash=617215d40d9d57b32b97f2bec88bd6c0dec1f74e group=sys mode=0755 owner=root path=kernel/drv/amd64/atiatom pkg.content-hash=gelf:sha512t_256:4f154eeb1c95ffd69443ec83d9e2bf7f696bf63c0d1e7da050155da6da111792 pkg.content-hash=gelf.unsigned:sha512t_256:4f154eeb1c95ffd69443ec83d9e2bf7f696bf63c0d1e7da050155da6da111792 pkg.content-hash=file:sha512t_256:a1a7858345e83c3ef08530c45cb4811596d44361d4055a890b560d26097dffc8 pkg.content-hash=gzip:sha512t_256:7db366f539d128f2e9e44da11faaed30376cfc9b581b45671402ec13e5be613e pkg.csize=13204 pkg.size=47016 reboot-needed=true variant.opensolaris.zone=global
+driver alias=pci1002,4752 name=atiatom perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Drivers for ATI framebuffer hardware" hotline="Please contact your local service provider" name="ATI Framebuffer Drivers" pkg=SUNWatigfx vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel/platform@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ural@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Ralink RT2500USB 802.11b/g Wireless Driver"
+set name=pkg.description value="Ralink RT2500USB 802.11b/g Wireless Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 4fcfd38a641be1dfd5a1025176800a6140d327e6 chash=27de3d38807a0f515e7de76af8fe83dea35b770c elfarch=i386 elfbits=64 elfhash=d48b95d7ddad31d675815a4d33bc418f6d6eadc0 group=sys mode=0755 owner=root path=kernel/drv/amd64/ural pkg.content-hash=gelf:sha512t_256:7af4ce418f63ccf466e6541bf8393795884d9e52ae2d9d13376dbf9c8a102909 pkg.content-hash=gelf.unsigned:sha512t_256:7af4ce418f63ccf466e6541bf8393795884d9e52ae2d9d13376dbf9c8a102909 pkg.content-hash=file:sha512t_256:085efdeb4cb3cecd19ebbef142382ae5b5e67e233fb235ef10157bdcd4dbd46d pkg.content-hash=gzip:sha512t_256:d41c2ad557e6ea50490a97d9ee39c5fe47448457d75256ec80d11d37c4177fe3 pkg.csize=20557 pkg.size=44680 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 5265b23824da30f88183df98cffa3bd7507d383a chash=0e685a3646787159160c5c4936a1b442dbc19e17 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ural.4d pkg.content-hash=file:sha512t_256:fc627b816b85d23c12b8e5e35ffa8f9d24a6e437f820e3e862b221e4c5ed5c39 pkg.content-hash=gzip:sha512t_256:53b393dbc46a668ccaa81bf83cfa81b42369db6e95e95412703451c18be1b1e8 pkg.csize=1197 pkg.size=2257 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb411,67 alias=usb1044,8007 alias=usb13b1,d alias=usb2001,3c00 clone_perms="ural 0666 root sys" name=ural perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Ralink RT2500USB 802.11b/g Wireless Driver" hotline="Please contact your local service provider" name="Ralink RT2500USB 802.11b/g Wireless Driver" pkg=SUNWural vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0e390fc4d204dc7127a7d2c0baf16db05d022e50 chash=cdb2a099364d78c19c84a9548a3f79285815974b license=usr/src/uts/common/io/ural/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:347805769319cd7cfc7fca3e4ea4382ec0a7cad47dc4663400f601c98ecbb63a pkg.content-hash=gzip:sha512t_256:f561ebd079caac37a6209de8072c0efef781fdcdd5daf8a7ef748d689efb6a91 pkg.csize=511 pkg.size=811
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

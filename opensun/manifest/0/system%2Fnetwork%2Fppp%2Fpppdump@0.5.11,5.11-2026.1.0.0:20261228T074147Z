@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/system/network/ppp/pppdump@0.5.11,5.11-2026.1.0.0:20261228T074147Z
+set name=pkg.summary value="GNU utilities for PPP"
+set name=pkg.description value="Optional GNU utilities for use with PPP"
+set name=info.classification value=org.opensolaris.category.2008:Development/GNU
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 9a7173d45e0655a526fdc5368c2530f4d6c7c7ec chash=c5c97bc10936c34ea9ccbbe3afc53ad0488b647f elfarch=i386 elfbits=32 elfhash=46d7db79b16abac9ab1154899cea475b5ab4d8bb group=bin mode=0555 owner=root path=usr/bin/pppdump pkg.content-hash=gelf:sha512t_256:57da00300c8d25c8702486b157d9e988dc0b361f49de23943dcbfa992f600a4f pkg.content-hash=gelf.unsigned:sha512t_256:57da00300c8d25c8702486b157d9e988dc0b361f49de23943dcbfa992f600a4f pkg.content-hash=file:sha512t_256:0bd762d76599e8e62c67fc3b2c6ccc6a01579766974aa433ad804018650859f5 pkg.content-hash=gzip:sha512t_256:3f0a08cf5f1674529704866f8219389f2494e09715d082ea1953d04767cde532 pkg.csize=28265 pkg.size=54472
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/inet
+dir group=bin mode=0755 owner=root path=usr/lib/inet/ppp
+file d36e7eba860f5133d2fe4c91ba13736ce63f31d2 chash=586c4dfe4904ee24511e11e06ff54656a7b3e909 elfarch=i386 elfbits=32 elfhash=effc16a4e09fd6365f65c1e40bee13c5091a136b group=bin mode=0544 owner=root path=usr/lib/inet/ppp/minconn.so pkg.content-hash=gelf:sha512t_256:0671da5a37cba22de952cb7796037b5d047f656c86bf135ceadc9d652788a738 pkg.content-hash=gelf.unsigned:sha512t_256:0671da5a37cba22de952cb7796037b5d047f656c86bf135ceadc9d652788a738 pkg.content-hash=file:sha512t_256:983e1d7445d7ea2296636bef47ce0bbbc7e09347ac94b0ddf47c2cb23cbe7d9d pkg.content-hash=gzip:sha512t_256:07180d34b578aec44cd0740d15698f69adcbd152a02af0fd7837755609bb2e74 pkg.csize=1967 pkg.size=6856
+file 7470f9b08efb75d257831da619cbbd5919411cfc chash=5ab1783311945ed7ba1e8d2c9478dc0c87bebb49 elfarch=i386 elfbits=32 elfhash=13d655930820aa27b89f3234ad60d1f0f349d690 group=bin mode=0544 owner=root path=usr/lib/inet/ppp/passprompt.so pkg.content-hash=gelf:sha512t_256:ee7e59d520a1d65e8555b91613cc4ad7367bfb320730c857314c2ae9572c0590 pkg.content-hash=gelf.unsigned:sha512t_256:ee7e59d520a1d65e8555b91613cc4ad7367bfb320730c857314c2ae9572c0590 pkg.content-hash=file:sha512t_256:daabb19a4053a87f05091112f7cf4115e11c73c4f4ed031db43ee4aa5627f51f pkg.content-hash=gzip:sha512t_256:0b120ea91ce59148f4651bb7986bd4b4d4ceab5f94a43308ccb72fe0545e4318 pkg.csize=3451 pkg.size=11864
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file f91aaa2922a74ee8dbf379c0549579539b4b74bb chash=f7f5b4dd7c61ea5ca2075f5c95bac4a5dae28eaa facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/pppdump.8 pkg.content-hash=file:sha512t_256:f8e15d802e951650fe2f3521ecbfe426e3476e5bca8367598469818499f2ca71 pkg.content-hash=gzip:sha512t_256:c107e3259234be53035890f32676dc4a8532bc38b40b7431e00bd42a9f8bf706 pkg.csize=849 pkg.size=1683 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Optional GNU utilities for use with PPP" hotline="Please contact your local service provider" name="GNU utilities for PPP" pkg=SUNWpppg vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license d5ecae04c3299513f10350a049200f90fe640876 chash=82e307780bd7e6559cc4fdb0656f901fc8a9347e license=usr/src/cmd/cmd-inet/usr.bin/pppd/plugins/THIRDPARTYLICENSE.minconnect pkg.content-hash=file:sha512t_256:cacfbd8cc20798d7a20bae33ac92b6309128033248d471cb5956f905baa5f611 pkg.content-hash=gzip:sha512t_256:cde63c3e417e87d8ab633f02fbf08530bb5f9bf8d65054c4f2114c61b91be32c pkg.csize=188 pkg.size=256
+license d5ecae04c3299513f10350a049200f90fe640876 chash=82e307780bd7e6559cc4fdb0656f901fc8a9347e license=usr/src/cmd/cmd-inet/usr.bin/pppd/plugins/THIRDPARTYLICENSE.passwd pkg.content-hash=file:sha512t_256:cacfbd8cc20798d7a20bae33ac92b6309128033248d471cb5956f905baa5f611 pkg.content-hash=gzip:sha512t_256:cde63c3e417e87d8ab633f02fbf08530bb5f9bf8d65054c4f2114c61b91be32c pkg.csize=188 pkg.size=256
+license 0ea2f518649678d1321acd7db851bc8d9a1f8451 chash=13d4888760ba5f6cfcea950339da1189f75fdefc license=usr/src/cmd/cmd-inet/usr.bin/pppdump/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:4567a9f3e78eb032432cf18b16e5765bc5be6e9e8a083531c9800bcdeb91530f pkg.content-hash=gzip:sha512t_256:9c359d176043c8287a3b5b5a34d4ff72e63579d4719902f5748054b2f53a46be pkg.csize=8331 pkg.size=22662
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

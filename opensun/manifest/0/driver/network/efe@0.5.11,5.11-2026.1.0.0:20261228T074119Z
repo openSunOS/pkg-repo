@@ -1,0 +1,15 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/efe@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="EPIC/100 Fast Ethernet Driver"
+set name=pkg.description value="EPIC/100 Fast Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c7181169df20d5b01ad10b46111e7c0dfbadab62 chash=33799c28e69f36c1299e1def72d449df136f3204 elfarch=i386 elfbits=64 elfhash=d93fc139becad71a1240ad66bed7cdf2aa586b2d group=sys mode=0755 owner=root path=kernel/drv/amd64/efe pkg.content-hash=gelf:sha512t_256:ed1b7dfed89a84b319991855ebb991ddd8c8b8c67ac32e68cf3da07bffcbe006 pkg.content-hash=gelf.unsigned:sha512t_256:ed1b7dfed89a84b319991855ebb991ddd8c8b8c67ac32e68cf3da07bffcbe006 pkg.content-hash=file:sha512t_256:65037cf5fe7766eb13c3d3a1bd571c4c1ba65c5cec6fb8256200c3d113f68254 pkg.content-hash=gzip:sha512t_256:004f05925ab736188ae1db44fe7b83ca86d63f07bedc9cd1b645725dad844e3a pkg.csize=11027 pkg.size=30112 reboot-needed=true variant.opensolaris.zone=global
+driver alias=pci10b8,5 clone_perms="efe 0666 root sys" name=efe perms="* 0666 root sys"
+license c8f8ea0799372964158c84bcd34827a174a35033 chash=079801bd081c1e6ab9e4302b19ce6cab4fe1525d license=usr/src/uts/common/io/efe/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:674dd3d42a852b055f0808709b37bde02cf3713f1921d65fb3253358dc56992e pkg.content-hash=gzip:sha512t_256:f253048ef20c0a81e730511c90122220ced51e3e32ed5a8ea58221ce165c404b pkg.csize=818 pkg.size=1530
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

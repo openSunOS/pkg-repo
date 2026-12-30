@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/diagnostic/latencytop@0.5.11,5.11-2026.1.0.0:20261228T074115Z
+set name=pkg.summary value="LatencyTOP tool"
+set name=pkg.description value="LatencyTOP tool"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 01660b29f66600ac9826937952a3bf061582799c chash=e6b7efe4b907c07940714046b4799ce9dc5b538b elfarch=i386 elfbits=64 elfhash=1c8a5658e025f10e9a0cc08cb32511632aa9ffad group=bin mode=0555 owner=root path=usr/bin/latencytop pkg.content-hash=gelf:sha512t_256:ba8845d05732d2144b4b951b492699406046aa19c282853ec30b8647bd0086df pkg.content-hash=gelf.unsigned:sha512t_256:ba8845d05732d2144b4b951b492699406046aa19c282853ec30b8647bd0086df pkg.content-hash=file:sha512t_256:481ce7600f5b66b0b5253eb96da00290f15f6b5f997a8f75a6a22fafe527d7e8 pkg.content-hash=gzip:sha512t_256:174622b68d61b040da77c6252d1ef687088b91d18c0bd4c716c838ef91b8d8ad pkg.csize=35924 pkg.size=92704
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 668766c284dcde603dba6b8e164f638df5d9dbd6 chash=1375e4c1f0fa74f7d2484228b85f5dde34d7d018 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/latencytop.8 pkg.content-hash=file:sha512t_256:eeb4fee86af00129878f55234c9e5f27bcad8b096b808fa96e7b0d8f99612290 pkg.content-hash=gzip:sha512t_256:5bda675a2d3ee51841295dff788211e06958546a5320eeeab73de64b4e1e6e4a pkg.csize=2349 pkg.size=6086 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="LatencyTOP tool" hotline="Please contact your local service provider" name="LatencyTOP tool" pkg=SUNWlatencytop vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/developer/dtrace@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/library/glib2@2.86.5-2026.0.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

@@ -1,0 +1,27 @@
+set name=pkg.fmri value=pkg://opensun/system/network/mailwrapper@0.5.11,5.11-2026.1.0.0:20261228T074146Z
+set name=pkg.summary value=mailwrapper
+set name=pkg.description value="utility to invoke appropriate MTA software based on configuration file"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=mail mode=0755 owner=root path=etc/mail
+file 669f33b4c63f81f89e91e5d94f482e80da98a291 chash=2dc30aac0a1ff2ccbf16844f4520900f54f7895f group=sys mode=0644 owner=root path=etc/mailer.conf pkg.content-hash=file:sha512t_256:9fae09c4dfefb68593318d3eb587871170697b3e884ebcfcc8ee9beff855ee15 pkg.content-hash=gzip:sha512t_256:464596e086641fbd2a80faa21261b922d37f3f746f51dcf1560ca5519214d78d pkg.csize=162 pkg.size=257 preserve=true
+dir group=bin mode=0755 owner=root path=usr/bin
+link mediator=mta mediator-implementation=mailwrapper path=usr/bin/mailq target=../lib/mailwrapper
+dir group=bin mode=0755 owner=root path=usr/lib
+file 73dfd16a2a2075688713459c4ebb11cc46005313 chash=47517cff077587766f2291c0dcce95e0dca485d4 elfarch=i386 elfbits=32 elfhash=e23fdb5cfe622e0547b188e69c38edcf209e61bc group=bin mode=0555 owner=root path=usr/lib/mailwrapper pkg.content-hash=gelf:sha512t_256:02c5cb84c82d101a84f1abdf4922bed4575c7a8087c88324a855476cc95e1f94 pkg.content-hash=gelf.unsigned:sha512t_256:02c5cb84c82d101a84f1abdf4922bed4575c7a8087c88324a855476cc95e1f94 pkg.content-hash=file:sha512t_256:dd6d0718451576bee3c7d4d7f1626334b1b32949cea2fdec80184b9c5da2d6d4 pkg.content-hash=gzip:sha512t_256:5499b778403bd9636346340efc41c86aec02110c74bdfc466b71c554abee9c7f pkg.csize=5551 pkg.size=13212
+link mediator=mta mediator-implementation=mailwrapper path=usr/lib/sendmail target=mailwrapper
+dir group=bin mode=0755 owner=root path=usr/sbin
+link mediator=mta mediator-implementation=mailwrapper path=usr/sbin/newaliases target=../lib/mailwrapper
+link mediator=mta mediator-implementation=mailwrapper path=usr/sbin/sendmail target=../lib/mailwrapper
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file 89efa3cb49700c34b90195a3e03a579f50ba3e1f chash=a6b3dea879e4e651cb10c30b5fbf95a9745e3d42 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/mailer.conf.5 pkg.content-hash=file:sha512t_256:5fd20b18105f7a0f052261dbdc3f5c96f5c7cc28bea42a72a543049f36a9ec40 pkg.content-hash=gzip:sha512t_256:7f6e8fa95b1265472796bb6a22593ff21bddba547a44df22cad20febcdecee11 pkg.csize=1620 pkg.size=3297 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 8967cc7e39e73d2e4cea0010463db556d5618cf9 chash=f2acd18fe23a7b180d56737132cc3e532dbb5c24 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/mailwrapper.8 pkg.content-hash=file:sha512t_256:1f276b72467946fc3024d18aebc59e17df73bf2d15702627d30a4f7c3258822d pkg.content-hash=gzip:sha512t_256:ff930d5de973d92b7eaa3d68f86bc7a75e176a25231778c8e3032b776e303688 pkg.csize=2173 pkg.size=4549 restart_fmri=svc:/system/update-man-index:default
+license d1d67f447091963aa30b1269896e9227f9cf00f9 chash=553f34acada43a2943a2736a22c0f23e15897c8b license=usr/src/cmd/mailwrapper/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:23e979c01190a006334329bcfa15efce8f9c9a966472293889466b7e4badc619 pkg.content-hash=gzip:sha512t_256:f315373c65ac7fadfa5e6cce8b509a78619a70260769c3a300d0af14ddb4ad1b pkg.csize=1184 pkg.size=5223
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=service/network/smtp/sendmail type=require

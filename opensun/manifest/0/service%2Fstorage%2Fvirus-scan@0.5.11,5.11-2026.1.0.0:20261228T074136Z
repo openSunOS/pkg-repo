@@ -1,0 +1,44 @@
+set name=pkg.fmri value=pkg://opensun/service/storage/virus-scan@0.5.11,5.11-2026.1.0.0:20261228T074136Z
+set name=pkg.summary value="Virus Scan Service Kernel"
+set name=pkg.description value="Virus Scan Service Kernel Root Components"
+set name=info.classification value=org.opensolaris.category.2008:System/Services
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file caa32af54f5d1fefe386f7083625155eb59468e8 chash=a2af5fa10ff638f831f8a1959de97ddec181c131 elfarch=i386 elfbits=64 elfhash=a8c004ada7d13bb6d10eb9897c0b891345786c3a group=sys mode=0755 owner=root path=kernel/drv/amd64/vscan pkg.content-hash=gelf:sha512t_256:894ce3d68ca10e2a5dc79ecf22865060ff325ac238256d8cfb8b811aa6d1fc0e pkg.content-hash=gelf.unsigned:sha512t_256:894ce3d68ca10e2a5dc79ecf22865060ff325ac238256d8cfb8b811aa6d1fc0e pkg.content-hash=file:sha512t_256:95052efab1189b1268ba60763fde684793afbbbe0637e17507e23a8831cf66ae pkg.content-hash=gzip:sha512t_256:994f07275cf54483b15482634a7d2189d9d15b6c54186aa4084322b932716232 pkg.csize=10302 pkg.size=33040 reboot-needed=true variant.opensolaris.zone=global
+file eb43e45e881b46d15b28a470e9fcad0a548837d4 chash=530ab8cd53800853026866663c8670babbeb88d2 group=sys mode=0644 owner=root path=kernel/drv/vscan.conf pkg.content-hash=file:sha512t_256:c15bff8dd6c809a4e95a84aeb3ed290f9641a1eed8f4662f4203f2ff9821bb6d pkg.content-hash=gzip:sha512t_256:2bf6d455c38e5bfd5cd7e5de10248f3ccdb17ef1d020da01fbb235e71d98b4f8 pkg.csize=542 pkg.size=930 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system/filesystem
+file 95f3659712dba7d84471eeb2fa4fd316cd92e498 chash=a305bce0d957a22c1b61717731137602b08c0d84 group=sys mode=0444 owner=root path=lib/svc/manifest/system/filesystem/vscan.xml pkg.content-hash=file:sha512t_256:6ef6e21d8f44ea45662c2537b59f3513b224160108c4229dbf30cd29bcb1d10b pkg.content-hash=gzip:sha512t_256:6a3ed06c5f47fe1810386046a91130c3c87ddd1d2aa723482bfb6a776db126af pkg.csize=1516 pkg.size=3806 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod
+file b5984592d0eab0cca0a8c1157cf37565b5ac6a6a chash=78d85f0f3d8a2c425b262b11b64ddfc3d5b0bb33 elfarch=i386 elfbits=32 elfhash=795ba5de99c9303c04585048994a9440f0d2dacc group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod/SUNW_vscan_link.so pkg.content-hash=gelf:sha512t_256:4ff82117163929e431c2b618c2030820f9955a8d8742761da69ae3932c25297e pkg.content-hash=gelf.unsigned:sha512t_256:4ff82117163929e431c2b618c2030820f9955a8d8742761da69ae3932c25297e pkg.content-hash=file:sha512t_256:c60b4c1303bb7c66af78ded247aeff31e96aaabbd57acb31c0a40073406cde76 pkg.content-hash=gzip:sha512t_256:60838152cdc0d72846f1cb3cb3c4287c15918a18221a95c9b8aad94f635e460a pkg.csize=2600 pkg.size=7712
+dir group=bin mode=0755 owner=root path=usr/lib/vscan
+link path=usr/lib/vscan/libvscan.so target=libvscan.so.1
+file 3bcd2670a41207507941d5d92466353c048a957d chash=b994a0e0c4e8c53f4b188de84e2262f875b8ba75 elfarch=i386 elfbits=32 elfhash=569cb7243dfa242f2ac73592be38b6ef19ccf8e5 group=bin mode=0755 owner=root path=usr/lib/vscan/libvscan.so.1 pkg.content-hash=gelf:sha512t_256:e1dc456cfd03495c7cb475bcc6f6d8277194a6370aa6889cd9927831d9a7170d pkg.content-hash=gelf.unsigned:sha512t_256:e1dc456cfd03495c7cb475bcc6f6d8277194a6370aa6889cd9927831d9a7170d pkg.content-hash=file:sha512t_256:630029a75a68b9a698dfb8f0f50fbb13146d9e4f2de50a08a2987a62562a0488 pkg.content-hash=gzip:sha512t_256:ca567529f07cac95b4c7418dd24c79085848b929ddc53d75ed4714cf190d778f pkg.csize=13589 pkg.size=33124
+file fa2af4bed20e6e9f733184ee7d51411084bdb23c chash=19f9732ad3ecb5a81eb2c5f79942fe40292e2b30 elfarch=i386 elfbits=32 elfhash=901fa9ee4d2414732c84844005cc4aea179de042 group=bin mode=0555 owner=root path=usr/lib/vscan/vscand pkg.content-hash=gelf:sha512t_256:b3bf1bf05dcf267df8a816d903daee1e76be7f43cc25bb31317a6d0cab94437c pkg.content-hash=gelf.unsigned:sha512t_256:b3bf1bf05dcf267df8a816d903daee1e76be7f43cc25bb31317a6d0cab94437c pkg.content-hash=file:sha512t_256:221677fe277aace36dfdc8359a415dae50dba46f3cfaafcd66aca9527c0f9d7a pkg.content-hash=gzip:sha512t_256:047f96710989811185bb2363293722101c5bcdbab9e5a7500d873657ebd231fa pkg.csize=24424 pkg.size=54292
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 54b8fe1965e2b3c5ec3e3b702350659fd17e8670 chash=e5d910c371539725bab57d75697b3b26a34ef68a elfarch=i386 elfbits=32 elfhash=6ca55cefccdf87d2a690e60b240e24d0d1188470 group=bin mode=0555 owner=root path=usr/sbin/vscanadm pkg.content-hash=gelf:sha512t_256:1b1fe6501f1733875f22854cbfeef927aa7249dea819bbbf62d8eccff6398a22 pkg.content-hash=gelf.unsigned:sha512t_256:1b1fe6501f1733875f22854cbfeef927aa7249dea819bbbf62d8eccff6398a22 pkg.content-hash=file:sha512t_256:10b9b2d44ca635942e6841dd579ec6d5ed013b06e55de01c52bffa568aa2dce2 pkg.content-hash=gzip:sha512t_256:20bbac05ad03d8eab80664d1302b8a9a379bb7690fcf2dc6580baf3be6edac42 pkg.csize=8526 pkg.size=22848
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file ec7b5f4c47c582671aec8b6e2d26cb306c3d3509 chash=e8f6aaa32b7b634ed2d7ad35e1f88a23f32099a0 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/vscanadm.8 pkg.content-hash=file:sha512t_256:6c060e7cd445bd851a90936c28fc55da273b8e7d1632cc5af440a1e8e65740c2 pkg.content-hash=gzip:sha512t_256:4808d0476a285908a730a7c267e3eb1bffd6c90fb91a34ebc7a3642c2b66975c pkg.csize=3893 pkg.size=13676 restart_fmri=svc:/system/update-man-index:default
+file 3edcbf6de15cbd7a21ff42e15b2530c5d6f5f3c5 chash=facbdd15c538c54d03b363fd573bfd75a1c3b681 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/vscand.8 pkg.content-hash=file:sha512t_256:a3c17de0d3cae3279f0c29e8f9a473c7dc0299a490e81849bc8d56c80f22a371 pkg.content-hash=gzip:sha512t_256:bd7754c27afc73cad24eef38967a1fe324c9b30568208b9d0f112fb2d0a77542 pkg.csize=1837 pkg.size=4034 restart_fmri=svc:/system/update-man-index:default
+driver name=vscan perms="* 0640 root sys"
+legacy arch=i386 category=system desc="Virus Scan Service Kernel Root Components" hotline="Please contact your local service provider" name="Virus Scan Service Kernel (Root)" pkg=SUNWvscankr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Virus Scan Service Root Components" hotline="Please contact your local service provider" name="Virus Scan Service (Root)" pkg=SUNWvscanr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Virus Scan Service Usr Components" hotline="Please contact your local service provider" name="Virus Scan Service (Usr)" pkg=SUNWvscanu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/filesystem/vscan value=svc:/system/filesystem/vscan:icap
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library/math@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

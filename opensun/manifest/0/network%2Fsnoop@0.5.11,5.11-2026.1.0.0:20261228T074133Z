@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/network/snoop@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value=snoop
+set name=pkg.description value="snoop - capture and inspect network packets"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 1f0fd0c5f9735c9b77d0785e85ae7b897113c603 chash=c753b650a269027ec9837d0d9a5db9d776d9715e elfarch=i386 elfbits=32 elfhash=f7ad3948b5739acb325747fc3f823854c556577e group=bin mode=0555 owner=root path=usr/sbin/snoop pkg.content-hash=gelf:sha512t_256:05fdda14ffc0432dabecbe3619cabdf372d46efb1d0302acb465d8720c72ea13 pkg.content-hash=gelf.unsigned:sha512t_256:05fdda14ffc0432dabecbe3619cabdf372d46efb1d0302acb465d8720c72ea13 pkg.content-hash=file:sha512t_256:327c09f2033e6b1b98c3eaf7162b60660e035f0cd8808de53dd982025b6027b8 pkg.content-hash=gzip:sha512t_256:83a1afa0ae98bfd3c853cd1f21d5e1983e7a9c2d8686d377b9b6ce5d53a9a686 pkg.csize=237572 pkg.size=572712
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 35ea45e852e295f519f02923f732296cc79feb01 chash=18ac1b1abd5dc1350417b88abba10f788ab1c9b4 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/snoop.8 pkg.content-hash=file:sha512t_256:261ef2f3c92905e404d764095262a2b43a7df8f2a86c37991479633551900e04 pkg.content-hash=gzip:sha512t_256:39519c972ed36f554a24f0faefa72762317114b3b5c055894f02bc98165d1f9f pkg.csize=10143 pkg.size=31660 restart_fmri=svc:/system/update-man-index:default
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

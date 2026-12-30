@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/atu@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Atmel AT76C50x USB IEEE 802.11b Wireless Device Driver"
+set name=pkg.description value="Atmel AT76C50x USB IEEE 802.11b Wireless Device Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 77f28640c00f2752293a613bc8945448f3d2a350 chash=414c7b968dac2d0f9dab201a3ffe0a17152dafd8 elfarch=i386 elfbits=64 elfhash=942f5c74d7993df5f4787388a98acc9a29cc23b9 group=sys mode=0755 owner=root path=kernel/drv/amd64/atu pkg.content-hash=gelf:sha512t_256:582042ceaf1cb983f0aa6861451b3a1f2a201aa891360e3a30c2969de8a4684b pkg.content-hash=gelf.unsigned:sha512t_256:582042ceaf1cb983f0aa6861451b3a1f2a201aa891360e3a30c2969de8a4684b pkg.content-hash=file:sha512t_256:741fa394fa7496a1a216f681627a0a198a73c9e4ea9bb1f9e7eaaf2dc9c554f0 pkg.content-hash=gzip:sha512t_256:094e5bbd31eab447a1d6401337e168348dd7b0bc7d948ebcd47201b96a4bc22a pkg.csize=182614 pkg.size=279456 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file b1f439d5f4b60a1e823bb20bd1941656a938b783 chash=bcbdfe6c3ed859e63f530909a0c490ffba9ee8fa facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/atu.4d pkg.content-hash=file:sha512t_256:691893c5c3fc6f45b148fae8be4fbffc5108421a8a469b26a7e33ed96350575f pkg.content-hash=gzip:sha512t_256:4a7c1f9a4ca49d8c70d26ab44073292058a4593a05ad2780633be0e2b6443778 pkg.csize=1180 pkg.size=2232 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb1915,2233 clone_perms="atu 0666 root sys" name=atu perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Atmel AT76C50x USB IEEE 802.11b Wireless Device Driver" hotline="Please contact your local service provider" name="Atmel AT76C50x USB IEEE 802.11b Wireless Device Driver" pkg=SUNWatu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 04563b5fbad9ba899829cdb94855b465cba9307a chash=fd756c9c40f6448f3153048d5bd5b5399618e929 license=usr/src/uts/common/io/atu/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:2d9f503dd278e2848c44ad470b529d3291cac80aaedef9f99c72529cacc26181 pkg.content-hash=gzip:sha512t_256:dbaa5a87afc0cac2f1511800beb68ea81881ecd2c15de38008636bd8fdb86ea4 pkg.csize=1652 pkg.size=4011
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

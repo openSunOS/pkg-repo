@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/driver/firewire@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Sun IEEE1394 Framework"
+set name=pkg.description value="IEEE1394 Framework and OpenHCI Driver"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file a8410ac336148197a9434c77cfb822d384fa40fb chash=5828e5f07dd511ce66e6d1c6caa0d54053f91631 elfarch=i386 elfbits=64 elfhash=58977790cded5d80b3243b21d6018354f137ac13 group=sys mode=0755 owner=root path=kernel/drv/amd64/hci1394 pkg.content-hash=gelf:sha512t_256:a62a8fcf930c69255f50d87f0d701172682569042713bc46d625be926fedca7d pkg.content-hash=gelf.unsigned:sha512t_256:a62a8fcf930c69255f50d87f0d701172682569042713bc46d625be926fedca7d pkg.content-hash=file:sha512t_256:30a9dd3c4f92e451edaee5d3b9dbee9151916569eb143b109c6e0b242be19490 pkg.content-hash=gzip:sha512t_256:8da2a59ecef183a526fea790530a40b649bc7ec09d972d3290379f7d33f23db1 pkg.csize=50264 pkg.size=135352 reboot-needed=true variant.opensolaris.zone=global
+file 6134e3b4c253b9e3c8e4803a381fc2efadea4287 chash=0bd1d9f2b28925432684d4c5e065cc5df5facf49 group=sys mode=0644 owner=root path=kernel/drv/hci1394.conf pkg.content-hash=file:sha512t_256:dfb4e764bb5915df2ba4bf3fc6ed21af039cde26091fa81d0a07928a840225e7 pkg.content-hash=gzip:sha512t_256:c6e85e1baf0e63e073ab12c9df63506efcb5da5400e467044b47983c1e439872 pkg.csize=836 pkg.size=1470 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 9ca745e0b795c752682445436cba204dc7255372 chash=afa0e203e43de6c5312498b79f6bd60873f5d0a6 elfarch=i386 elfbits=64 elfhash=d14c96e08a2d6171064812d2a9b41c3eb36d0542 group=sys mode=0755 owner=root path=kernel/misc/amd64/s1394 pkg.content-hash=gelf:sha512t_256:fe86b6ed3930051c0893b9d5779c89b89ed702dea32c8e7ada9649228576c734 pkg.content-hash=gelf.unsigned:sha512t_256:fe86b6ed3930051c0893b9d5779c89b89ed702dea32c8e7ada9649228576c734 pkg.content-hash=file:sha512t_256:4ad1b99ba0c07656e83247130c8d3159e92a3099d70dec1782842c38add43274 pkg.content-hash=gzip:sha512t_256:b97189762d8b54aae6f298c468ff6ec2e4256324cc8f67376b1d95fb04866ca5 pkg.csize=57708 pkg.size=153104 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+link facet.doc.man=true path=usr/share/man/man4d/1394.4d restart_fmri=svc:/system/update-man-index:default target=ieee1394.4d
+link facet.doc.man=true path=usr/share/man/man4d/firewire.4d restart_fmri=svc:/system/update-man-index:default target=ieee1394.4d
+file 26fd1246722017841d71c6014df7a3737c79a0ee chash=d7db6f528f14f5b60e7ed4f60bba1ebe9e59de59 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/hci1394.4d pkg.content-hash=file:sha512t_256:26be9737eeb4598a99f54ab568df71fda175339e1395307ad0d9877aec1e3194 pkg.content-hash=gzip:sha512t_256:496813214ba1f169e0ce62c2b64587d5666fb04c8201a5dc81005c3fe21b3b7b pkg.csize=1068 pkg.size=2050 restart_fmri=svc:/system/update-man-index:default
+file 2e3aa70ae5302f14514237c6fa241fe369475541 chash=460f64f08e084099b4925bf6ac93e50cdc985dee facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ieee1394.4d pkg.content-hash=file:sha512t_256:ed23ca258658278405ca95d30746535da706b747dfa4951676c5d6e3c50ce590 pkg.content-hash=gzip:sha512t_256:2b2410dc77d51a0eab64ffb768dba8efec9b175f5ab46266b99170a87baa49d6 pkg.csize=1602 pkg.size=3559 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciclass,0c0010 name=hci1394 perms="* 0600 root sys"
+legacy arch=i386 category=system desc="IEEE1394 Framework and OpenHCI Driver" hotline="Please contact your local service provider" name="Sun IEEE1394 Framework" pkg=SUNW1394 vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

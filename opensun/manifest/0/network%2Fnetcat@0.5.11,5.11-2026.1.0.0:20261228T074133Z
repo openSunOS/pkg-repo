@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/network/netcat@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Netcat Command"
+set name=pkg.description value="Netcat Command"
+set name=info.classification value=org.opensolaris.category.2008:Applications/Internet
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 411c253955f2ac4db60f4890f9c7aaddced71462 chash=3921f477ae892a6099cdc7f98b17fc03d048ba8a elfarch=i386 elfbits=32 elfhash=e3144785af3b38e7e58b9576850900375f7b8334 group=bin mode=0555 owner=root path=usr/bin/nc pkg.content-hash=gelf:sha512t_256:c2568925212ed183fdbee6e3537f1e2b0bb503c0da37e449224ee835c96d0656 pkg.content-hash=gelf.unsigned:sha512t_256:c2568925212ed183fdbee6e3537f1e2b0bb503c0da37e449224ee835c96d0656 pkg.content-hash=file:sha512t_256:3173a62e588e52c710ecaafc7da24c97d9ff5c45bf84efdc1e3a0da11983b9a7 pkg.content-hash=gzip:sha512t_256:a6e1cc55a8197abd2feecca3e24ff3a0e7dbfc2193f05ff2a4094e82cf87f2d6 pkg.csize=13111 pkg.size=31328
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file fb2588fbdfe28cfc2f7d0822bf3fc59bc0ec12fa chash=6f41e549623bdede80711c52608130b4a12d9060 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/nc.1 pkg.content-hash=file:sha512t_256:17eac73da80062ff995fc92258c2287f6a8cf550afd7e5e0f6bdc617c5185deb pkg.content-hash=gzip:sha512t_256:5f5ddfe8b204d2e5ad0e1a207b651b59d623506caea33629636fecd26e2ca776 pkg.csize=6909 pkg.size=18483 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Netcat Command" hotline="Please contact your local service provider" name="Netcat Command" pkg=SUNWnetcat vendor=Illumos version=11.11,REV=2009.11.11
+license 36ef7bb0319b0ad293a48939470ac6eb5474ec2a chash=c216e7917bfe04c59c37a3062c1295c03137df84 license=usr/src/cmd/cmd-inet/usr.bin/nc/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:d53ac0737d8d907aac8e2957e142881c1a4277b57aec1dfd7b700fdc77f39174 pkg.content-hash=gzip:sha512t_256:1dc0a5341a7d61297de6915a949974f8fb5749e5c0ceb5b6a8cab4a8a81726a1 pkg.csize=954 pkg.size=2985
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

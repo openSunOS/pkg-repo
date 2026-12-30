@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/system/library/policykit@0.5.11,5.11-2026.1.0.0:20261228T074143Z
+set name=pkg.summary value=PolicyKit
+set name=pkg.description value="Toolkit for controlling privileges (freedesktop.org)"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+link path=usr/lib/libpolkit.so target=./libpolkit.so.0.0.0
+link path=usr/lib/libpolkit.so.0 target=./libpolkit.so.0.0.0
+file a20d53119cd161e27db8cae840cdd6d6695d225d chash=3fa8f018a7102254b9312d5a9e5b4ea8793fd86f elfarch=i386 elfbits=32 elfhash=be7c2ae5f21621a325df9a0dff4a4ff5e9e5efd5 group=bin mode=0755 owner=root path=usr/lib/libpolkit.so.0.0.0 pkg.content-hash=gelf:sha512t_256:d6f887e22014e3a0124d3fc3cdefdc1f26d7ea3fa26d52a8f3da305018002d8c pkg.content-hash=gelf.unsigned:sha512t_256:d6f887e22014e3a0124d3fc3cdefdc1f26d7ea3fa26d52a8f3da305018002d8c pkg.content-hash=file:sha512t_256:890f9a474dd70d045aba90010de6b61e887c9fe78554e981713154e38f2140de pkg.content-hash=gzip:sha512t_256:9a71c5f0df63eb38002a354294222690243b2079313ce6c0c1e7e7d9cf40f3dc pkg.csize=4551 pkg.size=14072
+dir group=other mode=0755 owner=root path=usr/lib/pkgconfig
+file 3d238c4293b6b057dcd5e7aaae979c225127bb58 chash=b4afa1ac95d735375b56e0e6fb0c004939dc2e5e group=bin mode=0444 owner=root path=usr/lib/pkgconfig/polkit.pc pkg.content-hash=file:sha512t_256:2298ec5a7167d7eb8eb6be1c7f8cb6d9b26f939a067ae21075426129be2c7f5b pkg.content-hash=gzip:sha512t_256:d79b58780a83d3d2d731d280a618d95bf4809322d56fcb8ed25c1ef1631f18ed pkg.csize=294 pkg.size=423
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 874ae465fd2651f1cebabf33f0ef3be1ff70524a chash=b8cc6bddb9887c4bde8f3854196e96d8bcf82b46 elfarch=i386 elfbits=32 elfhash=93cee6bfab6ea167bfa813f93477fbbb28e07559 group=bin mode=0555 owner=root path=usr/sbin/polkit-is-privileged pkg.content-hash=gelf:sha512t_256:4e2d5f10d639d9a421b10db77755759ba31d3170a043f8b9e5234b0125d2888a pkg.content-hash=gelf.unsigned:sha512t_256:4e2d5f10d639d9a421b10db77755759ba31d3170a043f8b9e5234b0125d2888a pkg.content-hash=file:sha512t_256:80de80f538595913d616f390f720779e01d176f8dd09aa385b5124056c0727a1 pkg.content-hash=gzip:sha512t_256:8b0d17b5e12bbd90ec7c1aca9bcf3ca5f92c1be06d72588d9e5b1033382ec925 pkg.csize=4552 pkg.size=12868
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 0abb7d0babbb802ffd1e1d70cbd31837aae81a8d chash=412c65583091b56c44028c6874fbb6cd121ac314 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/polkit-is-privileged.8 pkg.content-hash=file:sha512t_256:cc01ba4f73a814de106860c94576fac08ccf6ff81313394647a17dc2b005d97c pkg.content-hash=gzip:sha512t_256:4eb889b0e7d98c3fe27f7caaa40894cafd15ca7b4e9756b84c133c11d3de8238 pkg.csize=1201 pkg.size=2619 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Toolkit for controlling privileges (freedesktop.org)" hotline="Please contact your local service provider" name=PolicyKit pkg=SUNWpolkit vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license ffa063d7ab750d5644505929d12a58f956ab06db chash=419d1363f1bd0bf2c24c4bdc7dfd4467155c2e37 license=usr/src/cmd/hal/LICENSE pkg.content-hash=file:sha512t_256:9f861059720998d05d4a90dcae55f81b5a7aa3236e46b4753d01a20f645c5940 pkg.content-hash=gzip:sha512t_256:d1a30fbbcf7dbbdb52c493e861bed48470165a258454353ee8bb0254c6af4dbc pkg.csize=3317 pkg.size=8926
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/library/glib2/32@2.86.5-2026.0.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

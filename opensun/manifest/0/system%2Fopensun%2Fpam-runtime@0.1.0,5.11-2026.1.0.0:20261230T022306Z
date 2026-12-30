@@ -1,0 +1,13 @@
+set name=pkg.fmri value=pkg://opensun/system/opensun/pam-runtime@0.1.0,5.11-2026.1.0.0:20261230T022306Z
+set name=pkg.summary value="PAM session module: per-user runtime directory in /var/run/user"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+dir group=bin mode=0755 owner=root path=usr/lib/security
+dir group=bin mode=0755 owner=root path=usr/lib/security/amd64
+file 8a25bd7496b477fd750b3729336ecf2890e03737 chash=892f41fd7f9fc937ffc33a3d2f8a15dd28068263 elfarch=i386 elfbits=64 elfhash=6c69276b424123a00cb4b69fd50c130a8d62ccfe group=bin mode=0555 owner=root path=usr/lib/security/amd64/pam_opensun_runtime.so.1 pkg.content-hash=gelf:sha512t_256:0c6ec1511958e60b846ba77c19e85bad3a7a2267efa23f02b7088001dfdde59a pkg.content-hash=gelf.unsigned:sha512t_256:0c6ec1511958e60b846ba77c19e85bad3a7a2267efa23f02b7088001dfdde59a pkg.content-hash=file:sha512t_256:698afe5dd5ce32eed31e4e293d7c272b59979a37a1b6cd93884df85ed3508640 pkg.content-hash=gzip:sha512t_256:75ba15f39113b5780a3ad1a4753f1dffe544e9b00bc87cb9b1371eb4c2bf5794 pkg.csize=583193 pkg.size=1696488
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

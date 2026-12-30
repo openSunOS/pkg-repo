@@ -1,0 +1,56 @@
+set name=pkg.fmri value=pkg://opensun/SUNWcsd@0.5.11,5.11-2026.1.0.0:20261228T074114Z
+set name=pkg.summary value="Core Solaris Devices"
+set name=pkg.description value="core entries for /dev and /devices needed for the initial boot of Solaris"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=dev variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/dsk variant.opensolaris.zone=global
+dir group=root mode=0555 owner=root path=dev/fd variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/ipnet variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/net variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/pts variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/rdsk variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/rmt variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/sad variant.opensolaris.zone=global
+link path=dev/stderr target=./fd/2 variant.opensolaris.zone=global
+link path=dev/stdin target=./fd/0 variant.opensolaris.zone=global
+link path=dev/stdout target=./fd/1 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/swap variant.opensolaris.zone=global
+dir group=root mode=0755 owner=root path=dev/term variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/vt variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=dev/zcons variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=devices variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=devices/pseudo variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+file 72dc71f0427cf9b35fd5c56ab0bae779c6cb2200 chash=7908391a2ef8c3a6bf11a840046544fbb4a6189f group=sys mode=0644 owner=root path=etc/dacf.conf pkg.content-hash=file:sha512t_256:c37bd72450a58b35595a53fa23951991e10aed71f75da48a0c6a9c6cd5d4ed58 pkg.content-hash=gzip:sha512t_256:66964f45e2d8a56ed315dc28712aec7277be8deea47f4c4a4291e15827012934 pkg.csize=976 pkg.size=2730 variant.opensolaris.zone=global
+file a7603a3081c6d85e2758abaadf7f82a8c3948721 chash=cc4a25c9b1e4ffb8b85533a26e0b0182a9e0dfbb group=sys mode=0644 owner=root path=etc/devlink.tab pkg.content-hash=file:sha512t_256:8b881f8cd476db227272a2ac32109dadd8b91690c305f97d4d4d2adc4de06cc7 pkg.content-hash=gzip:sha512t_256:6d23a0fd490f2d75e300b211e031ed34b6f8e895d419650d9d37201f0c239824 pkg.csize=1057 pkg.size=2152 preserve=true variant.opensolaris.zone=global
+file 9c84df79dd7ddc4f617cbc2ad6b3a23d5688f7ef chash=7bfc769f02868e46e82128e46a1560331139a601 group=sys mode=0644 owner=root path=etc/driver_aliases pkg.content-hash=file:sha512t_256:39bc074da096aa096c9284c88edcd9605de7055f128c162a0406ed4ba1c9393b pkg.content-hash=gzip:sha512t_256:c463c2998c7de5a59bddd54e2263fdcbd70a1d2daeab5353233f7de9b6c7a2e3 pkg.csize=38 pkg.size=18 preserve=true variant.opensolaris.zone=global
+file da39a3ee5e6b4b0d3255bfef95601890afd80709 chash=89892054d65b8b0dd6a081b33a97b6f2bd1fa267 group=sys mode=0644 owner=root path=etc/driver_classes pkg.content-hash=file:sha512t_256:c672b8d1ef56ed28ab87c3622c5114069bdd3ad7b8f9737498d0c01ecef0967a pkg.content-hash=gzip:sha512t_256:1b57e79330d686247085553792cd8e2fcf61b03edc7da56d03efdb1e1458644a pkg.csize=20 pkg.size=0 preserve=true variant.opensolaris.zone=global
+file f9ada7ff3b7c556b2342e1a03a19d6e5c2722a6e chash=581db00a2f1c2a8a09ccdbb221ce885c1f7b015a group=sys mode=0644 owner=root path=etc/iu.ap pkg.content-hash=file:sha512t_256:dff91654de4f06472e4a62d4ea47ed116647971d9ca22ea1e23e2ac8b43ae57b pkg.content-hash=gzip:sha512t_256:6a2700ea6590dc7fe2a3cb08bed85b1205b14c0ecae6c32e67fdebe1c5e766b3 pkg.csize=179 pkg.size=403 preserve=true variant.opensolaris.zone=global
+file fbb30bf373a61c54b513455d80e71a525bafdbcc chash=40a4e5d847185c025e65fd080ed089bd8fd02a49 group=sys mode=0644 owner=root path=etc/minor_perm pkg.content-hash=file:sha512t_256:2dd2d8ef94f9e42a70d19be3b5d957898284bc0c98cb35ca601f6861c38a28d8 pkg.content-hash=gzip:sha512t_256:eed8ecdd030c65470c9f270f3a727549cffb7b37f3d4825b18f9ea24a67cd9bf pkg.csize=100 pkg.size=149 preserve=true variant.opensolaris.zone=global
+file 7e151a61af46197af735d6a32a4862570c5133bc chash=aba1b30f234959f47e495b7f44ac43151a1d3fac group=sys mode=0644 owner=root path=etc/name_to_major pkg.content-hash=file:sha512t_256:edeef7436a7449ee5a9e21ebd2c08af26c58b762d8914a43e643552df4b1d583 pkg.content-hash=gzip:sha512t_256:601c4573d6c9c918b8cb4aa1e1eedf599f75e29c566a376a6ff8232c18d5cc6d pkg.csize=53 pkg.size=33 preserve=true variant.opensolaris.zone=global
+file dc9b22a73a6fb9fddf9fd77bcc0e3426235bcdf9 chash=01d29ea9312b19c92d92fc5cb58d7b9f3f6cc8e0 group=root mode=0444 owner=root path=etc/path_to_inst pkg.content-hash=file:sha512t_256:c98b2670e0fc036bc55c45379904b09cf34258f8308cb74e3a56ec47726bed41 pkg.content-hash=gzip:sha512t_256:f1e7e5de44979f3ab3f3866016c56a8243aec337fb798633f61fd09ffdfef7d9 pkg.csize=46 pkg.size=26 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/rcm variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/rcm/scripts variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/security variant.opensolaris.zone=global
+file 85f89842d68aa316b00869ae7f05bcd7b8f9826c chash=b50e9030b2dda0bab949863e60c2727169a8f382 group=sys mode=0644 owner=root path=etc/security/device_policy pkg.content-hash=file:sha512t_256:6f441190a24a3d4a74a3bb2806e6799f9e2c72eafa5cb2ab050031455bf5cdbb pkg.content-hash=gzip:sha512t_256:3b9fbda99972e76d292badd6707e38bb986364a69d7d4915f4197bcbd1ad2fbf pkg.csize=228 pkg.size=336 preserve=true variant.opensolaris.zone=global
+file 6bf518a915bd8d08f5c9f8512c2834912166a209 chash=43cf0aa0069c9bd2f8efd59df6102de462054aa5 group=sys mode=0644 owner=root path=etc/security/extra_privs pkg.content-hash=file:sha512t_256:96f75220653b184f61f2d72e5b9450c2ac8165bf0f51746033aa3f53fd01753f pkg.content-hash=gzip:sha512t_256:743e48ab0ad76f750f1e38c354edee43320849a515e9184bf44ff1879f446340 pkg.csize=626 pkg.size=1126 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system variant.opensolaris.zone=global
+file a36f9870063f65892e1c4c3b43a9a7061ea588c0 chash=fee7df8da3f660ffbdd80830e3f1f9b83cc54fda group=sys mode=0444 owner=root path=lib/svc/manifest/system/sysevent.xml pkg.content-hash=file:sha512t_256:7eef0120163e83b36bffdbfd5ca1842ada4112c0d656f8e8b7059e2d5c6607e6 pkg.content-hash=gzip:sha512t_256:965ce00ab1f86ec340970633d09d0b35338c8c2600125d8e17721fc598dd6059 pkg.csize=1216 pkg.size=2604 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file 3c1cd7b235afa2ab318448bb6e4f98b5057a5977 chash=935eeab36e90aa534392e3c7c749b026cd73fc9c group=bin mode=0555 owner=root path=lib/svc/method/svc-syseventd pkg.content-hash=file:sha512t_256:e15ebdbcbe3c22d009f9d1c6bd1d0f27e6fe9363fd25fd13082f3920d34c959a pkg.content-hash=gzip:sha512t_256:286c6b3c4f4eaed8c0f98182fc9819a62b1f3a5e1fcae717845b94d64790e31c pkg.csize=949 pkg.size=1765 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file 5fe9c584861aaaf62c8a2e6d615c185890097038 chash=c25f4fdfa03c92ffbc9cdb34ff8029a65c8c58fa facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/path_to_inst.5 pkg.content-hash=file:sha512t_256:c098e8e083461fca8197bbd10912af3cf99665326e77508c7b4b9fb6434ec7d9 pkg.content-hash=gzip:sha512t_256:08cecb1ed251485a92a33708e4128324728ce026384e262e64a6b70963c128a9 pkg.csize=1745 pkg.size=4024 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="core entries for /dev and /devices needed for the initial boot of Solaris" hotline="Please contact your local service provider" name="Core Solaris Devices" pkg=SUNWcsd vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/sysevent value=svc:/system/sysevent:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,28 @@
+set name=pkg.fmri value=pkg://opensun/system/opensun/pam-chkpwd@0.1.1,5.11-2026.1.0.0:20261230T015724Z
+set name=pkg.summary value="PAM password check for unprivileged callers, and pam.conf fragments"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=bin mode=0755 owner=root path=lib/svc/method
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file 09364da025cdd9ac7b546a3f55b5ea18c3c3dfa5 chash=abf8c782a4b4506205d9009a6e342b0091e2870e group=bin mode=0444 owner=root path=lib/svc/manifest/system/opensun-pam-conf.xml pkg.content-hash=file:sha512t_256:8c90dacaad257d01942bbfea2f4331f4bc908215046a15fe2af3a5e386c42ceb pkg.content-hash=gzip:sha512t_256:2282972ec0857dcffc5fe452b79e9c66d1f7f12c21a456a9ab3b08cc865307e1 pkg.csize=550 pkg.size=1273 restart_fmri=svc:/system/manifest-import:default
+file 9aa699a0ccc9fc3eb296abfaaed7ec0fb3526039 chash=75af274666e2723dc6b7375c9a6c8b4accde0e5d group=bin mode=0555 owner=root path=lib/svc/method/opensun-pam-conf pkg.content-hash=file:sha512t_256:80f311ea83f691f153bf8a85b6f98b64f5e41319674b580afc2ed75a94199069 pkg.content-hash=gzip:sha512t_256:6b93775f501f818939bf1e10a517f1f7e02d2e309a74ac736702f7474b3e525c pkg.csize=790 pkg.size=1656
+dir group=bin mode=0755 owner=root path=usr/share/opensun
+dir group=bin mode=0755 owner=root path=usr/share/opensun/pam.conf.d
+dir group=bin mode=0755 owner=root path=usr/lib/security
+dir group=bin mode=0755 owner=root path=usr/lib/security/amd64
+file 89498a4a8b0a59abff96ffea8e1712ea1ea65dad chash=abb81673d4de23c3994afc17474047ea16d44338 elfarch=i386 elfbits=64 elfhash=a45c24f1d20a366f40d9950856dd37b7b8488332 group=bin mode=0555 owner=root path=usr/lib/security/amd64/pam_opensun_chkpwd.so.1 pkg.content-hash=gelf:sha512t_256:642e1d922a36c53d193e516a9ddb3a6d28ee7dbecf0e413ddf7117090d039c9c pkg.content-hash=gelf.unsigned:sha512t_256:642e1d922a36c53d193e516a9ddb3a6d28ee7dbecf0e413ddf7117090d039c9c pkg.content-hash=file:sha512t_256:dc9af6679f7454923daf1610dc6cd01d420bb16f0f8e709fab9b32ca3221c4bd pkg.content-hash=gzip:sha512t_256:5783c979bf7ff668efcb6e19d80ca5ce7cb49574c8076efc642943356461e196 pkg.csize=583320 pkg.size=1697592
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/bin
+file bc06c0fe19926ad4516e734d1c4d814aa33c28df chash=ac4147d72a25501f229a91aee28279ee4f2db0f2 elfarch=i386 elfbits=64 elfhash=ae9e086496d67859dc7caf47e1c42ef1f89fcd7d group=bin mode=4555 owner=root path=usr/lib/opensun/bin/opensun-chkpwd pkg.content-hash=gelf:sha512t_256:38956b0ac2ceb7f38b5f958bda3544d206f8d9edad030912b2ff0de3fd107083 pkg.content-hash=gelf.unsigned:sha512t_256:38956b0ac2ceb7f38b5f958bda3544d206f8d9edad030912b2ff0de3fd107083 pkg.content-hash=file:sha512t_256:b5e39dd021cf9b7680ed692c791b4284cbdccdc80bd6ac1bc1f25692f62b850e pkg.content-hash=gzip:sha512t_256:4f77974c019b5253615ca992fe5d4ef212c89941a296b40ec9a50e72b51e932f pkg.csize=582826 pkg.size=1654416
+dir group=bin mode=0755 owner=root path=etc/pam.conf.d
+set name=org.opensolaris.smf.fmri value=svc:/system/opensun/pam-conf value=svc:/system/opensun/pam-conf:default
+depend fmri=pkg:/SUNWcs@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

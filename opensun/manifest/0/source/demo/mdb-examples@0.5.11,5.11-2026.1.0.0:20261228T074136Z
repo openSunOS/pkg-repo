@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/source/demo/mdb-examples@0.5.11,5.11-2026.1.0.0:20261228T074136Z
+set name=pkg.summary value="Modular Debugger Demo Source"
+set name=pkg.description value="Modular Debugger (MDB) demonstration modules and source code"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/demo
+dir group=bin mode=0755 owner=root path=usr/demo/mdb
+file b78d4e70abb4405f5dab06a96d5b793c632cb8bd chash=e3b686e9e7d4294c343994e51770853086e2b01d group=bin mode=0644 owner=root path=usr/demo/mdb/Makefile pkg.content-hash=file:sha512t_256:35bbaa2411f72a706cacaf5038e21342d96a76d08d8fa314db5752342f6ae159 pkg.content-hash=gzip:sha512t_256:7f25ec9893bd038009ee8f638b0b9bddbb335856f4b4ef726e426c2b8b1538d1 pkg.csize=686 pkg.size=1197
+file 31e1ababe8465be66a7b335a89f97a0372163be9 chash=3201401745a26ffe69c0da4b9774aed6be1b144f group=bin mode=0644 owner=root path=usr/demo/mdb/Makefile.amd64 pkg.content-hash=file:sha512t_256:0aaf0ab8aeaef59c5c204f4752471db7e1ab34c7843e0df87512498559e8e45f pkg.content-hash=gzip:sha512t_256:257177a37b89e2ae6a17ff1302c69b4fdd9ee23c8ca8e31a305f15fd6ae10080 pkg.csize=568 pkg.size=980
+file 3f27961b17a9d08130722d224fe294949e3848ee chash=4dc1c6b69bf0b6033dfe2e359f6d189ee94cc7cc group=bin mode=0644 owner=root path=usr/demo/mdb/Makefile.common pkg.content-hash=file:sha512t_256:3dbf5b4786cdf558a647b8af716cf2ac75ae5bcbfcffaf5d3c6b0c2d6d77ceaa pkg.content-hash=gzip:sha512t_256:665f31af7933542dc11880d89547cb668eef748ed0af0135b1f9c53bd84c3476 pkg.csize=746 pkg.size=1347
+file 00b3d6fde8ba0f4f96a66908f2f344bac6b8f3c8 chash=aa13d833051247d4c2c9137a5396163a154f0a1c group=bin mode=0644 owner=root path=usr/demo/mdb/Makefile.i386 pkg.content-hash=file:sha512t_256:0ba28bd4311aadf7f5818282282db5d342bbc5a27e136d66dec0823ecfaeab2f pkg.content-hash=gzip:sha512t_256:c3881602e1b708098ca1c9a157759bb826d015c7b6e152d862b7395bfb823d20 pkg.csize=565 pkg.size=969
+file 0c13d19b3224a8dd613ace47e2cea3c95d30d7c8 chash=d4891a733b8e609325f81039f68878cd521d1f53 group=bin mode=0644 owner=root path=usr/demo/mdb/README pkg.content-hash=file:sha512t_256:b10be8fed9269d3e2e9227b07807e1335b53407fac88f80a2d6a27851ac9eedb pkg.content-hash=gzip:sha512t_256:67a60baeeeb44f9f6dd42ca00f905a07d8fd4af11dabc16b2ccc92fb34e2ff24 pkg.csize=2689 pkg.size=6139
+dir group=bin mode=0755 owner=root path=usr/demo/mdb/amd64
+dir group=bin mode=0755 owner=root path=usr/demo/mdb/common
+file 62a82266c4880d26634d85fedacb6523b3c304b3 chash=762a74bdfc6217d5e1ebc3bc12b418925e6cd36c group=bin mode=0644 owner=root path=usr/demo/mdb/common/example1.c pkg.content-hash=file:sha512t_256:6423bc11b2a0ef3a5297055943eaab1616cd406e566682f31de8c59b2916da8f pkg.content-hash=gzip:sha512t_256:2daffb9e7c9bef7908211f755225ca12c6fb8f4197c4aa559f09d5c52eca33fa pkg.csize=1505 pkg.size=3278
+file 7839441b3c3500f829820c01d97d712dee3b9e6f chash=3299601916410dfd9b99f45a08eef4729dfedc19 group=bin mode=0644 owner=root path=usr/demo/mdb/common/example2.c pkg.content-hash=file:sha512t_256:20fb678ffcfedcd974c1702c061d6a1813d24fe6b8ae6a96cc964a39e1a64aa8 pkg.content-hash=gzip:sha512t_256:45f823c5b7257a79a9331261b70f0a3d8cb3c144874298ee4875a94211b22c8e pkg.csize=1780 pkg.size=4197
+dir group=bin mode=0755 owner=root path=usr/demo/mdb/i386
+legacy arch=i386 category=system desc="Modular Debugger (MDB) demonstration modules and source code" hotline="Please contact your local service provider" name="Modular Debugger Demo Source" pkg=SUNWmdbdm vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/iwh@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel(R) WiFi Link 5100/5300 driver"
+set name=pkg.description value="Intel(R) WiFi Link 5100/5300 driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 9d3e96e06e10589659b4dd54ffc0c52ed74f9554 chash=d2ff297158ed0ff2ca8b9ecef3cc30ee82354797 elfarch=i386 elfbits=64 elfhash=ba2386d15bbb8866a0ca0afec05885a5e98de26f group=sys mode=0755 owner=root path=kernel/drv/amd64/iwh pkg.content-hash=gelf:sha512t_256:87165b06eb963933db75340d40dda312dfa135fd9bbe93948c62361b5d11c11d pkg.content-hash=gelf.unsigned:sha512t_256:87165b06eb963933db75340d40dda312dfa135fd9bbe93948c62361b5d11c11d pkg.content-hash=file:sha512t_256:09cae8758f477a01f388938bc529d685cbe342670d141504fd57a0c5efb9280f pkg.content-hash=gzip:sha512t_256:d96bbb3cb8cff8e3653c70183ba04b6cf9661049e0517a8b7e45ae047a987c93 pkg.csize=382437 pkg.size=755992 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 548dca5069e828bd4f1838e58e0e5b9f34b0e564 chash=6c928bb3da104607a7448ae12d09008a5b5da9f7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/iwh.4d pkg.content-hash=file:sha512t_256:062c0c1e669da7ab117085bbdf50483a2af2869a05ca80fae647f6d0ab02a243 pkg.content-hash=gzip:sha512t_256:5ab3a2241c3a18acce933780bf55a3d2b8212d861b0f8d58ba72ccfa1958c6bb pkg.csize=1189 pkg.size=2220 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex8086,4232 alias=pciex8086,4235 alias=pciex8086,4237 alias=pciex8086,423a alias=pciex8086,423b alias=pciex8086,423c alias=pciex8086,423d clone_perms="iwh 0666 root sys" name=iwh perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel(R) WiFi Link 5100/5300 driver" hotline="Please contact your local service provider" name="Intel(R) WiFi Link 5100/5300 driver" pkg=SUNWiwh vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license fcf0b36a01b3bf180b65be3fd7f53239fbca51a3 chash=11a1071f7f718bb9c619f7bc84d64244c3bda9c5 license=usr/src/uts/common/io/iwh/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:bd5dbdf6f1698798ef115bdb4322fc4088c5669efe691505a7312242de144739 pkg.content-hash=gzip:sha512t_256:cc8887ec80a467da897c4105ddaf26800bafb491e9de65d0b287489e1d5bea6c pkg.csize=1121 pkg.size=2456
+license 6ee54db989368345514646bf924f29b73bef7cc0 chash=b52d224bcf29b4bb75794a799a112424ebe09836 license=usr/src/uts/common/io/iwh/fw-iw/fw_5000/LICENSE pkg.content-hash=file:sha512t_256:747d58754d716430e8a7bb804c97a0594498b131090633767598923e2cb54de4 pkg.content-hash=gzip:sha512t_256:e2fb2341e22d73e4bfa3d0945de0635ac1426d211cf3c86cf3aa0d22fe3dbd67 pkg.csize=1134 pkg.size=2109
+license bec6cb8607d4da49eb5807855cf566dc7b88c196 chash=e8cfb75de6d0eac5153975302dc81a806ca39625 license=usr/src/uts/common/io/iwh/fw-iw/fw_5150/LICENSE pkg.content-hash=file:sha512t_256:d3115138a151dd8ac695ef8c3b9352b1d6ed1c925c2aeb400c86553e45c1f0e9 pkg.content-hash=gzip:sha512t_256:d14589afcf2b6b423611ebd7e86caebb01a4cbaf7b8ac767b57155c3692b50fb pkg.csize=1138 pkg.size=2114
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

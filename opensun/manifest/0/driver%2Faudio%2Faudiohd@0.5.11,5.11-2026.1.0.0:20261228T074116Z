@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audiohd@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="SUNW High Definition Audio Drivers"
+set name=pkg.description value="SunOS audio device driver for Munich workstation"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file ecdf3525907c2f65c0bfeeef814c7566b8c3ac0f chash=f504b20aa53727bb516db1089cbb31af1541df5b elfarch=i386 elfbits=64 elfhash=cfb854cf75a519846e99ed1a3d6663211c3efb95 group=sys mode=0755 owner=root path=kernel/drv/amd64/audiohd pkg.content-hash=gelf:sha512t_256:39a5b0379300e22a4294dad1aee46469c78c4a65ce6217b3b16068a8b5e21fea pkg.content-hash=gelf.unsigned:sha512t_256:39a5b0379300e22a4294dad1aee46469c78c4a65ce6217b3b16068a8b5e21fea pkg.content-hash=file:sha512t_256:f42fad35d6cf93ed80479b061ac5f82750d8ab83976e3b045b40d502cff853eb pkg.content-hash=gzip:sha512t_256:998e8ea51e1dc5c2dad5c5a48eeb11550da10c82f4029a837f48af95fb79d2c8 pkg.csize=26573 pkg.size=66352 reboot-needed=true variant.opensolaris.zone=global
+file 0a3df31c4de6c6bda96ea71dbcefd2bdbf8a80f5 chash=09b068d615997c166d4f3467e176e0776815e649 group=sys mode=0644 owner=root path=kernel/drv/audiohd.conf pkg.content-hash=file:sha512t_256:c520a00900c1d245220e5d115b9ccaf97ef0ae6b8dd5a34b1b70b02dde1368b8 pkg.content-hash=gzip:sha512t_256:3480dcef6f5fb41703d23d07c5c20b4e707ad47cab47d0fbd4620b95bda22eea pkg.csize=657 pkg.size=1162 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 206a58017bcec611afcc138a4c107d743797062c chash=2a3213c13690960f30c3a68d782a0bf6b67206c4 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audiohd.4d pkg.content-hash=file:sha512t_256:09a66e332265c51c05a97ddde23650efdd89ae2c371ae93f65b0784893ae8203 pkg.content-hash=gzip:sha512t_256:c812f7c7a2d7ba233d6054a4804952590e96ab18189e40e416044e0beea56d11 pkg.csize=937 pkg.size=1746 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci10de,371 alias=pci8086,2668 alias=pciclass,0403 alias=pciexclass,0403 name=audiohd
+legacy arch=i386 category=system desc="SunOS audio device driver for Munich workstation" hotline="Please contact your local service provider" name="SUNW High Definition Audio Drivers" pkg=SUNWaudiohd vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

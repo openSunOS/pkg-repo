@@ -1,0 +1,27 @@
+set name=pkg.fmri value=pkg://opensun/network/bridging@0.5.11,5.11-2026.1.0.0:20261228T074132Z
+set name=pkg.summary value="IEEE 802 Bridging Support"
+set name=pkg.description value="Datalink layer bridging support"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+file cacabd58e66d0794a50a594d6547fb18701ee59b chash=d27c495828c7a5f1da9438e9871560afba17b6d3 group=sys mode=0444 owner=root path=lib/svc/manifest/network/bridge.xml pkg.content-hash=file:sha512t_256:ebdc6b5f2ef0d8124016a41528cf99b2e976439f420f49418f47b402e9d998cb pkg.content-hash=gzip:sha512t_256:f821bd90605b4fcd109c3f1ee6695226e759b5d39efa2bd5a8295aaf9ab5cbe2 pkg.csize=1275 pkg.size=2934 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+file 46ecd96c0e6cc6647cb2850462857c1cf57037b1 chash=da5ad39d7b1bd02b448ef82285e0dc4c74ef544d elfarch=i386 elfbits=32 elfhash=b2a2810b8603b0da8301ed6ca5cf823e0b5fcf84 group=bin mode=0555 owner=root path=usr/lib/bridged pkg.content-hash=gelf:sha512t_256:ae23f46bf653c5fa22efc3e0f4bacd138d95b3bb93f39f0e28bd072f0882c0d4 pkg.content-hash=gelf.unsigned:sha512t_256:ae23f46bf653c5fa22efc3e0f4bacd138d95b3bb93f39f0e28bd072f0882c0d4 pkg.content-hash=file:sha512t_256:7f05cb28b03c8cc0b1acc88b023c7352ccbe700e16b9fe05d25291f543def391 pkg.content-hash=gzip:sha512t_256:0cfa8314bd990ae2dbdf1c37975c9142e1402271b12ec93211d547034115e6b9 pkg.csize=15281 pkg.size=38148
+file 22a731290c067b63af7c8c0b73e59d4f9df3ca3d chash=2ee74ea317792e34541025e9c678547193b15e4f elfarch=i386 elfbits=32 elfhash=15a92efb9e6e3369d6d6802eb8ae714d6b2f9dde group=bin mode=0755 owner=root path=usr/lib/librstp.so.1 pkg.content-hash=gelf:sha512t_256:c6a91dab4c9d8bb0e8b4067d4df58c50f27d287d4c0595174c4d9789a45944e6 pkg.content-hash=gelf.unsigned:sha512t_256:c6a91dab4c9d8bb0e8b4067d4df58c50f27d287d4c0595174c4d9789a45944e6 pkg.content-hash=file:sha512t_256:20f1a334b4c9600e75aa930103178b594082708588757abc5f1bb7e9e9e93d67 pkg.content-hash=gzip:sha512t_256:3df5d9738f8f393778bfe91e4354c8be48d71bf880e4cd6e13b6b8f2d79ee39d pkg.csize=30320 pkg.size=70604
+dir group=bin mode=0755 owner=root path=usr/lib/rcm
+dir group=bin mode=0755 owner=root path=usr/lib/rcm/modules
+file 385ff504bab5e4f4570a054b54937c3634c519ff chash=971860d92ca62a4fd3376e201d9b0d816ab05d26 elfarch=i386 elfbits=32 elfhash=8446535449492c79642e668905fc2d5d83f28bfe group=bin mode=0555 owner=root path=usr/lib/rcm/modules/SUNW_bridge_rcm.so pkg.content-hash=gelf:sha512t_256:b0472d53b6ac7cf60d81bacf47dbaffbebbc415e07ebdc8e8ee874d5151d550d pkg.content-hash=gelf.unsigned:sha512t_256:b0472d53b6ac7cf60d81bacf47dbaffbebbc415e07ebdc8e8ee874d5151d550d pkg.content-hash=file:sha512t_256:1aa73b653e44d95c3c7f5d92635b07f580d151b08d0dcdc0d78db6d0e0c8eda0 pkg.content-hash=gzip:sha512t_256:f7fbd69351aab5d5958862ca75869596ce604247b04589aba58698cede97aa62 pkg.csize=7960 pkg.size=23236
+legacy arch=i386 category=system desc="Datalink layer bridging support" hotline="Please contact your local service provider" name="IEEE 802 Bridging Support (Root)" pkg=SUNWbridger vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Datalink layer bridging support" hotline="Please contact your local service provider" name="IEEE 802 Bridging Support (Usr)" pkg=SUNWbridgeu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license fdeb196b87202005f0c9ee4044f6a7da68a43801 chash=8801bfe0d8bad12d38e59f7f8b2f0ba4ff1a9363 license=usr/src/lib/librstp/common/COPYING pkg.content-hash=file:sha512t_256:45acacf1126786484b5925004451fd1a3cb24ccd140454b28efe2e606dad731c pkg.content-hash=gzip:sha512t_256:a6f243144f1ae3c5a40097d47a5b03c1b54ae9aa08cd1bdf142d7f750b43edb1 pkg.csize=9361 pkg.size=26428
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/bridge
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

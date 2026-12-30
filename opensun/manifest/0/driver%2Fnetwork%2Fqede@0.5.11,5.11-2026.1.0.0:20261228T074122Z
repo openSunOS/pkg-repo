@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/qede@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="QLogic FastLinQ QL45xxx Ethernet Driver"
+set name=pkg.description value="QLogic FastLinQ QL45xxx Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 822f5a8e243303997a6b5c2dafd8bf73385a5d89 chash=8c6edce82aaede8acf97ef75b364b4e4d152c54c elfarch=i386 elfbits=64 elfhash=6efef58eed3d3f165d7111b49141ea573c257958 group=sys mode=0755 owner=root path=kernel/drv/amd64/qede pkg.content-hash=gelf:sha512t_256:34b0e2f0c39cd956a45042e3df941a95d945060459603ac2c9386cc6e663a4fa pkg.content-hash=gelf.unsigned:sha512t_256:34b0e2f0c39cd956a45042e3df941a95d945060459603ac2c9386cc6e663a4fa pkg.content-hash=file:sha512t_256:7322d2f88d89090d64fdf76654fbef62dd9ad810bfa2b55d8a75153481e22073 pkg.content-hash=gzip:sha512t_256:e9a2299ea59ffdf8c28b3b2b2a005c4a250f3395a065e0ca4f27757a9b1b2508 pkg.csize=755372 pkg.size=1922696 reboot-needed=true variant.opensolaris.zone=global
+file 742e7d05b56584579b49b62e8818f41453abf99d chash=93011e8fa6d97786dc5512617eaca83b0e20e2e0 group=sys mode=0644 owner=root path=kernel/drv/qede.conf pkg.content-hash=file:sha512t_256:4193d375e081cbbfbc010c0d62769200d588fc32b1423d89061b918661de1e34 pkg.content-hash=gzip:sha512t_256:1da7b21acff2e16774ac60c4cfcf99975dc694c93b19f8a61c6945786bb16dbe pkg.csize=964 pkg.size=2723 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 65f6f380e395aff1deece6b01f149ee0199b9ab0 chash=998fbe0b47a4392567ec0a8b2a957aad36add64e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/qede.4d pkg.content-hash=file:sha512t_256:1a1743827560098e67130f505025e65f243373e388532b6b84848ee3f200f8fb pkg.content-hash=gzip:sha512t_256:25c57242d4e6b78ed5f18e5b2e71e0fe8314fde17a396f6f74d8466be78b69f3 pkg.csize=1305 pkg.size=2667 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1077,1629 alias=pciex1077,1630 alias=pciex1077,1634 alias=pciex1077,1654 alias=pciex1077,1656 alias=pciex1077,1666 alias=pciex1077,8070 alias=pciex1077,8071 alias=pciex1077,8072 alias=pciex1077,8073 clone_perms="qede 0666 root sys" name=qede perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

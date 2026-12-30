@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/udmf@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Davicom DM9601E USB to Fast Ethernet Driver"
+set name=pkg.description value="Davicom DM9601E USB to Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d7a0c45976abef236236584c101f4b8894686bfb chash=58846a852c1f855a84165606778d4e905571c392 elfarch=i386 elfbits=64 elfhash=c8ad8863454bc04745eb80b2616c78e154d54906 group=sys mode=0755 owner=root path=kernel/drv/amd64/udmf pkg.content-hash=gelf:sha512t_256:fe90f0a55f1ae3b48c0aae8f774b2dfc97b7210557512f88f0e9708479f9e939 pkg.content-hash=gelf.unsigned:sha512t_256:fe90f0a55f1ae3b48c0aae8f774b2dfc97b7210557512f88f0e9708479f9e939 pkg.content-hash=file:sha512t_256:297bfa9aabe3d0c052c6452ceeba09a94bfb0ddfeafaa88ea6a2fa9dcf8d6813 pkg.content-hash=gzip:sha512t_256:647a9ae7ccf3ee0183e1f69b62e88ef3ad77e5847ebd26363d9609944daa4ee3 pkg.csize=8185 pkg.size=17032 reboot-needed=true variant.opensolaris.zone=global
+driver alias=usb7aa,9601 alias=usba46,268 alias=usba46,6688 alias=usba46,9601 alias=usbfe6,8101 clone_perms="udmf 0666 root sys" name=udmf perms="* 0666 root sys"
+license 2c16fa98c163870dbe6dc509b74ef3d37d0f83c2 chash=df823d957d21056e8daa8fde51319b0bde19a407 license=usr/src/uts/common/io/udmf/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:e4dc8331d0b9055d7ce42f67b17541b876cabf4969057b504ac2c25d75bdb612 pkg.content-hash=gzip:sha512t_256:2c4b15a1e67d21bb6c45e705d398a8bd4705ebfe94dd25deb5f27adb47380800 pkg.csize=893 pkg.size=1664
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=driver/usb/usbgem type=require
+depend fmri=pkg:/driver/usb/usbgem@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

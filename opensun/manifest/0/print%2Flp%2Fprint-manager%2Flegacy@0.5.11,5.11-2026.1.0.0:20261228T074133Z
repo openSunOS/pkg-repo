@@ -1,0 +1,33 @@
+set name=pkg.fmri value=pkg://opensun/print/lp/print-manager/legacy@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Solaris Print Manager"
+set name=pkg.description value="Graphical tool for managing printers under Solaris."
+set name=info.classification value=org.opensolaris.category.2008:System/Printing
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/application
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/application/print
+file 1931a17c6481e2ee155885a56a9b55fa18bafba2 chash=06acb31f7ce9dd6847a8cea357df0c02f3850bef group=sys mode=0444 owner=root path=lib/svc/manifest/application/print/ppd-cache-update.xml pkg.content-hash=file:sha512t_256:d7ba1a006ae9b77594e94b618434de43212bd006d596e1fbe1345062d3f9bec0 pkg.content-hash=gzip:sha512t_256:1c0c6534f32971e7cdcd168654ef01b61cdedc86eb1eb6d112d52d72e83a3dc1 pkg.csize=1161 pkg.size=2297 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=lib/svc/method
+file 6ff85d9bd3899089fe48927c81dfc6c47d50b451 chash=4319c4327de4cea9f529d59640420648e069d92e group=bin mode=0555 owner=root path=lib/svc/method/ppd-cache-update pkg.content-hash=file:sha512t_256:36b02d5c956db0d872f42288cee7f1ef411f15345bc18c05bb75c0f6b8cca6fc pkg.content-hash=gzip:sha512t_256:95c4d7e8b6b4174fa0a84f0a723a98cbb3da9fdbeb1b0b50e9ef08a0b27714a7 pkg.csize=670 pkg.size=1134
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 0605749b10a640cf720ae472f497818f583c1c25 chash=78d967c6f1c2b2dc5bcae80c66629610eff37354 group=lp mode=0555 owner=root path=usr/sbin/ppdmgr pkg.content-hash=file:sha512t_256:3b126bf330cbfa5d3c45b7c5c428351f8746d750daf5477d3289b72f732d8f10 pkg.content-hash=gzip:sha512t_256:fbc2c15d43162bafacd89cfe070013c156172c11c8cd03d4bb348bcbc6d96316 pkg.csize=11594 pkg.size=41156
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file bb0de0a5f6294fdc297a73154315203650279a83 chash=fed57accdf155b57ebdcafb587a03b4dc48a372c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/ppdmgr.8 pkg.content-hash=file:sha512t_256:d85ec7d5907be411231421e86848019b7bf517a6bc99fc08ef38cfa0881ba2ab pkg.content-hash=gzip:sha512t_256:a9b0c7348f7b11c18f13cba9294cee448e98157594c9c9efa2d4c7e73a839d22 pkg.csize=2011 pkg.size=6206 restart_fmri=svc:/system/update-man-index:default
+dir group=sys mode=0755 owner=root path=var
+dir group=lp mode=0775 owner=lp path=var/lp
+dir group=lp mode=0755 owner=root path=var/lp/ppd
+dir group=lp mode=0755 owner=root path=var/lp/ppd/caches
+file cc0293b37f8b1ce2327dce0916ef23409438b4ba chash=b4b313ad4bb961b71e713972f4a2b159268ecab8 group=lp mode=0444 owner=root path=var/lp/ppd/manufaliases pkg.content-hash=file:sha512t_256:86e06676b3211dead7fdbb649bd49d0d196894421ee2eaf032fa49674c768974 pkg.content-hash=gzip:sha512t_256:5a0af6ea92a7e96f426ee4aca198d50a9c50d3d343e534bef36523b2aa486950 pkg.csize=631 pkg.size=1068
+legacy arch=i386 category=system desc="Graphical tool for managing printers under Solaris." hotline="Please contact your local service provider" name="Solaris Print Manager" pkg=SUNWppm vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Graphical tool for managing printers under Solaris." hotline="Please contact your local service provider" name="Solaris Print Manager (Root)" pkg=SUNWppmr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/application/print/ppd-cache-update value=svc:/application/print/ppd-cache-update:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require

@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/xge@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Xframe 10GE NIC Driver"
+set name=pkg.description value="Neterion Xframe (I/II) 10 Gigabit Ethernet Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 1c1200913f6d47c0e49ff2c7e6dce25a995c9e5d chash=3c41053d1d08132bd7a017e37bc0af903eab848d elfarch=i386 elfbits=64 elfhash=b5c8f49543a80f7b2564e50c1e1c881e265ab7a2 group=sys mode=0755 owner=root path=kernel/drv/amd64/xge pkg.content-hash=gelf:sha512t_256:766803fd395dac286e328415824511600f7cede8e47d527670ead0fab1798d08 pkg.content-hash=gelf.unsigned:sha512t_256:766803fd395dac286e328415824511600f7cede8e47d527670ead0fab1798d08 pkg.content-hash=file:sha512t_256:0d88d8f32d9e21ebbc9cead3f046f7b343a6f1a76c85f54b4b2c141910a13186 pkg.content-hash=gzip:sha512t_256:e8b2ac626a32717783a90f29c2e542783879aedcc7e3f05d9658d34b81844a39 pkg.csize=94476 pkg.size=280640 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file a0316107dffaa58fab248211edbf095c07787f3e chash=97e8762944d6773317a1e055a333a75234d5ded3 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/xge.4d pkg.content-hash=file:sha512t_256:758a7b2a9b94001cda9f8e3b2ea488bb2ce5a78e1651abed84c6311072feee1b pkg.content-hash=gzip:sha512t_256:61c4bbc03ed10ea5152c41092a6644afdb67dbfe2eead84e915b51f60f4c57a0 pkg.csize=1843 pkg.size=3882 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci17d5,5731 alias=pci17d5,5831 alias=pci17d5,5832 clone_perms="xge 0666 root sys" name=xge perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Neterion Xframe (I/II) 10 Gigabit Ethernet Adapter Driver" hotline="Please contact your local service provider" name="Xframe 10GE NIC Driver" pkg=SUNWxge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

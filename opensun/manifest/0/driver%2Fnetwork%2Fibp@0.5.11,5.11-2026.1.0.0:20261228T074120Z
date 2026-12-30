@@ -1,0 +1,36 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ibp@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Sun IP over InfiniBand"
+set name=pkg.description value="Sun IP over InfiniBand"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d36dcaf96b17d83dbe94d3e98df25159d5333d9e chash=2b017ba4639a904cc748f9ca28bf1f03f811e328 elfarch=i386 elfbits=64 elfhash=a6e6c74d8e8712eaa7894fd454c0eef70877862f group=sys mode=0755 owner=root path=kernel/drv/amd64/ibp pkg.content-hash=gelf:sha512t_256:c08fa5081729384bc3b13a752e494c488740902ef274a418f1c7f05dd47ff87a pkg.content-hash=gelf.unsigned:sha512t_256:c08fa5081729384bc3b13a752e494c488740902ef274a418f1c7f05dd47ff87a pkg.content-hash=file:sha512t_256:a7a6097dabdf59271746482fc7d9c5d9e3e4dceda2b755d392d90c20cbf50023 pkg.content-hash=gzip:sha512t_256:e4658c0d09975490a63dbceb7cd621491ef1c78dea4db90d0e493033648a28f2 pkg.csize=59274 pkg.size=141456 reboot-needed=true variant.opensolaris.zone=global
+file 73be91a1dbf87a4a4f7f772aee59b111a16a5f0a chash=9df129f834cadb1dd519448eff16ca7587e954ab group=sys mode=0644 original_name=SUNWipoib:kernel/drv/ibd.conf owner=root path=kernel/drv/ibp.conf pkg.content-hash=file:sha512t_256:1ec07f67de1bbad1769d02ba57fed565f98709465666e58ae59899f12c6e3dbe pkg.content-hash=gzip:sha512t_256:13809698bb66703b62d15cd94a1392c3d7b7e2ffed3d6c0750a2aa8386c22c8a pkg.csize=527 pkg.size=919 preserve=renameold variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network variant.opensolaris.zone=global
+file b3ded27353e1907956e62032e925bb1e7066d76d chash=ca95e40363e780d34fc78475eee4a03e26b1c915 group=sys mode=0444 owner=root path=lib/svc/manifest/network/ibd-post-upgrade.xml pkg.content-hash=file:sha512t_256:2d8658637f5ad9d4d959f846fb926561fd90b65a0322c9aad3ce0bb7d47a956a pkg.content-hash=gzip:sha512t_256:b5b053d36b1a42f0ea48740ce79ef6e9f01f3cd1ac68c780ca6266d73b1eb15a pkg.csize=1119 pkg.size=2330 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file ec9b3e6c4f39309bba651a296f308b787828354d chash=b22c2026d6888bb9e344e64ade19e8a4a0df6efa group=bin mode=0555 owner=root path=lib/svc/method/ibd-post-upgrade pkg.content-hash=file:sha512t_256:1dfbe11294cd48fec9cca6eaaaac5ef4f303de35d53de6b0743122c028f4fa5b pkg.content-hash=gzip:sha512t_256:cbcb3704991e195a25017d2b2d6b2d304c6a7bbd016a4e3bd827801ba333bf45 pkg.csize=855 pkg.size=1574 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=sbin variant.opensolaris.zone=global
+file 66655fe6bf9ac97e4be814c85607ef7cf8c4587f chash=a04950dec66d5c7d253eb8bbae8c1244c75445ec elfarch=i386 elfbits=32 elfhash=cab3dc00ed65f9d738b02cf3fedf7882f3f0de7b group=bin mode=0555 owner=root path=sbin/ibd_delete_link pkg.content-hash=gelf:sha512t_256:cc3e4a9af371dd89d111e57b30b5461bf68622052ec8752f7a99317c40511afc pkg.content-hash=gelf.unsigned:sha512t_256:cc3e4a9af371dd89d111e57b30b5461bf68622052ec8752f7a99317c40511afc pkg.content-hash=file:sha512t_256:d22f65c0446c2c45fbdfaa636ff88057487e5c53f08ba653844eb9e78fc8dda6 pkg.content-hash=gzip:sha512t_256:05912dd9741e538c637021703a9a5eff4f2cafa4cfd1e44d6f1c7d9ab02dc000 pkg.csize=4078 pkg.size=12748 variant.opensolaris.zone=global
+file bf1c620c4509fd0d2e1a7d70058ee047f3927d1d chash=45e964a9e406831b23e4ebf8bef7d8a1b5cfd354 group=bin mode=0555 owner=root path=sbin/ibd_upgrade pkg.content-hash=file:sha512t_256:2ea1740ca1e36b12194ee0248beff55407133117b36d872985b12f9933d363d8 pkg.content-hash=gzip:sha512t_256:2bbd0a0c5166cf02f4ebd642bec1f818ec5304bf907d9c9c633a76502b54499e pkg.csize=1525 pkg.size=3131 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 7aa52ec9eec82955480bc822578b21a27783c29f chash=93c5e38ad70ad8a8e16e8e86032fc0ebb7174c8e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ibd.4d pkg.content-hash=file:sha512t_256:03d6dad22a60ff85ec3002916d6b6e4b817943f8be3aac03df76b187ae22f3c1 pkg.content-hash=gzip:sha512t_256:ad0edc577bb036dbb9fd79c6dc249d62e6f7dd7d5e6a2a95adc8608a1c67da31 pkg.csize=3199 pkg.size=7709 restart_fmri=svc:/system/update-man-index:default
+driver alias=ib.ipib clone_perms="ibp 0666 root sys" name=ibp perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Sun IP over InfiniBand" hotline="Please contact your local service provider" name="Sun IP over InfiniBand" pkg=SUNWipoib vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/ibd-post-upgrade value=svc:/network/ibd-post-upgrade:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audiosolo@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="ESS Solo-1 Audio Driver"
+set name=pkg.description value="SunOS audio device driver for ESS Solo-1"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 2d49c0e71c8ad2720616457e3234a3c3e366b70a chash=221c277a6c17d4d82e47a08ae0d2e1441b3b0d38 elfarch=i386 elfbits=64 elfhash=1b0c7df0fc826987bc6ee40b27475f6b6061b737 group=sys mode=0755 owner=root path=kernel/drv/amd64/audiosolo pkg.content-hash=gelf:sha512t_256:f1cc254f0f8cb41fe315b401f5575315329ad186152dbc9a9a904135e4964855 pkg.content-hash=gelf.unsigned:sha512t_256:f1cc254f0f8cb41fe315b401f5575315329ad186152dbc9a9a904135e4964855 pkg.content-hash=file:sha512t_256:42446288e60498c0bf1b0836eafcf8427b0b2115d38fda2ccf902cb83ca14c52 pkg.content-hash=gzip:sha512t_256:25f83fba81dd2bb7454746ce510e2785f197b9c0bba999f54575920b0cbff77d pkg.csize=8908 pkg.size=25128 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file cd750d0bd542af98c4193059b505e5e1583e7666 chash=11b525d587c48faeb3830009942037f1d87b09f9 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audiosolo.4d pkg.content-hash=file:sha512t_256:ffddf1b78924ee056f192845b94c9a52715e2b655c23d28dd5a623c6b07ec46b pkg.content-hash=gzip:sha512t_256:0f4cb4021b99a3ed9f289f569e0e07a9f096965a261d1475204d907e5c83c579 pkg.csize=863 pkg.size=1499 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci125d,1969 name=audiosolo
+legacy arch=i386 category=system desc="SunOS audio device driver for ESS Solo-1" hotline="Please contact your local service provider" name="ESS Solo-1 Audio Driver" pkg=SUNWaudiosolo vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license bb04751117d58807bc6888d7e5e946f43c23db16 chash=98c51b27033a59e945ad80f89ba6295101f93479 license=usr/src/uts/common/io/audio/drv/audiosolo/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:e6b4246660d7dd8a71161f46f2d0e0ded3769e4b153cc859616d3994be13d8a5 pkg.content-hash=gzip:sha512t_256:5b29034aaa7fc8fddbec665b32e75478091d381d33eccb73fdf57e05d480bc9d pkg.csize=694 pkg.size=1279
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/glm@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="PCI Drivers"
+set name=pkg.description value="Drivers for the PCI bus"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 91dfb510a473b87316adcbde504afe317759bece chash=2adec73c8949d83b5630352c6a2718f4614798af elfarch=i386 elfbits=64 elfhash=10f4f4f9d2090e76399fa64d603e8a5b38519101 group=sys mode=0755 owner=root path=kernel/drv/amd64/glm pkg.content-hash=gelf:sha512t_256:d6435f56a6afc2736a98ee3d062b766e8f8aa8aab04bead3a07c52d35c657597 pkg.content-hash=gelf.unsigned:sha512t_256:d6435f56a6afc2736a98ee3d062b766e8f8aa8aab04bead3a07c52d35c657597 pkg.content-hash=file:sha512t_256:fdcde7b3cb77bae89aa32aab479449c423b6afa23deb0db762a9742093b398ed pkg.content-hash=gzip:sha512t_256:a6b83d9b2e691e2d4f3f5eca802d25e651a3ab1906bff491ce95e5fe75a88f24 pkg.csize=40223 pkg.size=132448 reboot-needed=true variant.opensolaris.zone=global
+file 4daddb0dad44471f8970f33291f601b24014fa6e chash=7f6d4e7a0044a1ed62427e5b2e48fcd0c01f520d group=sys mode=0644 owner=root path=kernel/drv/glm.conf pkg.content-hash=file:sha512t_256:348501f310ce95529713e38c1daea857e8f125f965d4edd9879fca8aa2b5e0db pkg.content-hash=gzip:sha512t_256:c40338b756dd9773fafb8978c13187d2341ca8b12010a41c9425866b2607a8ad pkg.csize=225 pkg.size=260 variant.opensolaris.zone=global
+driver alias=pci1000,b class=scsi name=glm perms="* 0755 root sys"
+legacy arch=i386 category=system desc="Drivers for the PCI bus" hotline="Please contact your local service provider" name="PCI Drivers" pkg=SUNWpd vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

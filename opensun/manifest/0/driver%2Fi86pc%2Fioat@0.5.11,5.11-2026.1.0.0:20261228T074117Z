@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/driver/i86pc/ioat@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Sun dcopy DMA drivers"
+set name=pkg.description value="Sun dcopy DMA drivers"
+set name=info.classification value="org.opensolaris.category.2008:Drivers/Other Peripherals"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file ed30c9da974ecb40cd1897d8d4f500ddd21f6a13 chash=7dc712c942764104fbdf9b5e082f83d47fd6e97c elfarch=i386 elfbits=64 elfhash=58f0c8f884c70bbd1714d8f4ce472ff3efae0c08 group=sys mode=0755 owner=root path=kernel/misc/amd64/dcopy pkg.content-hash=gelf:sha512t_256:2e0ef77d468f7c82fa9ddf45ae273fb945d1e29af12341545e975e30776dec1d pkg.content-hash=gelf.unsigned:sha512t_256:2e0ef77d468f7c82fa9ddf45ae273fb945d1e29af12341545e975e30776dec1d pkg.content-hash=file:sha512t_256:3e3484839c85fb414d86a186c37c0295179ba546054bcd8e369561b62cf92a25 pkg.content-hash=gzip:sha512t_256:cae83789f6a2a862216655ba320719362bf809d78a2b593216a19236f02a7af9 pkg.csize=4668 pkg.size=12560 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file 76b396fb42e82b44a7572a55ed3cc33eded977be chash=4b6f0ff5e9a043610920c968501bce8537e49937 elfarch=i386 elfbits=64 elfhash=b29e236979168e3d313059d0f438d70884893701 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/ioat pkg.content-hash=gelf:sha512t_256:2da2115257a1fe4ebb431b098794ebb17eef189bfc8f344f43010a6e5f8e2514 pkg.content-hash=gelf.unsigned:sha512t_256:2da2115257a1fe4ebb431b098794ebb17eef189bfc8f344f43010a6e5f8e2514 pkg.content-hash=file:sha512t_256:0d44647bbf7de8f0371eadac7c5c67b46ace686410c8d0d30e8767af5b6256c0 pkg.content-hash=gzip:sha512t_256:9479807c075ac852be5e6826774b75c489ae70157a1855e70266e7d52a75afe1 pkg.csize=9848 pkg.size=24592 reboot-needed=true variant.opensolaris.zone=global
+file 778d62686f0dce61fcf7e59dacf28e2089da386b chash=152134df7b56dab920b5182f7bd4443cb4d4e4c3 group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/ioat.conf pkg.content-hash=file:sha512t_256:2ad57a77e77341c326e09a0e618280a088038a2fdac1efcf1f4e25313e5b4bf9 pkg.content-hash=gzip:sha512t_256:02f94693bf63ad284f55c9fd7b80afadbc735a1114449f4a57535c6975ecc614 pkg.csize=582 pkg.size=1001 variant.opensolaris.zone=global
+driver alias=pciex8086,1a38 alias=pciex8086,360b alias=pciex8086,402f name=ioat
+legacy arch=i386 category=system desc="Sun dcopy DMA drivers" hotline="Please contact your local service provider" name="Sun dcopy DMA drivers" pkg=SUNWdcopy vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

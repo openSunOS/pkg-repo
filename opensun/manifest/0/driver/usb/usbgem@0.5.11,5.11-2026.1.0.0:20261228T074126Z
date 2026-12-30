@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/driver/usb/usbgem@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="USB General Ethernet Module"
+set name=pkg.description value="USB General Ethernet Module"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file e3e004bc0540ad43febf32e7b789ff88d0667fe1 chash=c317041a012b90329b5859547d07f48b127e1bea elfarch=i386 elfbits=64 elfhash=6ea4a03cf0393f7bd358311f03cc3d77472ad314 group=sys mode=0755 owner=root path=kernel/misc/amd64/usbgem pkg.content-hash=gelf:sha512t_256:f80e4fb2d9a14b56aef7137804253b8b1e66b4a43eb9c7032d13824bd9230bae pkg.content-hash=gelf.unsigned:sha512t_256:f80e4fb2d9a14b56aef7137804253b8b1e66b4a43eb9c7032d13824bd9230bae pkg.content-hash=file:sha512t_256:e41c5750b5c0c9446c479fcbca75eb9ba04fd5e5a1bd034994150cab04b27fd6 pkg.content-hash=gzip:sha512t_256:fe86f2d11ea2d722dc1e0821ad2c96b3bf7d2d8371a7fd99888500e90814f49c pkg.csize=26007 pkg.size=61752 reboot-needed=true variant.opensolaris.zone=global
+license 062b18bb83c50f98c83034380105f8ee3c1ee352 chash=2e238c9f25d6a94aeca20fef00d904cb652d8d70 license=usr/src/uts/common/io/usbgem/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:300b1954b8eb7107805733b9c7413ed1bb482484d2638db8906bcf8158e8d75a pkg.content-hash=gzip:sha512t_256:40f9a420f812739e69b7b6b11626c77024d3fcc9e721191a69e5fc2259d85b0b pkg.csize=880 pkg.size=1650
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=driver/usb type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

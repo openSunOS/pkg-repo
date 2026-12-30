@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rpcib@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="InfiniBand plugin to RPC over RDMA"
+set name=pkg.description value="InfiniBand plugin implementation of RPC over RDMA"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 13c3d404504321dd198a0dea0b0a346ba0378a98 chash=2b81e125b2ed2abb97198b7377297c4e03aeba98 elfarch=i386 elfbits=64 elfhash=524c09742510153ae623eb40dd57c26005360aea group=sys mode=0755 owner=root path=kernel/drv/amd64/rpcib pkg.content-hash=gelf:sha512t_256:6ccb0ea899e83315a636a3268a62b68a311819c42a5e03b4b7bf652be80323e8 pkg.content-hash=gelf.unsigned:sha512t_256:6ccb0ea899e83315a636a3268a62b68a311819c42a5e03b4b7bf652be80323e8 pkg.content-hash=file:sha512t_256:c183a2c5f8e2e9863bff90a00620e5447fcdd0092b3e7991fcedec180f1127f7 pkg.content-hash=gzip:sha512t_256:bd3cbdcd46ea684133f6ff593eebeab575365f21eca50851c0138ae30f282c1e pkg.csize=36119 pkg.size=85080 reboot-needed=true variant.opensolaris.zone=global
+file 5236d354d9f505759e94d2622529ae82239c435b chash=f594f92329337e14023118d52d3427ae230720f6 group=sys mode=0644 original_name=SUNWrpcib:kernel/drv/rpcib.conf owner=root path=kernel/drv/rpcib.conf pkg.content-hash=file:sha512t_256:09a9f20aa23837b8d65d8e9e0c584a8b74a45eb31137fcaec4be057477b42fdb pkg.content-hash=gzip:sha512t_256:6b9b49b96a3575920d980bb9f29780f024ac0d421805bda76e67117fdcb67f78 pkg.csize=563 pkg.size=966 preserve=true variant.opensolaris.zone=global
+driver name=rpcib perms="* 0644 root sys"
+legacy arch=i386 category=system desc="InfiniBand plugin implementation of RPC over RDMA" hotline="Please contact your local service provider" name="InfiniBand plugin to RPC over RDMA" pkg=SUNWrpcib vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

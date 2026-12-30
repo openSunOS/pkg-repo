@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/mr_sas@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="LSI MegaRAID SAS2.0 HBA Driver"
+set name=pkg.description value="LSI MegaRAID SAS2.0 Controller HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 947f09969fa3c3b1cdcc923b757d11bc54b71a65 chash=de1512916464b5657b3002f260377f31e395797e elfarch=i386 elfbits=64 elfhash=b0d03ed790df97b5f433fe5c464bb93e05b02397 group=sys mode=0755 owner=root path=kernel/drv/amd64/mr_sas pkg.content-hash=gelf:sha512t_256:ac54b6a06ea4bbd4a3bf20acda8641158f888780c333fefaf94feb9921ca0f87 pkg.content-hash=gelf.unsigned:sha512t_256:ac54b6a06ea4bbd4a3bf20acda8641158f888780c333fefaf94feb9921ca0f87 pkg.content-hash=file:sha512t_256:f9429b4243163759d715ee05b5c92ceb64fc1ef206b04e51e4d3fa623d9b7efa pkg.content-hash=gzip:sha512t_256:6def3eca4652facf2dfc7c222b64569e4073fbf8e399da3bb166c0c52bb5bdd5 pkg.csize=72200 pkg.size=219616 reboot-needed=true variant.opensolaris.zone=global
+file 5c49ba04aa72ff528d144f72acd2b2e77f71b76c chash=798fb7aa6f3300982b1039edcb7e1d10c8f2b722 group=sys mode=0644 owner=root path=kernel/drv/mr_sas.conf pkg.content-hash=file:sha512t_256:751a637856793d727eb972107691cc4be577354fe8a614e49edcb6c3b7373eb6 pkg.content-hash=gzip:sha512t_256:70744b0eb67a5f88edb6a470730383e8fec5d8dd52540dd01aeb6d6f4cf5c636 pkg.csize=206 pkg.size=289 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ebc7b9a448d74f8ff6575e8f7e59f2728f32b08b chash=383dce4425a097da728a920e792c2826f46a082f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/mr_sas.4d pkg.content-hash=file:sha512t_256:0cbe30d5190c815ba156da3044e3219f03d98e23fc3d9d093601176257f8a6d5 pkg.content-hash=gzip:sha512t_256:4fef15854a0668804325f62ed3e0977c7aebff0bca965a063d890f1a503ef42e pkg.csize=1745 pkg.size=3874 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1000,52 alias=pciex1000,53 alias=pciex1000,5b alias=pciex1000,5d alias=pciex1000,5f alias=pciex1000,71 alias=pciex1000,73 alias=pciex1000,78 alias=pciex1000,79 alias=pciex1000,ce alias=pciex1000,cf class=scsi-self-identifying name=mr_sas
+legacy arch=i386 category=system desc="LSI MegaRAID SAS2.0 Controller HBA Driver" hotline="Please contact your local service provider" name="LSI MegaRAID SAS2.0 HBA Driver" pkg=SUNWmrsas vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 206a57bf6e9d60764db69c476998068979f6ea02 chash=4b307b46de9909f977c3eebe7250adefa9b38b38 license=usr/src/uts/common/io/mr_sas/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:0158552c655b6e5a081747ce2790a265f6fb2c7bbd7e99de0fdbe597ae5c81cd pkg.content-hash=gzip:sha512t_256:870d83deafc3777172c694975108d165836d128e596077ccc5e5a56dddf82d48 pkg.csize=863 pkg.size=1635
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

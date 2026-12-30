@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/dnet@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="DEC 21x4x Ethernet Driver"
+set name=pkg.description value="Ethernet driver for DEC 21040, 21041, 21140"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 34a58766ebc82459102ecfdace0a2eff4a99f309 chash=debf54c525470766bc5f1dc581b3a1b069f20023 elfarch=i386 elfbits=64 elfhash=3e6fcacdcc1732cb91158c73e88258127757d5b6 group=sys mode=0755 owner=root path=kernel/drv/amd64/dnet pkg.content-hash=gelf:sha512t_256:1735f2d574002a054d4b0ebadffeea233d9435c2719b18bd5b3705604dcc1a86 pkg.content-hash=gelf.unsigned:sha512t_256:1735f2d574002a054d4b0ebadffeea233d9435c2719b18bd5b3705604dcc1a86 pkg.content-hash=file:sha512t_256:b6c7031bb6aaada0a9ad85515c4268283aacc406eaa91a2b887199852b5e3118 pkg.content-hash=gzip:sha512t_256:a40116195879b3831a70263abb42e4cd297aa229760c9af7746d395b084e68cb pkg.csize=28027 pkg.size=70800 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file e8675c2a2f51cdc18e0e6fcfc78bb2e850e4b39a chash=a638d66240491ade359b9e9e8da321f5a55fd0df facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/dnet.4d pkg.content-hash=file:sha512t_256:9883106e260e48e7f52b3240d16fb7357edb8f5ded71b022264c50f82a7b288f pkg.content-hash=gzip:sha512t_256:81d3572916d1afc8a9dc1873ce8f9a502fc85b7ee43a5b61e77c0c545795bb2f pkg.csize=2148 pkg.size=4898 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1011,2 alias=pci1011,9 alias=pci1011,14 alias=pci1011,19 alias=pci10b8,2001 alias=pci1109,1400 alias=pci1109,2400 alias=pci2646,1 clone_perms="dnet 0666 root sys" name=dnet perms="* 0666 root sys"
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

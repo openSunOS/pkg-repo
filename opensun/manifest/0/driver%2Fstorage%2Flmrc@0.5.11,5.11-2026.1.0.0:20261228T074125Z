@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/lmrc@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="Broadcom MegaRAID 12G SAS RAID Controller Driver"
+set name=pkg.description value="Broadcom MegaRAID 12G SAS Raid Controller Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 6e3d71838b3a1c95b00d0079bedc302f2ac5659e chash=db8987e45094c36d33a9eb136aa8460e3166a76e elfarch=i386 elfbits=64 elfhash=3e820ef8a5f5ddee552d97ce6d2a2c94ecb27124 group=sys mode=0755 owner=root path=kernel/drv/amd64/lmrc pkg.content-hash=gelf:sha512t_256:db4af4996366e2a2018ef35789c36923c2103d29d8088bebad8a7639f6d0d161 pkg.content-hash=gelf.unsigned:sha512t_256:db4af4996366e2a2018ef35789c36923c2103d29d8088bebad8a7639f6d0d161 pkg.content-hash=file:sha512t_256:4aeb751e5e413af3c3baeae59464a5d4b0535b918c17b5ae2ffe9d6aaf892e34 pkg.content-hash=gzip:sha512t_256:ddb174c967f439d78b0df896d8606ae145fea1fd79f534dd48feebb36b420ee7 pkg.csize=43054 pkg.size=106848 reboot-needed=true variant.opensolaris.zone=global
+file 05ed74e16c05cf728e7d9e83305f959df31ad78e chash=7a7a39ee74cf326c7b8c9eee5a595e2f1c85b664 group=sys mode=0644 owner=root path=kernel/drv/lmrc.conf pkg.content-hash=file:sha512t_256:f3cc6993830502d760d9f16634fe8c362e64bc2993a7c53d476b57c2e829c48c pkg.content-hash=gzip:sha512t_256:2216df496a065c67663fa7da260fcd23fd531145700e630708353c73d1d18941 pkg.csize=295 pkg.size=447 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2ca6d8146caa33ce0f9d257ce976f0c8e076ee08 chash=f543f860c1e70f7fbba5c6b263e01b5b3a647698 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/lmrc.4d pkg.content-hash=file:sha512t_256:c160e975791d68a5c050e342f6f4f1d21d19148206c6c7efd69829eb3dd434b6 pkg.content-hash=gzip:sha512t_256:083210349fd26e6fb15ae7f884896ef2be522af5a0438dc4f5f694bab808e923 pkg.csize=953 pkg.size=1907 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1000,14 alias=pciex1000,15 alias=pciex1000,16 alias=pciex1000,17 alias=pciex1000,1b alias=pciex1000,1c alias=pciex1000,10e0 alias=pciex1000,10e1 alias=pciex1000,10e2 alias=pciex1000,10e3 alias=pciex1000,10e4 alias=pciex1000,10e5 alias=pciex1000,10e6 alias=pciex1000,10e7 class=scsi-self-identifying name=lmrc
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

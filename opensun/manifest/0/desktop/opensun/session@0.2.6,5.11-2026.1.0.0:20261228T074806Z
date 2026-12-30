@@ -1,0 +1,45 @@
+set name=pkg.fmri value=pkg://opensun/desktop/opensun/session@0.2.6,5.11-2026.1.0.0:20261228T074806Z
+set name=pkg.summary value="OpenSun desktop session: login screen, seatd service and opensun-desktop"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Sessions"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+group groupname=cosmic-greeter
+user gcos-field="COSMIC Greeter" group=cosmic-greeter group-list=staff home-dir=/var/lib/cosmic-greeter login-shell=/bin/false password=NP username=cosmic-greeter
+dir group=cosmic-greeter mode=0750 owner=cosmic-greeter path=var/lib/cosmic-greeter
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=etc/greetd
+file 56600b7f3306bae8ede13a56a010b2dc344dd4f8 chash=68a89326d625ba34de2729b2430b3ffa9713f854 group=bin mode=0644 owner=root path=etc/greetd/config.toml pkg.content-hash=file:sha512t_256:f58170b54945edb153a9186aa273e6240654e15efcb9886496537fddd0f24f19 pkg.content-hash=gzip:sha512t_256:ff57f5d40b63f7e3b630b3e9e236949218e3178ba70daa4365fb60a0687a43ea pkg.csize=253 pkg.size=345 preserve=renamenew
+file 190b0f86f888792a225235861eb8ed2954842202 chash=6a88102fa14993d46ce97151a6232672d7056326 group=bin mode=0555 owner=root path=usr/bin/opensun-desktop pkg.content-hash=file:sha512t_256:c39cc2473d603ea5043642d2f1c5f823057228c58e84a9cd8a53a5a5cb664880 pkg.content-hash=gzip:sha512t_256:c65a1a9c136eeac4aef069d712c1a6113ac673b26bd862b01ca57d3dbe60ed0e pkg.csize=433 pkg.size=677
+dir group=bin mode=0755 owner=root path=usr/share/opensun
+dir group=bin mode=0755 owner=root path=usr/share/wayland-sessions
+dir group=bin mode=0755 owner=root path=usr/share/opensun/pam.conf.d
+file d75e5dfc74ec6b4a73c0eae9d2da8e854141d4f4 chash=c3550392125ed6a7f1fa373322236bdfe6359983 group=bin mode=0444 owner=root path=usr/share/opensun/pam.conf.d/cosmic-greeter pkg.content-hash=file:sha512t_256:a23f8902dc4e6bd5e723a9f01877d2fca9ea45a584fb8ab537313bb95f98286c pkg.content-hash=gzip:sha512t_256:cf5c47cab6ebc9deae5dfb8584d1696e4b00fd422904a249e2c9421d70c5976b pkg.csize=208 pkg.size=368 restart_fmri=svc:/system/opensun/pam-conf:default
+file 3e622e5c269c523876181fee58269a3dd4764eb8 chash=bae5b7bceb8b0ebde75d7897be100bec79af702b group=bin mode=0444 owner=root path=usr/share/wayland-sessions/cosmic.desktop pkg.content-hash=file:sha512t_256:8d90f0a137334d3de5e4ad87186457d8e047a93ed4bd7b546ff853adf8313ef6 pkg.content-hash=gzip:sha512t_256:c4ec3a4b0c80e4acefe8ee732b68484f55be038ce038ba19d926995e6cf879cb pkg.csize=137 pkg.size=149
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/bin
+file 9505c1e036f8703aa5fa5c94c263b1884ae1fa04 chash=d2e2b2357bd564cf6f0cb58277060cf0250aa759 group=bin mode=0444 owner=root path=usr/lib/opensun/session-env pkg.content-hash=file:sha512t_256:151db952488135910e243f8d1ebafa8bd99d87a59baa0af9f55caa7c1420868f pkg.content-hash=gzip:sha512t_256:1b9d0d58c9816d026ecec9945c89e33c0157a34424ea32f2a3e3818a172cc2da pkg.csize=552 pkg.size=995
+file 5e646165b33451b0f2e92b2a8ec2d02839928362 chash=c50f68e1cb3b8af8d7c3c31b4f39afcbb670a659 group=bin mode=0555 owner=root path=usr/lib/opensun/bin/opensun-greeter pkg.content-hash=file:sha512t_256:f5fdfea640dc4857c52b1e9fb95ab0c64bf531f44352ed3c924e032a17fa8563 pkg.content-hash=gzip:sha512t_256:e0bfbf2d871c7f47c2ff8207707807105b228c2d4feb43ae5da66b6f1ccc7c2f pkg.csize=378 pkg.size=600
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=bin mode=0755 owner=root path=lib/svc/method
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file 334894c34e4ddb2dc35c84615deeda60dd9b1bb1 chash=77be0996ac4212d97b27bad2a2d97284fa41441f group=bin mode=0644 owner=root path=lib/svc/manifest/system/opensun-greetd.xml pkg.content-hash=file:sha512t_256:778654a663b5fa77eb730dddca64cfeb4a4701a64568bb838df6055585bd9473 pkg.content-hash=gzip:sha512t_256:d69179de0520ec678e63d43b0d56fc0f8b3096638891dfe7bc3957438eb84247 pkg.csize=764 pkg.size=2029 restart_fmri=svc:/system/manifest-import:default
+file 8fe4a64c22d0b6fb45505d2d5d8593e996d796c0 chash=7d181621cd8a20274d0e4b4c7158108f459c2c74 group=bin mode=0644 owner=root path=lib/svc/manifest/system/cosmic-greeter-daemon.xml pkg.content-hash=file:sha512t_256:9b06d85d9e22bca769f2a63237b52e3241b68cd34bacf73a83678a8cf3490267 pkg.content-hash=gzip:sha512t_256:254ee2dfdc465a0e052f23508e6f0d155b9e3aa89e0b9680310999a76e105692 pkg.csize=555 pkg.size=1152 restart_fmri=svc:/system/manifest-import:default
+file a34ab620870106ca48d55dec466a5be96dcffefb chash=0e3a56c85a3fd96c252fbb68a6d9412810fef243 group=bin mode=0644 owner=root path=lib/svc/manifest/system/opensun-seatd.xml pkg.content-hash=file:sha512t_256:1384b2aef432189a6e20ff98356696d18b0df8492b39596c0154ee8efdb22433 pkg.content-hash=gzip:sha512t_256:356c8c9af992ec0a0d41cfbe6327802aa8544aa2bfd17c1b2cffae48e144f346 pkg.csize=551 pkg.size=1101 restart_fmri=svc:/system/manifest-import:default
+file a752a0c086692f153b890bbc7ef41e709083c058 chash=d32089bd21cc7443a692ad5221a90624dd1c0245 group=bin mode=0555 owner=root path=lib/svc/method/opensun-seatd pkg.content-hash=file:sha512t_256:bea91097e2d75a55efa8a27ba918ee27fb44ed4e2f7454be17326aca9bb853c6 pkg.content-hash=gzip:sha512t_256:6768efdfd67006c8ea09eccb968544eee9cb260c1d7b2ee3e4a987c6b8cea9d3 pkg.csize=140 pkg.size=160
+file 28150c14f06fc21a5e42bf1713284b7ab002bf17 chash=ee64dc982d29e5c2b526e63c573a262dbfb2f3f3 group=bin mode=0555 owner=root path=lib/svc/method/opensun-greetd pkg.content-hash=file:sha512t_256:ecdefca84c47f6828cf1eebb6cb87c93d6288d22c5d9a7d4b7e982624657bb55 pkg.content-hash=gzip:sha512t_256:e614a325b3435e8d8fe293c32ad8759943e80da6e0c70e167d6fd76b946fafe7 pkg.csize=463 pkg.size=731
+set name=org.opensolaris.smf.fmri value=svc:/system/opensun/greetd value=svc:/system/opensun/greetd:default value=svc:/system/opensun/cosmic-greeter-daemon value=svc:/system/opensun/cosmic-greeter-daemon:default value=svc:/system/opensun/seatd value=svc:/system/opensun/seatd:default
+depend fmri=pkg:/SUNWcs@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/desktop/cosmic/cosmic-comp type=require
+depend fmri=pkg:/desktop/cosmic/cosmic-greeter type=require
+depend fmri=pkg:/desktop/cosmic/cosmic-session type=require
+depend fmri=pkg:/driver/opensun/evdev type=require
+depend fmri=pkg:/library/opensun/seatd type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/font/truetype/dejavu type=require
+depend fmri=pkg:/system/library/dbus@1.16.2-2025.0.0.1 type=require
+depend fmri=pkg:/system/opensun/greetd type=require
+depend fmri=pkg:/system/opensun/logind type=require
+depend fmri=pkg:/system/opensun/pam-chkpwd type=require

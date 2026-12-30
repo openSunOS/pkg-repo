@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/hxge@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="SUN 10Gb hxge NIC Driver"
+set name=pkg.description value="SUN 10Gb hxge Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d861b492679ea3b4b52e0fd5c8e5315b27c22266 chash=ca81aa56c3bb4260e30c7f5fe70b86a16a6a4645 elfarch=i386 elfbits=64 elfhash=c9636f2598438d8576bcc86d410c8be8db6ade91 group=sys mode=0755 owner=root path=kernel/drv/amd64/hxge pkg.content-hash=gelf:sha512t_256:9a64b86c86dade7c05177eccef6d80e137db00e3b1404fdea51f97d9bfff6f64 pkg.content-hash=gelf.unsigned:sha512t_256:9a64b86c86dade7c05177eccef6d80e137db00e3b1404fdea51f97d9bfff6f64 pkg.content-hash=file:sha512t_256:ea773a54d5d30c8231f2edf6eaf668274a7370313edd6095cd35c4786a0dae7d pkg.content-hash=gzip:sha512t_256:ea372f766bc09a0c5952dea35c4406a86c6abe83ffa2f35208c43a56f1f08ab3 pkg.csize=93761 pkg.size=252640 reboot-needed=true variant.opensolaris.zone=global
+file 0f32ce1af9583ab0f51f0f41fea717b879bff6ef chash=e29a82496b9d334d1b07eab71f3796968f1a2338 group=sys mode=0644 original_name=SUNWhxge:kernel/drv/hxge.conf owner=root path=kernel/drv/hxge.conf pkg.content-hash=file:sha512t_256:f1dc8e4e15807b5f42491e91fe5e6ce8ad672fc9c4475593de823d71072e70c4 pkg.content-hash=gzip:sha512t_256:f20688ea14125c88f8f1b4f7e28fafe0d4b7e07e786986b5b799c8f9629301a6 pkg.csize=1255 pkg.size=3033 preserve=renamenew variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 3b46603f787bc2aa6c6f7d21255f578d00a067e3 chash=0a74c1a1235a453466221aa6359f74d98f6a0b66 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/hxge.4d pkg.content-hash=file:sha512t_256:c36043f969e3a1afaf88c6b46dc53c253372b798811827e5631a4245f84e6f11 pkg.content-hash=gzip:sha512t_256:ab817c7339546a047904c59240bc3d0d4e5409f13db6c352d39e0d0860832ec6 pkg.csize=2674 pkg.size=5968 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci108e,aaaa name=hxge perms="* 0600 root sys"
+legacy arch=i386 category=system desc="SUN 10Gb hxge Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="SUN 10Gb hxge NIC Driver" pkg=SUNWhxge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

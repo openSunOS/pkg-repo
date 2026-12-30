@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/sfe@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="SiS900 Ethernet Driver"
+set name=pkg.description value="SiS900 series Fast Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file b9d8a98181fd0b0a7226cda89f2dea6100318547 chash=54348699a84041577140ad160e909e1ed488add5 elfarch=i386 elfbits=64 elfhash=ea61d974862eaf3ea16eca35dfa1e6642d2198f2 group=sys mode=0755 owner=root path=kernel/drv/amd64/sfe pkg.content-hash=gelf:sha512t_256:820c3d70eb4b1653195e9e15b6d4da340bb83b173208d5c90a1fd5f215d0af03 pkg.content-hash=gelf.unsigned:sha512t_256:820c3d70eb4b1653195e9e15b6d4da340bb83b173208d5c90a1fd5f215d0af03 pkg.content-hash=file:sha512t_256:1079ff055d19a51f4d8f3a13f6424b6f99eadd423d6701771d9803e1a2dc9511 pkg.content-hash=gzip:sha512t_256:4a60295adef3bb89a17241af337d069f72b4198517537525619b39d5a2dc1b54 pkg.csize=34583 pkg.size=89176 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2147cea367afc48ecfbc5bea2d1984e11209c558 chash=8533d13f2c494398ce35be89769f0af28efbc619 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/sfe.4d pkg.content-hash=file:sha512t_256:2304f21400a70434c373337d694d5778205ae5dcea15e1573132f7f505e66175 pkg.content-hash=gzip:sha512t_256:21f670978526e08d6836ef3c480096391b28196e13277f2db5160ee4c07e7dd3 pkg.csize=1757 pkg.size=4058 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci100b,20 alias=pci1039,900 alias=pci1039,7016 name=sfe perms="* 0666 root root"
+legacy arch=i386 category=system desc="SiS900 series Fast Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="SiS900 Ethernet Driver" pkg=SUNWsfe vendor=Illumos version=11.11,REV=2009.11.11
+license 94e56dc6490b7ddaf78b97c7fcbfd8cecff537c3 chash=a20047f999125c0026c7c6ca8b8099649a0babc6 license=usr/src/uts/common/io/sfe/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:abbbdd3b8024284455fee42801162be2541df8d8ae7eb23691099e852d239c84 pkg.content-hash=gzip:sha512t_256:44b87b59cf1237fcb27ed340bec928dbde660bc5271a41498926d4554852a292 pkg.csize=837 pkg.size=1584
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

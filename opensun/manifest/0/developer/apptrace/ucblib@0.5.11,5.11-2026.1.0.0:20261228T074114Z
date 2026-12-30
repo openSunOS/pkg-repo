@@ -1,0 +1,12 @@
+set name=pkg.fmri value=pkg://opensun/developer/apptrace/ucblib@0.5.11,5.11-2026.1.0.0:20261228T074114Z
+set name=pkg.summary value="Apptrace support objects for ucblib"
+set name=pkg.description value="Apptrace shared objects for UCB compatibility libraries"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/ucblib
+legacy arch=i386 category=system desc="Apptrace shared objects for UCB compatibility libraries" hotline="Please contact your local service provider" name="Apptrace support objects for ucblib" pkg=SUNWucbt vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

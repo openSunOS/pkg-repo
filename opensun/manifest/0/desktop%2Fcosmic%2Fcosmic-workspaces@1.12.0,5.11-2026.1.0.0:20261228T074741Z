@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-workspaces@1.12.0,5.11-2026.1.0.0:20261228T074741Z
+set name=pkg.summary value="COSMIC workspaces overview"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-workspaces-epoch
+set name=info.source-url value=https://github.com/pop-os/cosmic-workspaces-epoch.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7f074de5cd1a1602153296a6092d77a794e51089 chash=c422656b8acf887b349f322cae4b70a8294ce4ba license=GPL-3.0 pkg.content-hash=file:sha512t_256:541532f684489d20ae201e3f808b20b8a3a056c7ac393fcedb62c007333f00d1 pkg.content-hash=gzip:sha512t_256:150713458bde1eeb431fbf17a84875b314e65e13c04b165dc3f6f3ae6810f273 pkg.csize=12149 pkg.size=35158
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=other mode=0755 owner=root path=usr/share/icons
+file bebade1c801d02279a072d031c9ea2ec22361808 chash=ad6762e6921c22b4bf627ade0cc213e52201ffbe group=bin mode=0644 owner=root path=usr/share/applications/com.system76.CosmicWorkspaces.desktop pkg.content-hash=file:sha512t_256:930dd688af7b5bb246ff08a4128e983333b23e0c317615eadb81ddff794615ec pkg.content-hash=gzip:sha512t_256:280cf63cae9ac9f22ddb7413792a9c21d03f92a70638aec3d43fac5e284cac4a pkg.csize=546 pkg.size=794
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable/apps
+file 8b2dd8b705c7487442dcd100b929748a84125327 chash=e15344c53f4d7a0d9e0dbea000faba46b5911e2e group=bin mode=0644 owner=root path=usr/share/icons/hicolor/scalable/apps/com.system76.CosmicWorkspaces.svg pkg.content-hash=file:sha512t_256:c547ec0397954a6ba3448e48884b6dbe6ba75af316b035cd9c9d8525f20ae1b5 pkg.content-hash=gzip:sha512t_256:68cf947b9d2137e66e5f21446100b35428d530a77f00065621b996f241577321 pkg.csize=883 pkg.size=2458
+file 54ffdfbae127088f175714f70a1877063bf23a88 chash=1a0909458336c9dc42f1154c1e7166dffe6c7735 elfarch=i386 elfbits=64 elfhash=97e69575fbdd74221f6b467d161fd1f18e0df2e1 group=bin mode=0755 owner=root path=usr/bin/cosmic-workspaces pkg.content-hash=gelf:sha512t_256:dd423764cf4e5c8b07c857df0ac3a23ad3f466b28f9a5d18f1f2535c56871e3c pkg.content-hash=gelf.unsigned:sha512t_256:dd423764cf4e5c8b07c857df0ac3a23ad3f466b28f9a5d18f1f2535c56871e3c pkg.content-hash=file:sha512t_256:7f426edc52e5e9f6320e399b65a516fadc5e3f974de0b4ad1e3eecb50f31f68d pkg.content-hash=gzip:sha512t_256:b6ceb8e6b00d4b13aa44290cbfd992a7c6964a41bd5497b9e2ee0b09b970672d pkg.csize=30655164 pkg.size=102733280
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require
+depend fmri=pkg:/x11/library/mesa@21.3.9-2025.0.0.3 fmri=pkg:/library/opensun/mesa@26.3.3-2026.1.0.0 type=require-any

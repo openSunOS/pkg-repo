@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/bnxe@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Broadcom NetXtreme II 10GbE NIC Driver"
+set name=pkg.description value="Broadcom NetXtreme II 10 Gigabit Ethernet PCI-X/PCIE Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file db11c13eef3f8620a8e90ab1495acb25f219ff27 chash=bb7029e4926ff1b81ba6404a5842bcd3735ec94a elfarch=i386 elfbits=64 elfhash=7fd38a02059001deb7d90d031b48fb0bf105e294 group=sys mode=0755 owner=root path=kernel/drv/amd64/bnxe pkg.content-hash=gelf:sha512t_256:16b07294ff08e7795e25aa3fdb7e1d0b67cbed8a8b49ffac12580a443bc25a4f pkg.content-hash=gelf.unsigned:sha512t_256:16b07294ff08e7795e25aa3fdb7e1d0b67cbed8a8b49ffac12580a443bc25a4f pkg.content-hash=file:sha512t_256:d715e84540a5940387ce3daad90d62643944a7e421d29e3a5998b31d539e1993 pkg.content-hash=gzip:sha512t_256:0991fff122d08c32c7218b9d1e435f7cf9121f03fad9f639d05ce920c8857f75 pkg.csize=1034791 pkg.size=3076144 reboot-needed=true variant.opensolaris.zone=global
+file 5d1d1aee489943f018b817b32a70e907e241fdb9 chash=30ca5807595ab969a41d1c7a52dc034aaf56a2a6 group=sys mode=0644 original_name=BRCMbnxe:kernel/drv/bnxe.conf owner=root path=kernel/drv/bnxe.conf pkg.content-hash=file:sha512t_256:a00d6aad211a666973cbf78b63eaa156d26d09406bb4deac33b2571f1343d667 pkg.content-hash=gzip:sha512t_256:d1d81410b585040de62741899dc830bcb632516ba78183a2a0c534680bc1a295 pkg.csize=4638 pkg.size=18565 preserve=renameold variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file a0a9d1cca86a1bcee2ff19584138c5c3ae4a772e chash=8259705d22699e2fe6a5a4b3c294ab600139daa6 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/bnxe.4d pkg.content-hash=file:sha512t_256:f70660a810f6aff60e105e2658e881dfcb991e0f5f78077a6117872a66fa4efc pkg.content-hash=gzip:sha512t_256:199998e1be9b3d1e704c21c02d041f28e628898a3fb69a2c502cb2b1b8cf5d15 pkg.csize=1427 pkg.size=3056 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci14e4,164e alias=pci14e4,164f alias=pci14e4,1650 alias=pciex14e4,164e alias=pciex14e4,164f alias=pciex14e4,1650 alias=pciex14e4,1662 alias=pciex14e4,1663 alias=pciex14e4,168a alias=pciex14e4,168d alias=pciex14e4,168e alias=pciex14e4,16a1 alias=pciex14e4,16a4 alias=pciex14e4,16a5 alias=pciex14e4,16ab alias=pciex14e4,16ae name=bnxe perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Broadcom NetXtreme II 10 Gigabit Ethernet PCI-X/PCIE Adapter Driver" hotline="Please contact your local service provider" name="Broadcom NetXtreme II 10GbE NIC Driver" pkg=BRCMbnxe vendor="Broadcom Corporation, Inc." version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

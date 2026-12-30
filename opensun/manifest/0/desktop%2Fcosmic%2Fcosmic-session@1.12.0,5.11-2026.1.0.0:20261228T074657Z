@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-session@1.12.0,5.11-2026.1.0.0:20261228T074657Z
+set name=pkg.summary value="COSMIC session manager"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-session
+set name=info.source-url value=https://github.com/pop-os/cosmic-session.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Sessions"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 8d720235f35e22171b2bb6ca18be16033d097298 chash=cc911ef55de06f0c2919f8cfde9b7beca7c605c1 license=GPL-3.0 pkg.content-hash=file:sha512t_256:5ad2b7f03497cee3252e071cb7fab93c960c6f164c3205b1f836499d0748e986 pkg.content-hash=gzip:sha512t_256:b00b5ad372b615fcbd476ed2f6c6b939d03eb28c56c66320b537c8c67639e6a5 pkg.csize=12127 pkg.size=34904
+dir group=bin mode=0755 owner=root path=usr/share/wayland-sessions
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=bin mode=0755 owner=root path=usr/share/dconf
+file 2825b6e6c26f47fdd8d6c7abd31ecb33803a551e chash=9d22b386f64ccf4e1f6e0644dc655b762ed0dcf0 group=bin mode=0644 owner=root path=usr/share/applications/cosmic-mimeapps.list pkg.content-hash=file:sha512t_256:ce39709fb5a7994f5c7023c773d5baac49c8403bb55a2e5e8b096adfd9a0cccf pkg.content-hash=gzip:sha512t_256:4e6126b63f15903b7a33f3e7ec0ddde40d4fee578ef73b8a7abfb6eb1339cfa7 pkg.csize=1825 pkg.size=16426
+dir group=bin mode=0755 owner=root path=usr/share/dconf/profile
+file b0fc19a767350ba5002c004ab6fc4de4ab0df6c2 chash=79ab5a9647bba5fb281f1ff219e6e41252507453 group=bin mode=0644 owner=root path=usr/share/dconf/profile/cosmic pkg.content-hash=file:sha512t_256:42db2e5259bfc1219ff4a91f8f550327d59dbe0594ded9d52f63f864bb66f270 pkg.content-hash=gzip:sha512t_256:e26803d4695cfdf2cb79dab89bc4005aa58b1ab03cd21e44ecace4a9c73e353e pkg.csize=40 pkg.size=28
+file 359b6a88e08eb483a472c2d6cd42b4c1bac9beb9 chash=3b3c4b7a43599f2b553b83fa821760d000fc2a64 elfarch=i386 elfbits=64 elfhash=a269f1a0d1a391d81bfb99f0ae88fba63f6bae7e group=bin mode=0755 owner=root path=usr/bin/cosmic-session pkg.content-hash=gelf:sha512t_256:b1b77afcf7b2ab170224ad9277cd350ae08f0292aee53be70cedfd2e1c695835 pkg.content-hash=gelf.unsigned:sha512t_256:b1b77afcf7b2ab170224ad9277cd350ae08f0292aee53be70cedfd2e1c695835 pkg.content-hash=file:sha512t_256:98a426fee7ab472ca9b26ab2539caeb72a9fa33c43b5fcf923f0fdfb7dfa4dd6 pkg.content-hash=gzip:sha512t_256:8e6551ebe319dbea1d4d3f1e5ef97883b0ad11215a5882fb14f7d2269c8322c5 pkg.csize=5439083 pkg.size=18098792
+file 827e9a96d2b0a9b6643f5c19fcfbcfa376024386 chash=d7d2318fa12fe9204b991046a9d50447f136f2ae group=bin mode=0755 owner=root path=usr/bin/start-cosmic pkg.content-hash=file:sha512t_256:e35417f5b36613459ff01c3866ab119c60370ab4c35b5e167dd4609527d57b30 pkg.content-hash=gzip:sha512t_256:cb2f58da6f8964e731b00b181ed59f736388d0269f5f5347959fbc223b1aa146 pkg.csize=1734 pkg.size=4393
+dir group=bin mode=0755 owner=root path=usr/lib/systemd
+dir group=bin mode=0755 owner=root path=usr/lib/systemd/user
+file db930cb405e4eb939a8267531906f5452299c380 chash=d09210866aab73a69c126599d02c880a97156114 group=bin mode=0644 owner=root path=usr/lib/systemd/user/cosmic-session.target pkg.content-hash=file:sha512t_256:e22ac6b26b7165cb6725d15d425d4206997f8546cd863946e779353849eaf6c5 pkg.content-hash=gzip:sha512t_256:5f996b234af1b60430ea8b23c8ea0ddbfd52c2c7e39e7443cf7a6f6b6f15978e pkg.csize=164 pkg.size=287
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

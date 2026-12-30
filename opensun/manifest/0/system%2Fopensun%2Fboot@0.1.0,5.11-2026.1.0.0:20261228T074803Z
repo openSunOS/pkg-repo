@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/system/opensun/boot@0.1.0,5.11-2026.1.0.0:20261228T074803Z
+set name=pkg.summary value="Boot progress view and boot timeline for SMF"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/bin
+link path=usr/lib/opensun/bin/opensun-boot target=../../../bin/opensun-boot
+file 65a2841fffe6ff2cf4526ff0140d3b74d3d13142 chash=6358c39b873edc2a1e9307cacee44d95758637f2 elfarch=i386 elfbits=64 elfhash=7b5407f63aa2dae9b3f9b24026d293c8320c1a7e group=bin mode=0555 owner=root path=usr/bin/opensun-boot pkg.content-hash=gelf:sha512t_256:f1a58741a21097b6027360d0a2cd0721897abc9bc95d5bb04c09dcbe555612db pkg.content-hash=gelf.unsigned:sha512t_256:f1a58741a21097b6027360d0a2cd0721897abc9bc95d5bb04c09dcbe555612db pkg.content-hash=file:sha512t_256:c85e6026e85bb6aa9e2fe0b84962907daf28fc2815061983a777d9634ec6f135 pkg.content-hash=gzip:sha512t_256:39baa8ab836bfe0f35b9df3e333940eea501b32862def23558a709e45113f2c3 pkg.csize=639943 pkg.size=1839248
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=bin mode=0755 owner=root path=lib/svc/method
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+file ddcf1a3e35c0ebe1446a54364cdb1271178ed91c chash=cdc7d529dda0f1f09bc12eef52dd4927a4b72405 group=bin mode=0555 owner=root path=lib/svc/method/opensun-boot-view pkg.content-hash=file:sha512t_256:584f38090fc36a09a9c3ea6964dbbe352204abda764298d29c9677314a07aacb pkg.content-hash=gzip:sha512t_256:4ecef25752f6e003eafbe24fcb5beada9df44ea1ebc8c4f144d1e3e0d576bd03 pkg.csize=277 pkg.size=381
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file 7ca1d978a172ed1a05d95671880aea1e39eb0751 chash=89c501814d0278c3fef70034e9d80b99a5163afc group=bin mode=0444 owner=root path=lib/svc/manifest/system/opensun-boot-view.xml pkg.content-hash=file:sha512t_256:554b474ad054681b1cfd615473461987f6565c6c84be764ff1fb2b551c5574ff pkg.content-hash=gzip:sha512t_256:64e62a6414330d83da8a40741000ef298e5ca101466f3c1a6ae8ea845514b1a4 pkg.csize=497 pkg.size=1014 restart_fmri=svc:/system/manifest-import:default
+set name=org.opensolaris.smf.fmri value=svc:/system/opensun/boot-view value=svc:/system/opensun/boot-view:default
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

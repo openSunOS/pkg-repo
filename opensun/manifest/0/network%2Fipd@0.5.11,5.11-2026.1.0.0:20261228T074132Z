@@ -1,0 +1,31 @@
+set name=pkg.fmri value=pkg://opensun/network/ipd@0.5.11,5.11-2026.1.0.0:20261228T074132Z
+set name=pkg.summary value="Internet Packet Disturber"
+set name=pkg.description value="Internet Packet Disturber"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c3d7cbcaa825cbdfeae60da471ad19ed0763abd0 chash=f487b766e8addaf5cd1500f809336ac560f92ad2 elfarch=i386 elfbits=64 elfhash=6ee6a5d11a3e6c06c82ce98547dfa763b071d112 group=sys mode=0755 owner=root path=kernel/drv/amd64/ipd pkg.content-hash=gelf:sha512t_256:210a25855f100d93a5a92e1ebadf9fc7c67c585b3ef7ef29c0a131f3fd2095a7 pkg.content-hash=gelf.unsigned:sha512t_256:210a25855f100d93a5a92e1ebadf9fc7c67c585b3ef7ef29c0a131f3fd2095a7 pkg.content-hash=file:sha512t_256:2782163d7dda95b7c2ae6cd6a1e1ce81986daf38cfe8571ca454a073c3e1c14d pkg.content-hash=gzip:sha512t_256:46442d446d212622622ceb143a8395e42cf71e995c2af1413aae5c6be31a659c pkg.csize=6260 pkg.size=19656 reboot-needed=true variant.opensolaris.zone=global
+file 06f8f6cf05badfddfb46135fec8a5015dfac92d4 chash=43c1a1ec494e4b31d31050c8d1a42ba4151192b7 group=sys mode=0644 owner=root path=kernel/drv/ipd.conf pkg.content-hash=file:sha512t_256:db1f9f9473f413dc6497991781794e3c506624a954ecf396cf8aef960295cf0e pkg.content-hash=gzip:sha512t_256:f4aa34b29056cf6db4cab3c65fe68826d78fb42e4a20d2d18d13e757de02718e pkg.csize=347 pkg.size=538 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+file 06bbb03be4a0f6045e1d8616cc6f9587f391f097 chash=4aff6bf5774da7757b36d668e81a925d15b73cfc group=bin mode=0644 owner=root path=usr/include/libipd.h pkg.content-hash=file:sha512t_256:280c0e5032af7a8611a3eeb71d764ffce28ad607d24f2d4bcaa860a40471aebc pkg.content-hash=gzip:sha512t_256:3b2945a75b6654f12ef8fa649d13a1b6be5c6bbb8428667b1a647aeca938e1f0 pkg.csize=784 pkg.size=1708
+file dde95c187c913eb1c50e2badcb1ee9b1643fea4b chash=a1668afb303ce89087918ed25eb03199fa92bc4a group=bin mode=0644 owner=root path=usr/include/sys/ipd.h pkg.content-hash=file:sha512t_256:42859c4b67029cc85584f0541129515da6951003eecd87594b41b10ad2595532 pkg.content-hash=gzip:sha512t_256:2468460d72904d78171fb20e502ec643d2fed9967ffaa590934c3db4cad18de5 pkg.csize=919 pkg.size=2020
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libipd.so target=libipd.so.1
+file 3beda5c5e193321e21a255ff4e3c85015d523029 chash=de64102ebba0b9901212ae5450166906c4e15f8b elfarch=i386 elfbits=64 elfhash=780a8ec567eb96e9e5352c15d11abe01fa5ec5d6 group=bin mode=0755 owner=root path=usr/lib/amd64/libipd.so.1 pkg.content-hash=gelf:sha512t_256:bef29dac264044a55077df4d41c32ee02b17e30579760861bc6e06b75b8e1c38 pkg.content-hash=gelf.unsigned:sha512t_256:bef29dac264044a55077df4d41c32ee02b17e30579760861bc6e06b75b8e1c38 pkg.content-hash=file:sha512t_256:66f5d533235e576bc75afec1b17caf54141354c78e77c070597b383234a003b6 pkg.content-hash=gzip:sha512t_256:d5c664a79a222d7a4faedaa07b88d8012fc4284fb7bef4e2659d63f160079989 pkg.csize=6250 pkg.size=20032
+link path=usr/lib/libipd.so target=libipd.so.1
+file 683a2f75f63a470b2d31ef82098a7c86988950a6 chash=e359e50414cc94d81ac66a123a9a6ee3f0f6033e elfarch=i386 elfbits=32 elfhash=3b226eecc99feb8921b17a5ef5ef8d7482e3ec9e group=bin mode=0755 owner=root path=usr/lib/libipd.so.1 pkg.content-hash=gelf:sha512t_256:f3c126bfc3fd428ef6efc6164a6f3787f629052af35836a7337534293a774b48 pkg.content-hash=gelf.unsigned:sha512t_256:f3c126bfc3fd428ef6efc6164a6f3787f629052af35836a7337534293a774b48 pkg.content-hash=file:sha512t_256:739164abb61311c11b632344f897ed40414036c73027663c3f8f8321e33393a4 pkg.content-hash=gzip:sha512t_256:7661956caa04fdcabb8c8c866ba58208e255c5e72b054f64ee6a04fdb88725f1 pkg.csize=5545 pkg.size=14496
+dir group=bin mode=0755 owner=root path=usr/sbin
+file e6f994c83c06b29e17cc9af64bb4e63aba21343b chash=b18c3b02fe17e5e9b48c0271dac3e2bc6ae47fbd elfarch=i386 elfbits=32 elfhash=c7036f003d7f5c3ac8d8d2112ae89b07da72b766 group=bin mode=0555 owner=root path=usr/sbin/ipdadm pkg.content-hash=gelf:sha512t_256:979a11cee2edd788924330b8a5e413c3e6db908e6bba8f4da5d5855740123ea7 pkg.content-hash=gelf.unsigned:sha512t_256:979a11cee2edd788924330b8a5e413c3e6db908e6bba8f4da5d5855740123ea7 pkg.content-hash=file:sha512t_256:139b4d241d3e11106b34858e8ceea6c8d299b801732628282754485b043d2c09 pkg.content-hash=gzip:sha512t_256:998a7a37d1ad86cb8918a9a70a7dee5ecf6126bef4f71761080ea9a17d04bd3b pkg.csize=7073 pkg.size=19136
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 94f6cd94395b44afc8cf4e4f985dbec8ee9d1c6b chash=390b12b61b87a116bbffc95d7885d4ffc30b00e9 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/ipdadm.8 pkg.content-hash=file:sha512t_256:c2c6f64187d6513d7c658d93a4e4ade1a68072337d85d8fe9ec6ce81fa17d303 pkg.content-hash=gzip:sha512t_256:8b1529a30a9f21bbb8a707b55f7224297a248cb59eca1ce36356c9fa4f26d1a7 pkg.csize=1857 pkg.size=4687 restart_fmri=svc:/system/update-man-index:default
+driver name=ipd perms="* 0600 root sys"
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/ses@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="SCSI Enclosure Services Device Driver"
+set name=pkg.description value="SCSI Enclosure Services (ses) Device Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 44b1d39649eccdd5e9d9afe21241f15f3805f9e5 chash=0b0e4912070540ffe04f013787a0c7ecf690df21 elfarch=i386 elfbits=64 elfhash=5a455df7678032bcb6b4f5165a8b9c8c3d08fe00 group=sys mode=0755 owner=root path=kernel/drv/amd64/ses pkg.content-hash=gelf:sha512t_256:29a8bc6b58f1e09bd804dfc49a5203a26dbedf4f87a93aa809dab52e8c10a974 pkg.content-hash=gelf.unsigned:sha512t_256:29a8bc6b58f1e09bd804dfc49a5203a26dbedf4f87a93aa809dab52e8c10a974 pkg.content-hash=file:sha512t_256:a362585aae2028abc39743d1ee099d19400588efc63c1411e6c9526e942b44f8 pkg.content-hash=gzip:sha512t_256:9890ea9303f80bf9101f724b3386dd7910333c1ee2113bacdbf9cd85b574d3db pkg.csize=17433 pkg.size=44480 reboot-needed=true variant.opensolaris.zone=global
+file fee78e5d06857e73736709889528c4ae710a97c4 chash=604eee43b2fc51c234bcd2e2b2c44fa90a741c10 group=sys mode=0644 owner=root path=kernel/drv/ses.conf pkg.content-hash=file:sha512t_256:7c8589733d68bf4e1cbbf8a1aeea893bc29acad05667bff461fd57d671cf21c7 pkg.content-hash=gzip:sha512t_256:31b4832ad7e797c13cb331366940b40feadc6026381708abbab7d753ad0c2757 pkg.csize=638 pkg.size=1645 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 868b716f21044d33051682a099c65d9e023d273e chash=f7f826f55dee0f1bd72e4ca56cd13e1f4dff20e6 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ses.4d pkg.content-hash=file:sha512t_256:24d4174d7486d97357527befd3db6b8447052e3684fedc5f888bcb6d9ef329bc pkg.content-hash=gzip:sha512t_256:d1d84085cfa706718ad00d879709eeb69f75c4d5f5e00632749c298b07f3eb1f pkg.csize=1817 pkg.size=4182 restart_fmri=svc:/system/update-man-index:default
+driver alias=scsiclass,03S alias=scsiclass,0d name=ses perms="* 0666 bin bin"
+legacy arch=i386 category=system desc="SCSI Enclosure Services (ses) Device Driver" hotline="Please contact your local service provider" name="SCSI Enclosure Services Device Driver" pkg=SUNWses vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

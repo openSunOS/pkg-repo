@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/iwp@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Intel(R) WiFi Link 6000 series driver"
+set name=pkg.description value="Intel(R) WiFi Link 6000 series driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file f74801511fb0b1fef3bd3c02efc142d52ef87698 chash=98f9021ac45aa8efd344867a3e6154b18692165f elfarch=i386 elfbits=64 elfhash=96f6fd6b34815fde05498e7d23791b79cc1cda89 group=sys mode=0755 owner=root path=kernel/drv/amd64/iwp pkg.content-hash=gelf:sha512t_256:0d82b6407b3f8a7f622ca9dbd38f20d60cf684912cb2e69b774f1cf51eb96402 pkg.content-hash=gelf.unsigned:sha512t_256:0d82b6407b3f8a7f622ca9dbd38f20d60cf684912cb2e69b774f1cf51eb96402 pkg.content-hash=file:sha512t_256:011bd28bdeb5e45ebf62d42656d045e3e9080abb4f44138953a8a374120a35d4 pkg.content-hash=gzip:sha512t_256:e5088e0b3d1403ed87567d4d6c5a261587c7eb61ee3c4f4b9e4b678d32ba8e2c pkg.csize=246033 pkg.size=530568 reboot-needed=true variant.opensolaris.zone=global
+driver clone_perms="iwp 0666 root sys" name=iwp perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel(R) WiFi Link 6000 series driver" hotline="Please contact your local service provider" name="Intel(R) WiFi Link 6000 series driver" pkg=SUNWiwp vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 7ed907f9fff9e1f3c1d0c4e493e1f8d4fde54544 chash=1f729189ac842401dc14899471195be45f256136 license=usr/src/uts/common/io/iwp/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:76c7fb215b42d44ffe202eda34e46e74d2609ae08cdfa6cd2e54fa0c2b900c2f pkg.content-hash=gzip:sha512t_256:263fa41ffc4825b45520000aed49f421d8c74c910b6baea0a220f589af631322 pkg.csize=1718 pkg.size=3827
+license bec6cb8607d4da49eb5807855cf566dc7b88c196 chash=e8cfb75de6d0eac5153975302dc81a806ca39625 license=usr/src/uts/common/io/iwp/fw-iw/LICENSE pkg.content-hash=file:sha512t_256:d3115138a151dd8ac695ef8c3b9352b1d6ed1c925c2aeb400c86553e45c1f0e9 pkg.content-hash=gzip:sha512t_256:d14589afcf2b6b423611ebd7e86caebb01a4cbaf7b8ac767b57155c3692b50fb pkg.csize=1138 pkg.size=2114
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

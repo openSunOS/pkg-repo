@@ -1,0 +1,45 @@
+set name=pkg.fmri value=pkg://opensun/network/iscsi/initiator@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Sun iSCSI Management Utilities"
+set name=pkg.description value="Sun iSCSI Management Utilities"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/iscsi variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/security variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 467ad3092e0056df97ece172c30ac316952e0ac9 chash=f3ef1df154f9265b8df02b1b02b3870edd7318e1 elfarch=i386 elfbits=64 elfhash=0b66f40d485e2c2e33af16478980f027b1a0dbe7 group=sys mode=0755 owner=root path=kernel/drv/amd64/iscsi pkg.content-hash=gelf:sha512t_256:56efa00266467338f2671a032ab6a8e259e51ed324f1e6bd3123679674e98046 pkg.content-hash=gelf.unsigned:sha512t_256:56efa00266467338f2671a032ab6a8e259e51ed324f1e6bd3123679674e98046 pkg.content-hash=file:sha512t_256:75dd9c744cc45583315dc897e222a459460e4c91ad648a65878b12be124bddd9 pkg.content-hash=gzip:sha512t_256:5977bfe6456a1f6b1d4214a12ee07431c04d01bcb0354dada3ea9f1938c3fd44 pkg.csize=131025 pkg.size=386360 reboot-needed=true variant.opensolaris.zone=global
+file f09394a633aaaed73116737afc0f9fbd43431d0a chash=dabe88a850b5babb973e97354046dfd924acef76 group=sys mode=0644 original_name=SUNWiscsi:kernel/drv/iscsi.conf owner=root path=kernel/drv/iscsi.conf pkg.content-hash=file:sha512t_256:7b0e6684002136e01a03c78ed642e44db1c4770adde62eab81c0bd12699c9d38 pkg.content-hash=gzip:sha512t_256:98d100eae92edeb9e22fb2d63c318078f076d59ea068384867bfac1dac3fe2ac pkg.csize=693 pkg.size=1354 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network/iscsi variant.opensolaris.zone=global
+file 32f733f76409a658d166e1de6c0bf8d45885c679 chash=1e2f46a76e65b958de5ce8c8b0089efb340e1871 group=sys mode=0444 owner=root path=lib/svc/manifest/network/iscsi/iscsi-initiator.xml pkg.content-hash=file:sha512t_256:291139437ace3cc3cb87f4497c169902e63a7a69b78a512ec25b61d29324b7b3 pkg.content-hash=gzip:sha512t_256:966bad9213d3b78bae54002796cb294a7a74dfc42bf3cb3a9b03362742c27804 pkg.csize=2063 pkg.size=5160 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file 2d244ae72aaea93970e6980c876471037013dedd chash=949c7b0baa1c3c06248d314cb4223effbe49e60f group=bin mode=0555 owner=root path=lib/svc/method/iscsi-initiator pkg.content-hash=file:sha512t_256:eeca96890c49be601c3ac0b6db79b4d924b986386d3ce6026aef1ea78b4ece70 pkg.content-hash=gzip:sha512t_256:3708552da6365301879a314a323e026a64e02cd9f26a355240a4f8409d59f9a5 pkg.csize=2146 pkg.size=5540 variant.opensolaris.zone=global
+file 2a39c1b2bc347d2dc000f1642e273ac6e5c39a89 chash=277ed67f79ba33776515a432afa96e8a54a44a37 elfarch=i386 elfbits=32 elfhash=ecd312d5fefef57abbfaeb80742c1a56284b2ac3 group=bin mode=0555 owner=root path=lib/svc/method/iscsid pkg.content-hash=gelf:sha512t_256:2a465b7e17e5aa4f908f67d2ba115edf9f71894900a0ff658867f8ae1f9d2676 pkg.content-hash=gelf.unsigned:sha512t_256:2a465b7e17e5aa4f908f67d2ba115edf9f71894900a0ff658867f8ae1f9d2676 pkg.content-hash=file:sha512t_256:2cb7f47426d87ab40633113671c5de5afe08e6b13e4bb86686d23ff2b45a3fc2 pkg.content-hash=gzip:sha512t_256:bae883176ec5102b77320eb470b3b99e88afb35534b53cf8a0f7a05d2b92b586 pkg.csize=6090 pkg.size=17912 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 1c7387b9079b81fbd7a555841958c63ec1ef4a63 chash=db7c3f96a0ff4faf4b27c254c4c154ddfe9938e9 elfarch=i386 elfbits=32 elfhash=edf45a86413b3811b282eb46a1a498f52db78938 group=bin mode=0555 owner=root path=usr/sbin/iscsiadm pkg.content-hash=gelf:sha512t_256:a82521528b51f96f2a2484d93cc19cd5a0efb41a70e2e2c797d2b178521e12c5 pkg.content-hash=gelf.unsigned:sha512t_256:a82521528b51f96f2a2484d93cc19cd5a0efb41a70e2e2c797d2b178521e12c5 pkg.content-hash=file:sha512t_256:25cac84ed2ba0770cdcb0b406cc1374eb847a245f9568c8711e4eefd22d63ac6 pkg.content-hash=gzip:sha512t_256:386c41239fa47df64b97f3cd45e11bcced8f60fef5a725e41abb31fbea1b6e2c pkg.csize=44277 pkg.size=108492
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 56355c2d45526e104fcb7e723927d67f9c094a44 chash=c0ddc7c8e4509ec7f69a5935c8b716d11187b58f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/iscsi.4d pkg.content-hash=file:sha512t_256:faed71355ef9a1f1507802a6322a4464d158392bf4a356996ac296977160c47b pkg.content-hash=gzip:sha512t_256:a7621dea9c2a046a4e5409a7d67b7222f6ce3c79ab768c27bc942267252bd0b2 pkg.csize=1284 pkg.size=2841 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 085fdc57e5d46515cb68418783b2eefa5b7f74ee chash=b6370331abe2e7a9030cae034650fad43d366ab1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/iscsiadm.8 pkg.content-hash=file:sha512t_256:ff10e3439d258611d7ac7aa46032b2834bef34cca2cfaf622ecc00babe6b4698 pkg.content-hash=gzip:sha512t_256:d0e86c08eabf45a154a0409e6c5be99fb7f703bd25376311a38426efe00a045c pkg.csize=6933 pkg.size=30735 restart_fmri=svc:/system/update-man-index:default
+driver class=scsi-self-identify name=iscsi perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Sun iSCSI Device Driver" hotline="Please contact your local service provider" name="Sun iSCSI Device Driver (root)" pkg=SUNWiscsir vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Sun iSCSI Management Utilities" hotline="Please contact your local service provider" name="Sun iSCSI Management Utilities (usr)" pkg=SUNWiscsiu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/iscsi/initiator value=svc:/network/iscsi/initiator:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/network/iscsi/iser@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library/storage/ima/header-ima@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

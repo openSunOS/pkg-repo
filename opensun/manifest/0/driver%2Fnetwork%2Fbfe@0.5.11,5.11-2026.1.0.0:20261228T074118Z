@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/bfe@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Broadcom BCM4401 Fast Ethernet Driver"
+set name=pkg.description value="Broadcom BCM4401 Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file ef997a8befdf32086d77219918b0df73e4641a76 chash=9aab261166d361403cb8de1364c1954767c46fd4 elfarch=i386 elfbits=64 elfhash=db8818002dd8fb6f674c734c44b8904ddd66d055 group=sys mode=0755 owner=root path=kernel/drv/amd64/bfe pkg.content-hash=gelf:sha512t_256:7f83bdaa30b1fc0ab664a5e91c988ae909f2ffc86f454d0b9b2cbcd58f722b58 pkg.content-hash=gelf.unsigned:sha512t_256:7f83bdaa30b1fc0ab664a5e91c988ae909f2ffc86f454d0b9b2cbcd58f722b58 pkg.content-hash=file:sha512t_256:9ff74fedc6d05f60355c5af2d44f30e1553241733c6fafc79c2bda2055c4d188 pkg.content-hash=gzip:sha512t_256:78542566666511191c6d1fcf8d7b1716ae94843fb598ac07c2cee2b011a9c552 pkg.csize=16919 pkg.size=41032 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2210b75b3c35af65ba82f27e40f54b83b5c38132 chash=cadce092f8d8ca850d021db54a6265818127bffa facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/bfe.4d pkg.content-hash=file:sha512t_256:ff651b9091fc80162d5894bd78118badf32824975df9210621ed5ce40f785c8a pkg.content-hash=gzip:sha512t_256:a8f004a83d73723dce095b07c6f8f6ac0454329ba2e874902411f5e45102a165 pkg.csize=1240 pkg.size=2467 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci14e4,170c alias=pci14e4,4401 alias=pci14e4,4402 name=bfe
+legacy arch=i386 category=system desc="Broadcom BCM4401 Fast Ethernet Driver" hotline="Please contact your local service provider" name="Broadcom BCM4401 Fast Ethernet Driver" pkg=SUNWbfe vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

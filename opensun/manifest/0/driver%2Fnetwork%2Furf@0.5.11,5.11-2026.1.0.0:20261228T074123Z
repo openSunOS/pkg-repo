@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/urf@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Realtek RTL8150 USB to Fast Ethernet Driver"
+set name=pkg.description value="Realtek RTL8150 USB to Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c33a95a20168a4d898d34d574bcb984ea333cd7d chash=b5a031f8054ec71660af6821c69398072cd9767a elfarch=i386 elfbits=64 elfhash=2a3abbdb3ae174c58ec395bdd324c9db5eb6b58b group=sys mode=0755 owner=root path=kernel/drv/amd64/urf pkg.content-hash=gelf:sha512t_256:4a3503f716b5d79dc99d681e4fadca158a9d869b0de97fc1bf0bc8d00ec029b1 pkg.content-hash=gelf.unsigned:sha512t_256:4a3503f716b5d79dc99d681e4fadca158a9d869b0de97fc1bf0bc8d00ec029b1 pkg.content-hash=file:sha512t_256:38f464b348e1a6ad996357cbcace55f03dae3b3cc34ac742f9f9c9885b744c38 pkg.content-hash=gzip:sha512t_256:2650888287ac94a4a5ea9458eed9576032f7a8c7685ec3ac123ba8ec23d7e6b3 pkg.csize=8369 pkg.size=17640 reboot-needed=true variant.opensolaris.zone=global
+driver alias=usb411,12 alias=usb586,401a alias=usb7b8,401a alias=usbbda,8150 alias=usb1557,8150 alias=usb3980,3 clone_perms="urf 0666 root sys" name=urf perms="* 0666 root sys"
+license 56d0e4b5dbfb74ca76f9eea865bea64be22078c1 chash=299785ab566bffdbddd634bbc1466d814db0b76d license=usr/src/uts/common/io/urf/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:770a31497e9f959fb2b05c55136813875de2cf182f75fc5ea99927cd8a17d0bb pkg.content-hash=gzip:sha512t_256:0740bf89ce80a94a5c2193e4bd7a9cf9f7c0fd2cdd8b5d58bf0cad025c50f856 pkg.csize=891 pkg.size=1662
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=driver/usb/usbgem type=require
+depend fmri=pkg:/driver/usb/usbgem@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

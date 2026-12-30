@@ -1,0 +1,34 @@
+set name=pkg.fmri value=pkg://opensun/service/security/gss@0.5.11,5.11-2026.1.0.0:20261228T074136Z
+set name=pkg.summary value="GSSAPI CONFIG V2"
+set name=pkg.description value="Generic Security Service Application Program Interface, Version 2 - config"
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/gss
+file cbe7cf84fd4dd4fcd4c77d055cf5de8456b76ab5 chash=41aa151f796562deef654d7a686dce6e0bb1700d group=sys mode=0644 original_name=SUNWgssc:etc/gss/gsscred.conf owner=root path=etc/gss/gsscred.conf pkg.content-hash=file:sha512t_256:b4907071c5c6b0a3f1b844eee28e085b9a990420bdc706a02e6e58e3595eba57 pkg.content-hash=gzip:sha512t_256:285f79d3b936d424ef11777a6bc92411360a15059d7e6a9b10ef496efe12a077 pkg.csize=780 pkg.size=1468 preserve=true
+file bc73c0f457b311c2a042e2367144a8b5875d3110 chash=9730d0eeacd321394eb3682207808da564d13edb group=sys mode=0644 original_name=SUNWgssc:etc/gss/mech owner=root path=etc/gss/mech pkg.content-hash=file:sha512t_256:4854539906a70e86f360e3ddc987776614cc7c450e6d712cafcafa0976377bf5 pkg.content-hash=gzip:sha512t_256:60f33dac5b683471eb5114cb056bf0f94d1392182c661b5faab822064cd02ad5 pkg.csize=799 pkg.size=1436 preserve=true
+file 264ba8dbb54f271fc929a950c9fbda6aef4e00cd chash=5852b4f39b86687d63fb9988e748ba88438002c4 group=sys mode=0644 original_name=SUNWgssc:etc/gss/qop owner=root path=etc/gss/qop pkg.content-hash=file:sha512t_256:f5b206be96702f213174da16754471fba8affe5b230fc3c07ca05ba5d69e631a pkg.content-hash=gzip:sha512t_256:99626f781dbe2f66f5818b6d1aae7f3ce772f269488b36412a3b7fbd66977114 pkg.csize=699 pkg.size=1227 preserve=true
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network/rpc
+file e63dbb20d19f6dcee8a0d01c65cbbc335d5dc9f7 chash=c6c0d71adf220f1aa818d4aa79271f06d66d7b9d group=sys mode=0444 owner=root path=lib/svc/manifest/network/rpc/gss.xml pkg.content-hash=file:sha512t_256:5a2a1be52ad633bc02d115d80b0d2c22b7d73f9cc45aae3618019c82aa0927ec pkg.content-hash=gzip:sha512t_256:65dc1fc4385e16a964c00653eff11773f9ff5e3ae6a8a939ad065bdb8d2656a0 pkg.csize=1401 pkg.size=3356 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file cf39c2cb5c8b6a2c74d97ecfba82086023955fd9 chash=9b5ddf212d56bb6dbbf961fd75296c3c4683a191 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/gsscred.conf.5 pkg.content-hash=file:sha512t_256:7f4b9a81628c10f4fbd5f76d0c2ca245efe59643d5f0e577d1f00439b657af84 pkg.content-hash=gzip:sha512t_256:f5e08a95d392c708a9e8387b334d64df16b7c8ead545978f01eda5b1ad804361 pkg.csize=977 pkg.size=1809 restart_fmri=svc:/system/update-man-index:default
+file 495490190a392f209b565d5ac9529a2747dc4d6d chash=d231512d46cbe3c48ff18853e1f0cbe4d60f5397 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/mech.5 pkg.content-hash=file:sha512t_256:9e6e95cd2a16d38f9f1cfefdd97f94037afbaf5e9663454d96cc623a9441678d pkg.content-hash=gzip:sha512t_256:f52cf0edb94e14a2b4ddddcc9fd68764b4f6c88813ac03b2870129c1d0dbf682 pkg.csize=1498 pkg.size=3647 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man5/qop.5 restart_fmri=svc:/system/update-man-index:default target=mech.5
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man7
+file 65406cca18dbaef0f179d056207377e6ba42dc9a chash=aaa7166264a874d5cfc2531f4a74f56bd309bd3d facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man7/gss_auth_rules.7 pkg.content-hash=file:sha512t_256:a901ab96aed647021d393e8758d1beb434701b7b8974370ef924c92b718c6966 pkg.content-hash=gzip:sha512t_256:8a37589ffa269eeaf667b4cdbe45266f443c9cfaaa4de9f20bc1fae2bf3f8b52 pkg.csize=1327 pkg.size=2723 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Generic Security Service Application Program Interface, Version 2 - config" hotline="Please contact your local service provider" name="GSSAPI CONFIG V2" pkg=SUNWgssc vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/rpc/gss value=svc:/network/rpc/gss:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=service/security/kerberos-5 type=require
+depend fmri=system/library/security/gss/diffie-hellman type=require
+depend fmri=system/library/security/gss/spnego type=require

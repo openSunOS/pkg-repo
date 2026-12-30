@@ -1,0 +1,38 @@
+set name=pkg.fmri value=pkg://opensun/driver/misc/ccid@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="CCID driver"
+set name=pkg.description value="Driver for USB Chip Card Interface Devices (CCID)"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 1aff21e787d29acdbc1575f59ca80b6451dab15e chash=71915997a66fbd58fe1142dea807f0d5170a7de5 elfarch=i386 elfbits=64 elfhash=56e3c7cbf2989b7f4ab3a2d0c3c523cfe97998a7 group=sys mode=0755 owner=root path=kernel/drv/amd64/ccid pkg.content-hash=gelf:sha512t_256:7f9ad0b196300b2e6f50081f4aa7e09929292474c0867deb315910ae3eb5a6f3 pkg.content-hash=gelf.unsigned:sha512t_256:7f9ad0b196300b2e6f50081f4aa7e09929292474c0867deb315910ae3eb5a6f3 pkg.content-hash=file:sha512t_256:eaf39de763c9380944f0be58bbe44881fee87aaa03a6c3d5ec3a19e672325f9a pkg.content-hash=gzip:sha512t_256:124ff19872cd74ef8078dcdb92873046bcb08e844dfb22efbe715a91ced87a84 pkg.csize=28534 pkg.size=72248 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients
+dir group=bin mode=0755 owner=root path=usr/include/sys/usb/clients/ccid
+file 56c0d748e939f384b4335144e66dde6c0848380c chash=192f652a5619954ddcd087412db87ae7fbbc773d group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/ccid/ccid.h pkg.content-hash=file:sha512t_256:5ce780f6485ebad1c1acf5033c6a51dff8c5dc5cbceb92f8a8ef83ce3dbb9c04 pkg.content-hash=gzip:sha512t_256:c3b74fe89b4e640f7437915742a58e5af40a6f0c6238f2932c350cf2b9220c42 pkg.csize=3198 pkg.size=9262
+file 02c80bc9db2065d7423cbc890118a910cfa03779 chash=86cfcd1ca27482d8a843f2d94628766df65d3619 group=bin mode=0644 owner=root path=usr/include/sys/usb/clients/ccid/uccid.h pkg.content-hash=file:sha512t_256:ee4201f3cfab077ca2c23ff1261c6675c330d90e0fb0f7f09e17eafe1ca5c124 pkg.content-hash=gzip:sha512t_256:2c7dbdca2fb7f45cff93333a32eaedfc051437f53d622a4529ecac3bf999e3e7 pkg.csize=1439 pkg.size=3372
+dir group=bin mode=0755 owner=root path=usr/lib/cfgadm variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/cfgadm/amd64 variant.opensolaris.zone=global
+link path=usr/lib/cfgadm/amd64/ccid.so target=./ccid.so.1 variant.opensolaris.zone=global
+file dcf68136b2d18f783b15eb3bfcc8540d875a0d3f chash=4772003a5c67eb856fc23b34d9a2cdc883f4f9a1 elfarch=i386 elfbits=64 elfhash=79f6eb1c9af261b26b2f17dc2a33077ae18e492c group=bin mode=0755 owner=root path=usr/lib/cfgadm/amd64/ccid.so.1 pkg.content-hash=gelf:sha512t_256:784fc17c3dbabecdaac2a3a5018f10304926a8bfb8794c0a4deb6047a2fc468c pkg.content-hash=gelf.unsigned:sha512t_256:784fc17c3dbabecdaac2a3a5018f10304926a8bfb8794c0a4deb6047a2fc468c pkg.content-hash=file:sha512t_256:a3e64430d6bdb2b4c084cf1057b79190d16a001ab046b2b631380814be128125 pkg.content-hash=gzip:sha512t_256:e65ba8bea0d12ade295da4a3e076c7bc4db0663209cb1f2ecebb36a0a48c4cf8 pkg.csize=8102 pkg.size=23432 variant.opensolaris.zone=global
+link path=usr/lib/cfgadm/ccid.so target=./ccid.so.1 variant.opensolaris.zone=global
+file 8f5b7b233bf859e4b43fd14edbf4ddbe3549cc84 chash=6fe4a2b2c6c4593a67e744f1fccb2fa4089b170c elfarch=i386 elfbits=32 elfhash=e5aaaf74ffb5bcd998dad56c10389bd5b700fcc4 group=bin mode=0755 owner=root path=usr/lib/cfgadm/ccid.so.1 pkg.content-hash=gelf:sha512t_256:7354714a05227e43d878bc7ed1fa0af0ef0093b29874f480b824416028975e48 pkg.content-hash=gelf.unsigned:sha512t_256:7354714a05227e43d878bc7ed1fa0af0ef0093b29874f480b824416028975e48 pkg.content-hash=file:sha512t_256:e8a20fad63d6c350e0ecac6e504b878ffdc0ec38453f3d0f48fad11e3f2450a1 pkg.content-hash=gzip:sha512t_256:25861835741abd64cc0de2ea3c72a0eccfb4007def5f621b5dae6af9a1ca9366 pkg.csize=7367 pkg.size=17548 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/sbin variant.opensolaris.zone=global
+file cddcadffca4c7ecb1e974bc1cbdefa53b95bddbb chash=252298be0f69d2fc1272d50bdfb7247835fcf585 elfarch=i386 elfbits=32 elfhash=c4de4d97229d6b533b38e39750b0d578411b2d09 group=bin mode=0555 owner=root path=usr/sbin/ccidadm pkg.content-hash=gelf:sha512t_256:584206678e42065aae5f74309e4cb4856efc3d0e16b303b9268952aa75941bbd pkg.content-hash=gelf.unsigned:sha512t_256:584206678e42065aae5f74309e4cb4856efc3d0e16b303b9268952aa75941bbd pkg.content-hash=file:sha512t_256:c217756a5eb180ee15210155dd89536c7582d06cd1dffab51fc2884c3dc9a9d9 pkg.content-hash=gzip:sha512t_256:c9259495d227d0c67a1ff81cadf455a17b83f19c40dc97f2ec2835d8b3ac041e pkg.csize=21437 pkg.size=47752 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 97901e001e79b16b30dd3d6fc662a610ea3172ea chash=8ee897fc8dec3b6d7067f8ba5342d284ac01d524 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ccid.4d pkg.content-hash=file:sha512t_256:244c10aff4aeeb2eaebeb7f4c9e0cd90811661c5e82e0fafd01584e031a0a163 pkg.content-hash=gzip:sha512t_256:fa83899c492486d2254ebff579ebb02d09cfbbb4978eb45b9136b9c331ceb59e pkg.csize=6107 pkg.size=17923 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8 variant.opensolaris.zone=global
+file a08a91a8192a59a1f89dc20d318b2f67db7e5741 chash=a70c5f3e960651ceea7899e440054e6ebb1e7533 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/ccidadm.8 pkg.content-hash=file:sha512t_256:4958f5c052568ba3f42bc1124a1ecd368ac98322027b98069cfbb92ebc758634 pkg.content-hash=gzip:sha512t_256:2dcd7c985511153c2ba8a8765db85edd9558e6a81f715cddc6a8768b16f1e5de pkg.csize=2177 pkg.size=5012 restart_fmri=svc:/system/update-man-index:default variant.opensolaris.zone=global
+driver alias=usbif,classb class=misc name=ccid perms="* 0600 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

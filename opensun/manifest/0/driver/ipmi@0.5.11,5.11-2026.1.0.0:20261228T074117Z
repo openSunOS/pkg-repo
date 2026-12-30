@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/driver/ipmi@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Intelligent Platform Management Interface baseboard driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+dir group=bin mode=0755 owner=root path=usr/include/sys
+file cf3e5ad28eda3ba8c51899ad2ded7f349004b74d chash=56c0f4b22d01a280b174f9073db63a860c0d8e54 group=bin mode=0644 owner=root path=usr/include/sys/ipmi.h pkg.content-hash=file:sha512t_256:d5ac1caf5f1601c5df1a6cfd1622b060ea51db8a3a7736be4d86d175e0ca7aa2 pkg.content-hash=gzip:sha512t_256:22d60232c5c8d372505e682e9ad9d8fb171987fe8b382f4eba478dc0fa7d5d9b pkg.csize=1689 pkg.size=4797
+dir group=sys mode=0755 owner=root path=usr/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/drv/amd64 variant.opensolaris.zone=global
+file fa5ebaec1ebc10b8a299ecbc352c059ad143b635 chash=16a3216f4ec90b0e9c5e57885ec6b60455af8fe1 elfarch=i386 elfbits=64 elfhash=30d70275bccfa6b204b3fa4e763861e172031c40 group=bin mode=0755 owner=root path=usr/kernel/drv/amd64/ipmi pkg.content-hash=gelf:sha512t_256:a5d038830f842388ab7f2fcf392d7629643c4b008b8865f1ccf6e1766558ffea pkg.content-hash=gelf.unsigned:sha512t_256:a5d038830f842388ab7f2fcf392d7629643c4b008b8865f1ccf6e1766558ffea pkg.content-hash=file:sha512t_256:1b55bde064d7bfc6481a12f590a35e2fa7a8ca5b8cae5f8f7128668bb8d63add pkg.content-hash=gzip:sha512t_256:8438e4f3be665fad6723f0252ae616a5995f5fa565e5b3698ba896564c5156ba pkg.csize=9401 pkg.size=24856 reboot-needed=true variant.opensolaris.zone=global
+file 49bc18cf3a90f389a3c194537cb471bc3722c979 chash=72d07f7d4d0af6c03df0f16dd41b87521a11f314 group=bin mode=0644 owner=root path=usr/kernel/drv/ipmi.conf pkg.content-hash=file:sha512t_256:e487bef91a3814d30b9987c67a5cd5fe1beeb2fcb01d72c8379e6ce96a5c1e93 pkg.content-hash=gzip:sha512t_256:5b04cc37841393cb89c0e85151ac8e3e97d18b670b210afe8046a86ed36eebab pkg.csize=525 pkg.size=897 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 183c45a08804e500d2844748c7da2b5026c675b2 chash=2fcb81f6c4c4d54d18f52e5ca0e15b03c944c4a5 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ipmi.4d pkg.content-hash=file:sha512t_256:8e91ec93f3c2e8aaa5e6a9abdd2be8ea6819936fbe5c9ebb477b911f16fafc78 pkg.content-hash=gzip:sha512t_256:cc86dd9db6f9c63b7fa6de58717d331fbaf0107223e4508f4013b45535894c49 pkg.csize=1623 pkg.size=3822 restart_fmri=svc:/system/update-man-index:default
+driver name=ipmi perms="* 0600 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 6d78a0899ffed17fbdca615584d6a9a04fc48ea3 chash=fcbafacbe14702fecb8793ddecf5e851174a68c7 license=usr/src/uts/intel/io/ipmi/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:4d5f7721159870ebfab397d34a16da4453bf610badae25aa605d6893a8208d5f pkg.content-hash=gzip:sha512t_256:ed754c1ecf682352e08089e3135ef51dd07dae7565994352ba1053b8a758969d pkg.csize=716 pkg.size=1312
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

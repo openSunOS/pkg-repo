@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/chxge@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Chelsio N110 10GE NIC Driver"
+set name=pkg.description value="Chelsio N110 10 Gigabit Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 97a7a16ff1feb247f150c22ac23e1deae1a2f7e2 chash=fb4d30bd9d93406db7959bfa6cac0a76c8ece034 elfarch=i386 elfbits=64 elfhash=ecc672463afa9de1a0c2c509e7a43c5fc3b98e4b group=sys mode=0755 owner=root path=kernel/drv/amd64/chxge pkg.content-hash=gelf:sha512t_256:13180c95282d21392124281cf5df23e9bbd70096fbc68f898af461b2235236ae pkg.content-hash=gelf.unsigned:sha512t_256:13180c95282d21392124281cf5df23e9bbd70096fbc68f898af461b2235236ae pkg.content-hash=file:sha512t_256:fa2f1fe3b31b8ed14744195c21430d368aaa0f88e57ca753f286b427cbbe5ff3 pkg.content-hash=gzip:sha512t_256:c2b8a8dd791379b962f1a61757eae6fd77508008fd954cf16bcdd3fc33d2bb46 pkg.csize=69738 pkg.size=195776 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 73aa8c04f51253454f3f9ff8695b630a804be092 chash=302c3c08ea965e31f9189e13f46fd9567c71e1f4 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/chxge.4d pkg.content-hash=file:sha512t_256:d6ad5951995ceeb2c6bc54e60e688012ece89782a9ccea00d78e9133c100a9d1 pkg.content-hash=gzip:sha512t_256:627fd79d7b17d896d741ecf8df6f270e65abe963daa8c30f7be012d57be0e9d4 pkg.csize=1527 pkg.size=3160 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1425,7 alias=pci1425,a clone_perms="chxge 0666 root sys" name=chxge perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Chelsio N110 10 Gigabit Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="Chelsio N110 10GE NIC Driver" pkg=SUNWchxge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 812213ee86c85f2ed5b86e33e526a9f4f18cf2e6 chash=1286dce16aa621f0137287d06144a00e2195d7c9 license=usr/src/uts/common/io/chxge/com/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:7ef7808cddaa00e8234652367f622c76c83a5cf166b9c5e2290bd0252cc22f14 pkg.content-hash=gzip:sha512t_256:28515a5737bd0e0096c89eced35752829c267c54da7c1c44e2ba422f52ff0646 pkg.csize=835 pkg.size=1574
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

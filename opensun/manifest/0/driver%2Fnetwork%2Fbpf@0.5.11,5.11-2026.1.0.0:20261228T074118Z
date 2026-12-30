@@ -1,0 +1,34 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/bpf@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Solaris Kernel Packet"
+set name=pkg.description value="BPF/PF_PACKET kernel packet modules"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/sock2path.d
+file 7275842d0a6d878022815b65f3be578d097e8da6 chash=8d5d1e042bbe78d6514342a28a3bda497a70db3d group=sys mode=0644 owner=root path=etc/sock2path.d/driver%2Fnetwork%2Fbpf pkg.content-hash=file:sha512t_256:aca79ec2053cd8c07a5e8d634a897597260b7c13fc074ff787fb14de6d7dca32 pkg.content-hash=gzip:sha512t_256:43604aa3477cd79b51e00aaa95ad115826fc2beb43b82434c8db18bb82e819f3 pkg.csize=573 pkg.size=989
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/net
+file 6e400857bd40379048f6bd789d9f6ad1a04fb3ee chash=3f7d6b2c407520ad4da1424d2e7c853d06f52112 group=bin mode=0644 owner=root path=usr/include/net/bpf.h pkg.content-hash=file:sha512t_256:2823c9eef736d702eaec8b5b8b3019e2df7fd773934dd44438c304d2ed518d1f pkg.content-hash=gzip:sha512t_256:6a1eebe788f7830614d1016090741932bada770ae10a044504a26b5a260051b0 pkg.csize=3688 pkg.size=9415
+file f47306e990c1703cd029be24bd59f651fcfb13bd chash=78b80a39a84b7f3d764de868305e3286ef5e3514 group=bin mode=0644 owner=root path=usr/include/net/bpfdesc.h pkg.content-hash=file:sha512t_256:e076391b39477293955be4c1f4081a63399f695109e7627a9dff75b080ffece1 pkg.content-hash=gzip:sha512t_256:ee9148d408b471b8802f457c38d43246b5456c0025647aad77c2b4c39185c636 pkg.csize=3419 pkg.size=8513
+file 90fd5d995eff40415ca262d25cf9d61c82a445e1 chash=07b5c44025fa5c353bb5ad47d71bf530ecc3d91e group=bin mode=0644 owner=root path=usr/include/net/dlt.h pkg.content-hash=file:sha512t_256:abfb5f2e31c9e5e4fb5a3d8ea2cffd87e88eb06a9bac4693adef42e928e02252 pkg.content-hash=gzip:sha512t_256:1916d7ef21af9a3480598115ca9981f4d0ef8d599b40a52ae21425ad5b8b4ce3 pkg.csize=2974 pkg.size=6835
+dir group=bin mode=0755 owner=root path=usr/include/netpacket
+file 11d785bce8a6a4d4c2359b86b51b39815e764df4 chash=7572ca6dc0b2cd946d6922d7bd99086166356c42 group=bin mode=0644 owner=root path=usr/include/netpacket/packet.h pkg.content-hash=file:sha512t_256:b12ea6d98e29be1d1a4979c86b96bfcbe414a0784b934f8cdcb6dbfd46de72e2 pkg.content-hash=gzip:sha512t_256:d5b4ad5938b9efeb4091e731806d2f72b35b7934174e25251a6d6a470c795e91 pkg.csize=2099 pkg.size=5694
+dir group=sys mode=0755 owner=root path=usr/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/drv/amd64 variant.opensolaris.zone=global
+file f4c479ab3a1f6247ffae7ecabb355097d80e2df8 chash=0e7a8cfce72e2248bf9573230dfd9d91b97ccbb1 elfarch=i386 elfbits=64 elfhash=a774e9ab3235748bcae3506fa6c515edea5889cf group=sys mode=0755 owner=root path=usr/kernel/drv/amd64/bpf pkg.content-hash=gelf:sha512t_256:d489bc087ddcc579dcc1b24f7eebcb05fa3fe2cff75251f056f154e905c4fc89 pkg.content-hash=gelf.unsigned:sha512t_256:d489bc087ddcc579dcc1b24f7eebcb05fa3fe2cff75251f056f154e905c4fc89 pkg.content-hash=file:sha512t_256:da96269be069b675612d712fa1c0014e1afa64d52b93012f4ae35e4aa52bbcf8 pkg.content-hash=gzip:sha512t_256:2c1d5cb86a7e430dafd1cbba8827ef4be27695f0191a91ab1fb25fd063bb8f9b pkg.csize=14241 pkg.size=37616 reboot-needed=true variant.opensolaris.zone=global
+file 4c09e64cc353f7ae5bb1b2bbfb1cafa779066c48 chash=0726be4ca19f6d1b13d2cf1f3b8c50e08f8169fa group=sys mode=0644 owner=root path=usr/kernel/drv/bpf.conf pkg.content-hash=file:sha512t_256:07388043be9b3f094badf23a44f89f460ef7c921239f5a2e5528002a7d3702f2 pkg.content-hash=gzip:sha512t_256:55112f854b627069776637dc64825530568c82d52cbd1f5544c2347dbcc2f535 pkg.csize=547 pkg.size=941 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/socketmod variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/kernel/socketmod/amd64 variant.opensolaris.zone=global
+file 626fc0482e6cbac24a20d3fb39ab8343d84e3f09 chash=b56a962694e9bc8b5f135af062859ead99572d1f elfarch=i386 elfbits=64 elfhash=f64b72f3b2399d638907aa928245bcad918a3946 group=sys mode=0755 owner=root path=usr/kernel/socketmod/amd64/sockpfp pkg.content-hash=gelf:sha512t_256:704a4675424383d4509c4d688be3db0d317fdef780789f04820111ad7c5e8e7d pkg.content-hash=gelf.unsigned:sha512t_256:704a4675424383d4509c4d688be3db0d317fdef780789f04820111ad7c5e8e7d pkg.content-hash=file:sha512t_256:a733d3361cd390225ae53e0531b7c2aa80164b2beeba65374b2a419df37f7efb pkg.content-hash=gzip:sha512t_256:594a8456b66de31f0007352749f15170c72153a105855640d69c3e00c6ecdf74 pkg.csize=8065 pkg.size=21056 reboot-needed=true variant.opensolaris.zone=global
+driver name=bpf perms="bpf 0666 root sys"
+legacy arch=i386 category=system desc="C header files for BPF/PF_PACKET" hotline="Please contact your local service provider" name="Solaris Packet header files" pkg=SUNWpacketh vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="BPF/PF_PACKET kernel packet modules" hotline="Please contact your local service provider" name="Solaris Kernel Packet (Usr)" pkg=SUNWpacketu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 8032270498317850f0331d98722055d5a00c308e chash=289d3b4f39f897d53367e1db69d9bda15867a61c license=usr/src/cmd/ipf/tools/IPFILTER.LICENCE pkg.content-hash=file:sha512t_256:54b11761ac8387526eb38aafc6a021465f641ef11e22bb2d1052533d59d725a2 pkg.content-hash=gzip:sha512t_256:ce7c9c3e5c6aff77d0e101897c0a4cfdfc9ff47cff83342ce5fd5f72c74354b7 pkg.csize=892 pkg.size=1555
+license b024b60296293aee006cbbc3a714b46d4a317fa7 chash=2d28e58e433908abd25973340e7eb23d2d594035 license=usr/src/uts/common/io/bpf/BPF.LICENCE pkg.content-hash=file:sha512t_256:d7f9f108ad5b110065fdf60805d7f193f33e9c67e203dccce31e0a6403a3fcc8 pkg.content-hash=gzip:sha512t_256:a96cfb1cd21aa5c6471e6e04a7a27ecc5cde614af4774dd9dedd7e2a7b4cffcc pkg.csize=955 pkg.size=1828
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

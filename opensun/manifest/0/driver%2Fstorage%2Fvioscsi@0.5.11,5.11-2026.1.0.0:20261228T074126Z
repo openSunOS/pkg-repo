@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/vioscsi@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="Virtio SCSI"
+set name=pkg.description value="Virtio SCSI driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d5ede05cce16a838b299d5029523844930276c7b chash=814d1ffa4477fd179e53f35a32b4b214ec0a7527 elfarch=i386 elfbits=64 elfhash=679e135f6b48d36f120750a6d491fee397254563 group=sys mode=0755 owner=root path=kernel/drv/amd64/vioscsi pkg.content-hash=gelf:sha512t_256:a42bfc1f9a0ee28022c1cad8d98a4d16211c19ce3760e7485270c3079f584e1c pkg.content-hash=gelf.unsigned:sha512t_256:a42bfc1f9a0ee28022c1cad8d98a4d16211c19ce3760e7485270c3079f584e1c pkg.content-hash=file:sha512t_256:354537c1b63aa6169f0957d068289512265c8cec554ef005b8d5281e14deac3d pkg.content-hash=gzip:sha512t_256:bc0f8beb2f52b23cb4d6519c703583a7e93e72b69d27f9787b766e1766f9c733 pkg.csize=10098 pkg.size=27880 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2127f18f0281e3dff36398a95e2bbf375bade259 chash=5341ff31656b3c979a1c30f683e7ec35448c7bbc facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/vioscsi.4d pkg.content-hash=file:sha512t_256:60a09a15351560defa46a23188b94c86d231d676ac7e921b31ff7d2c6d40918d pkg.content-hash=gzip:sha512t_256:ce623d001e8d0be0fe6d838bb7ad3455addba34ab359420280340eb52560b4d1 pkg.csize=1084 pkg.size=2083 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1af4,1004 alias=pci1af4,1048,p class=scsi-self-identifying name=vioscsi
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/misc/virtio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,29 @@
+set name=pkg.fmri value=pkg://opensun/system/library/storage/fibre-channel/hbaapi@0.5.11,5.11-2026.1.0.0:20261228T074144Z
+set name=pkg.summary value="Common Fibre Channel HBA API Library"
+set name=pkg.description value="Common Fibre Channel HBA API Library based on the T11 FC-MI specification"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+file 9f4c89dec53f983d2148d2957ced3caf5ac0b9e1 chash=15fd59d2dda1c23108300bf004d6d7c2e0156f8e group=bin mode=0644 original_name=SUNWcfcl:etc/hba.conf owner=root path=etc/hba.conf pkg.content-hash=file:sha512t_256:d4b645af2c23f99277fc492a9b14957308f9e9ac186523d811af30e02663dc85 pkg.content-hash=gzip:sha512t_256:83509da8ed1b685608598d42e4016c83b71d8f8a24b4b0baaed044bd34055256 pkg.csize=658 pkg.size=1192 preserve=true
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 73535517abff1a522ed0434b4c4402d57c76735e chash=7965d3072df6a1ac630a504c6c978ff1395ea06e group=bin mode=0644 owner=root path=usr/include/hbaapi.h pkg.content-hash=file:sha512t_256:b0cd50fa0ae44fc99b45d9270c40c852ae7080a56047b71bf8acbc647e41d64c pkg.content-hash=gzip:sha512t_256:ae517bfe21752ebd73409ea7386fe0625f1fb08eb5e6b5b1be5d82a690b69fd2 pkg.csize=6492 pkg.size=26629
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libHBAAPI.so target=libHBAAPI.so.1
+file cfa78db1a91ee6e5413fc090a98ff641f223d0e0 chash=a6282dda41b46d1e73178b8705b3ba08c60c54dc elfarch=i386 elfbits=64 elfhash=92acbc88ed0dc8ae775266c76a16a65be803a9cc group=bin mode=0755 owner=root path=usr/lib/amd64/libHBAAPI.so.1 pkg.content-hash=gelf:sha512t_256:d8ee3b9422c7c4beee9bb2ab054c90d35259abbc702885b9fb784901fcc35ffb pkg.content-hash=gelf.unsigned:sha512t_256:d8ee3b9422c7c4beee9bb2ab054c90d35259abbc702885b9fb784901fcc35ffb pkg.content-hash=file:sha512t_256:b93849b570feb0112b7f6af53dfa71f671adc97327305fe5b06d2909497e4cca pkg.content-hash=gzip:sha512t_256:32bbda5d47cff8ce1c97e576e1b687f0225baa5cacdf1b8b9c7a7eade8714723 pkg.csize=20873 pkg.size=62312
+link path=usr/lib/libHBAAPI.so target=libHBAAPI.so.1
+file ae6afba2e47f508485c9cc738096003d455266bb chash=dca9c6f901e0bd24a846a5c819d5d24a07da4e8b elfarch=i386 elfbits=32 elfhash=e2257c8edafbb479bbd15874978570a2ecb6317e group=bin mode=0755 owner=root path=usr/lib/libHBAAPI.so.1 pkg.content-hash=gelf:sha512t_256:dea363553ec1e7dd8389ad9d46dd5bd0d7ed748812948b62a99a6627f289dcd7 pkg.content-hash=gelf.unsigned:sha512t_256:dea363553ec1e7dd8389ad9d46dd5bd0d7ed748812948b62a99a6627f289dcd7 pkg.content-hash=file:sha512t_256:601077b7b9e23ad3370a9e05cef294b9050ae644a2e440a9e753cfe4e33f5d95 pkg.content-hash=gzip:sha512t_256:a898a078b1ba1b5bda9a75abd417738e11f837aea8c06eab1e3b5ce5126a3579 pkg.csize=17191 pkg.size=47544
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file f1f4af4fe0de1884d3cd1cc7df82df36444d7ae3 chash=136d2fcd3ef9f34fb12dcf9f230486edd49f2422 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/hba.conf.5 pkg.content-hash=file:sha512t_256:87e90c2dff55e90a0e149edd7c0b1c17cef682f49cc17609c6a1f9429b1ba190 pkg.content-hash=gzip:sha512t_256:f4c4c04a75bb6444be9d3bff343094e53314267b1171c734813d1ebb922d8d49 pkg.csize=1475 pkg.size=3084 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Common Fibre Channel HBA API Library based on the T11 FC-MI specification" hotline="Please contact your local service provider" name="Common Fibre Channel HBA API Library (Usr)" pkg=SUNWcfcl vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Common Fibre Channel HBA API Library based on the T11 FC-MI specification" hotline="Please contact your local service provider" name="Common Fibre Channel HBA API Library (Root)" pkg=SUNWcfclr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license c371f1c0c6e5a5f59ff3d4c8ed567f2001498384 chash=8b3aa0262523758edabfb3eaf37c50f33111c489 license=usr/src/lib/hbaapi/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:cf5b0b88527e32a392d4762074eba0b645fee409c6239dc644a498ae0380d8b4 pkg.content-hash=gzip:sha512t_256:5c4d5e973be1acaf3d8fd92042c88395b11b76ab34b71be8116d41d36c6af392 pkg.csize=7778 pkg.size=23959
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=system/library/storage/fibre-channel/libsun_fc type=require

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rum@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Ralink RT2501/RT2601/RT73USB 802.11b/g Wireless Driver"
+set name=pkg.description value="Ralink RT2501/RT2601/RT73USB 802.11b/g Wireless Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 27318299a6c1c58f8f8e899e75194fdab9e475b6 chash=54a62347ae8172d57c8189d0d9530f50fcede6a3 elfarch=i386 elfbits=64 elfhash=55c10d799f9ec3d08f32f4d815b8516b958b9a0e group=sys mode=0755 owner=root path=kernel/drv/amd64/rum pkg.content-hash=gelf:sha512t_256:f948504de3f567b8ab871349102e7319a8ed7108206b0f3d85101802a29e8848 pkg.content-hash=gelf.unsigned:sha512t_256:f948504de3f567b8ab871349102e7319a8ed7108206b0f3d85101802a29e8848 pkg.content-hash=file:sha512t_256:dd7a98c719591530460c582346242559ff0794805f3cb10cc1da16c2e65d0b23 pkg.content-hash=gzip:sha512t_256:5872702a38d03bb81ebb1493400b3c806356e3b879d76f0a6d486c1d3c02548c pkg.csize=22119 pkg.size=47832 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file d2c1a416f9a2e664fd343cc922f086c2b34233d1 chash=3ec6eb18daa00b840dcb3f78466b5d4fb13411e1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/rum.4d pkg.content-hash=file:sha512t_256:1276e1fdba01549afd6784d3e9abf6a95a970d8cf905bce8cb7efb79561cae81 pkg.content-hash=gzip:sha512t_256:f70d6466f7f37ae5d825c33c15697bf3e9ba3be788ebad7643c10368b651367a pkg.csize=1208 pkg.size=2272 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb7d1,3c03 alias=usb7d1,3c04 alias=usbb05,1723 alias=usb1044,800a alias=usb13b1,20 alias=usb148f,2573 alias=usb15a9,4 clone_perms="rum 0666 root sys" name=rum perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Ralink RT2501/RT2601/RT73USB 802.11b/g Wireless Driver" hotline="Please contact your local service provider" name="Ralink RT2501/RT2601/RT73USB 802.11b/g Wireless Driver" pkg=SUNWrum vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 8722d3b6f0c2b32a92ab36204903c2f601ece64a chash=7b2ef0592daac42c3a4fd2b3728ea68bc543106f license=usr/src/uts/common/io/rum/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:6d06bf33b186cd96d98c66b0a37954c646ec14f1ea3f485f7ac34b907bc302a3 pkg.content-hash=gzip:sha512t_256:cb1b654219de7baf7ca989dfcbb18ecffaaff6bbb94ab80fe9ceac51324fef0f pkg.csize=605 pkg.size=1697
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

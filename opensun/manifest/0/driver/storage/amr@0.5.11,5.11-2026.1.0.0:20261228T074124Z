@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/amr@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="LSI MegaRAID SCSI HBA Driver"
+set name=pkg.description value="LSI MegaRAID SCSI HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 9b644b8227789ae40f58abeeffd41f2030bd4ac3 chash=96bd67ee14c96ea206085d89b29e6568f9d91cfe elfarch=i386 elfbits=64 elfhash=32a757af4d3d149226f03051f36138cd16fcf3cf group=sys mode=0755 owner=root path=kernel/drv/amd64/amr pkg.content-hash=gelf:sha512t_256:8cfe537a90a6aa75883481db3e19ee31c310aa821d581f0fb3db9a44dfcc0941 pkg.content-hash=gelf.unsigned:sha512t_256:8cfe537a90a6aa75883481db3e19ee31c310aa821d581f0fb3db9a44dfcc0941 pkg.content-hash=file:sha512t_256:30eb2d64641382fcae48712b5151d8ceecf8509f3109a06b0907e69409197485 pkg.content-hash=gzip:sha512t_256:635acab72dfdc85cd22fdedcf8e41486781a2f247516b2dab0f9066849199287 pkg.csize=14012 pkg.size=35320 reboot-needed=true variant.opensolaris.zone=global
+file 87994262eda05bcc38d04dd3b8096f13fe0a9004 chash=0e4bcd4728707341aa46151e1dab2e126551d009 group=sys mode=0644 owner=root path=kernel/drv/amr.conf pkg.content-hash=file:sha512t_256:29cdb643b79e3bc7159e47c63c6dfc3fc48470fe6949ab921056009ab2f97eaa pkg.content-hash=gzip:sha512t_256:0204828ffe93b352b8fc9375d6f056698b8a3b772def20c7ee9024903f9e1f77 pkg.csize=195 pkg.size=224 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 141e9226661c9107424b14f633cd59639dec7ede chash=e1c3c292d9cc0a6cea0dc70d5a491e8b34d403c1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/amr.4d pkg.content-hash=file:sha512t_256:8c0f114398ab1b0fbc8f8ebad7fe55107f831127fc9b65ab8b5371f3011bc8a0 pkg.content-hash=gzip:sha512t_256:50f15e1256bd16e0e59674c1c66c3d4cf610935b6f34eea58e1841fc768348b4 pkg.csize=1103 pkg.size=2092 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1000,532 alias=pci1028,e alias=pci1028,f alias=pci1028,493 alias=pci1028,518 alias=pci1028,520 class=scsi name=amr
+legacy arch=i386 category=system desc="LSI MegaRAID SCSI HBA Driver" hotline="Please contact your local service provider" name="LSI MegaRAID SCSI HBA Driver" pkg=SUNWamr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 08ba7d71fe972bbdfea7fbc1986542d780bf101d chash=a329fafbed33a90fd9c68d2429873a410180734b license=usr/src/uts/intel/io/amr/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:0f5cb49e1b678c30684c3b18fd972f6768c31caf37094f316418647b2ed81aa1 pkg.content-hash=gzip:sha512t_256:099a265104e69c0fb107704b99e59fe5407efe8afafc6858bc3d05c7087b96df pkg.csize=831 pkg.size=2931
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

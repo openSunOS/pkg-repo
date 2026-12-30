@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ath@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Atheros 802.11b/g Wireless NIC Driver"
+set name=pkg.description value="Atheros AR52xx 802.11b/g Wireless NIC Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d26d3f0c39018d4ad78a709fd4f804780ab7702e chash=4c1bb389deca456115c1a172cbb631a4d01774da elfarch=i386 elfbits=64 elfhash=f9a0cb46fa4fa8032cd12dcb8f1cce637c8ed6fb group=sys mode=0755 owner=root path=kernel/drv/amd64/ath pkg.content-hash=gelf:sha512t_256:38c3a847fdaf8e5744344374b92ec79b640af9fc93c8106a42fd68dfb45b8de0 pkg.content-hash=gelf.unsigned:sha512t_256:38c3a847fdaf8e5744344374b92ec79b640af9fc93c8106a42fd68dfb45b8de0 pkg.content-hash=file:sha512t_256:0612e9f24b917a29539912cae5e393a61b96a68dea568f4ad8f62735af5dc9ae pkg.content-hash=gzip:sha512t_256:e39d11106bc333227969415886ebeb291b7de07812f62e89c87c71d11149cdc9 pkg.csize=121402 pkg.size=420616 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file fd0b79e1528d11997d631586cf6e9261c920cee9 chash=1ead5b08cad08373681e80e08e04a7555e18291c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ath.4d pkg.content-hash=file:sha512t_256:5a6a27ac145354fb134efcc8a24c989b69ee77887c72f6ad9476a5a894bb424e pkg.content-hash=gzip:sha512t_256:c199476a404216bd9fddfd75b9b0e26a7bac23522dad24c520ee99537037a6fb pkg.csize=1351 pkg.size=2796 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci168c,12 alias=pci168c,13 alias=pci168c,1a alias=pci168c,1b alias=pci168c,23 alias=pci168c,1014 alias=pciex168c,1c alias=pciex168c,24 clone_perms="ath 0666 root sys" name=ath perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Atheros AR52xx 802.11b/g Wireless NIC Driver" hotline="Please contact your local service provider" name="Atheros 802.11b/g Wireless NIC Driver" pkg=SUNWatheros vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license ec119f9cbcd09b1e38787ffc236c70ea2e8356f0 chash=abb9f7f51143c0f3093d84401d0b72fbff529324 license=usr/src/uts/common/io/ath/LICENSE pkg.content-hash=file:sha512t_256:922ffa44af550286068536ad0e1fa8a302eef6bb91892c8eb57c9aab61d612ef pkg.content-hash=gzip:sha512t_256:7a2a10ebbcaa23299266edd024a709261454afaf92a291fd61d1a5b5a02bae88 pkg.csize=1228 pkg.size=3590
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

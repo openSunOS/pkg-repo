@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/iprb@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel 8255x Fast Ethernet Driver"
+set name=pkg.description value="Intel 8255x Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 3741c8c1603487263560b51fef9856fc28fb2e40 chash=8da710054f978e11481bd4ded042703dd04c3e62 elfarch=i386 elfbits=64 elfhash=79795bdd9fa09135fc4ce03ad9423a4c14d94008 group=sys mode=0755 owner=root path=kernel/drv/amd64/iprb pkg.content-hash=gelf:sha512t_256:7a39821cfafc7bf4f06bcd18e88ff31c0bc2a533a689ded82bcd1d3c712ca5c9 pkg.content-hash=gelf.unsigned:sha512t_256:7a39821cfafc7bf4f06bcd18e88ff31c0bc2a533a689ded82bcd1d3c712ca5c9 pkg.content-hash=file:sha512t_256:481f4db0bc0b4679b1079a3ae6bd4c90ec3fc32a66b017c55e0726a38c64e9ef pkg.content-hash=gzip:sha512t_256:4d92730a0059b921b6e1eef6f2c87bf0e2f47f6681ab715c582c386c75c39382 pkg.csize=14726 pkg.size=39744 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 2f2dc04091ab485a78d97791556d63c9ce7b6afe chash=55fcdf4e3b831b766d0e5e662e40ee850802d7f6 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/iprb.4d pkg.content-hash=file:sha512t_256:0cc1ce7e4e855c2914e46bb3cc34c0c8a18420c89bd2b387687cbb0f00eab22d pkg.content-hash=gzip:sha512t_256:f26fa5a9a9eb6c42f1a80a8191a8674e584d40f43954badc45092701059ba947 pkg.csize=1264 pkg.size=2419 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci8086,1029 alias=pci8086,1030 alias=pci8086,1031 alias=pci8086,1032 alias=pci8086,1038 alias=pci8086,1039 alias=pci8086,103d alias=pci8086,1050 alias=pci8086,1059 alias=pci8086,1064 alias=pci8086,1068 alias=pci8086,1069 alias=pci8086,1092 alias=pci8086,1209 alias=pci8086,1229 alias=pci8086,2449 alias=pci8086,27dc clone_perms="iprb 0666 root sys" name=iprb perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 9acb3b86bf080052e6d753e30bcc552737faa5fb chash=15daa9f5d90bdb67ba8514d7d2e24464097cc255 license=usr/src/uts/common/io/iprb/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:23e518e3b474269cc40095886b61c6addbc33dbb53c59f5e69dbc1b7916ab53c pkg.content-hash=gzip:sha512t_256:3e4ae9159fc4b9e60e279f92ed1886b8e072678eddf52dfe8d45ef059884045c pkg.csize=809 pkg.size=1501
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

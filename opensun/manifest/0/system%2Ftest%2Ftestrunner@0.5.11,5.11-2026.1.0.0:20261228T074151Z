@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/system/test/testrunner@0.5.11,5.11-2026.1.0.0:20261228T074151Z
+set name=pkg.summary value="Unit Test Framework"
+set name=pkg.description value="Test Runner"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=opt/test-runner
+dir group=bin mode=0755 owner=root path=opt/test-runner/bin
+file f4b41fe02fd7e520949c252a2421dd54879937b2 chash=14a0012fe629855097b27cedb40acdd4e4569266 group=bin mode=0555 owner=root path=opt/test-runner/bin/run pkg.content-hash=file:sha512t_256:c44955669c72c162b2b4b4f2124af315e2003bdb48fc4df03ecb7c39b6699953 pkg.content-hash=gzip:sha512t_256:34eba293ea13a6ad5565ea3b38292dc1eccdc921180e410ef3978740b1915844 pkg.csize=10261 pkg.size=43160
+dir group=bin mode=0755 owner=root path=opt/test-runner/man
+dir group=bin mode=0755 owner=root path=opt/test-runner/man/man1
+file aa5181cdcfc11ec145fa1a765650526545be6cb8 chash=6b38f9b6ec3fd41635f377e1441ca886a864e85f group=bin mode=0444 owner=root path=opt/test-runner/man/man1/run.1 pkg.content-hash=file:sha512t_256:b7818f3994511cc78c151a37905b01eb3cdc7dd8cd0badfc35be93659cdf248f pkg.content-hash=gzip:sha512t_256:74a5ae76ede6de72e35175fef77f1719e89e5807140b12ea744d710d4d68fa36 pkg.csize=3042 pkg.size=8355
+dir group=bin mode=0755 owner=root path=opt/test-runner/stf
+dir group=bin mode=0755 owner=root path=opt/test-runner/stf/contrib
+dir group=bin mode=0755 owner=root path=opt/test-runner/stf/contrib/include
+file 606aad0bbf37f7b5bc110977eae41a0b800455c7 chash=b306360f383ab262853e6d3e3b69178f89696706 group=bin mode=0555 owner=root path=opt/test-runner/stf/contrib/include/ctiutils.shlib pkg.content-hash=file:sha512t_256:b3fac43122a17932f019dfd8d34f2cfd3284aae122232d62fa9f2cc42b26489a pkg.content-hash=gzip:sha512t_256:994254bd95bfd6a6fa44de3f140ca07df4f6ac998a62ca3a7e87c215fd5a73e4 pkg.csize=5896 pkg.size=20626
+file 7f77ec82802355cde2d60ceeb33a74afe3c2b331 chash=cefc119130e3ce027609804c922c2f5e869493a0 group=bin mode=0555 owner=root path=opt/test-runner/stf/contrib/include/logapi.shlib pkg.content-hash=file:sha512t_256:2b4bbda424d8996a902231e45faa975cdbd46cbf96e29dac33ba0727ed99ea83 pkg.content-hash=gzip:sha512t_256:6df40131ddd9f26b9f259722f2e5aaed5ee696238fc3b891316c74f467122000 pkg.csize=2690 pkg.size=9444
+dir group=bin mode=0755 owner=root path=opt/test-runner/stf/include
+file 6bfbfc5c8e1cb8047430c5da97dab232857859be chash=39e6d72dbc3e0bb67947bc6560482e69904d474e group=bin mode=0555 owner=root path=opt/test-runner/stf/include/stf.shlib pkg.content-hash=file:sha512t_256:969288c83cf389ebca04608494244873738f05552145570a08b1ac9edf07654b pkg.content-hash=gzip:sha512t_256:cbf99783e8fb13ad4633797e15085c0632e3d6e4302b3f2bc4f66705aeaffb7d pkg.csize=859 pkg.size=1803
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 051f2fd45edd25c541b65e396999cf3b2ee4f227 chash=76afa43d92bab2956ed31d3b6e835709f6665140 license=usr/src/test/test-runner/stf/contrib/LICENSE.Artistic pkg.content-hash=file:sha512t_256:d07ad418e6c975ba25eb1ff3a0766545812a6600c79beae2ddeb1d134c36a190 pkg.content-hash=gzip:sha512t_256:95ca1fdaa8ccf4f8c9efa34b53a4489cb00869ab66d1171e16df6b06c3487ea8 pkg.csize=2065 pkg.size=5749
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/runtime/python-39@3.9.25-2026.0.0.1 type=require
+depend fmri=security/sudo type=require

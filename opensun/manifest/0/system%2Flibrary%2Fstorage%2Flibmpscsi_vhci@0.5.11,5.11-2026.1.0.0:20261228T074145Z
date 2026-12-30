@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/system/library/storage/libmpscsi_vhci@0.5.11,5.11-2026.1.0.0:20261228T074145Z
+set name=pkg.summary value="Sun MP API library for the scsi_vhci driver"
+set name=pkg.description value="SNIA MP API plugin library for the scsi_vhci driver"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/amd64 variant.opensolaris.zone=global
+link path=lib/amd64/libmpscsi_vhci.so target=libmpscsi_vhci.so.1 variant.opensolaris.zone=global
+file 654cc96601ebd53509ac55a63482ad090a4e0d5d chash=15f6c101c1e101f353be2517b57532fdf563fb9a elfarch=i386 elfbits=64 elfhash=60dc727a88b7d2ed2b6a7d135abdec313ac2f2ec group=bin mode=0755 owner=root path=lib/amd64/libmpscsi_vhci.so.1 pkg.content-hash=gelf:sha512t_256:624c85ffdf44b03cfbf2ae505ff0e9698fac2075b93654ea8c3b12f234adb994 pkg.content-hash=gelf.unsigned:sha512t_256:624c85ffdf44b03cfbf2ae505ff0e9698fac2075b93654ea8c3b12f234adb994 pkg.content-hash=file:sha512t_256:df7a1d713bd05ccee61735873b83d1b0fd67851fc02fec26c532afbf2cb70b80 pkg.content-hash=gzip:sha512t_256:97ae67cd71ac22d8126deda5332e7e7b09077aca6fc57ad24aa3e529ba71755c pkg.csize=37863 pkg.size=114744 variant.opensolaris.zone=global
+link path=lib/libmpscsi_vhci.so target=libmpscsi_vhci.so.1 variant.opensolaris.zone=global
+file ddb0e07111a4f61fe0860ced45bcfcb0253fdfc1 chash=3d78e60e2d37fa96ac5d3f56ca5264e5ac4f1b0f elfarch=i386 elfbits=32 elfhash=4674a96dc38aba9d38a3e1e844845238fd260d88 group=bin mode=0755 owner=root path=lib/libmpscsi_vhci.so.1 pkg.content-hash=gelf:sha512t_256:0183f8e775a311bf6b5d5d9e35e9358eb3a8f7a467c23a981da9061ba6dddb8c pkg.content-hash=gelf.unsigned:sha512t_256:0183f8e775a311bf6b5d5d9e35e9358eb3a8f7a467c23a981da9061ba6dddb8c pkg.content-hash=file:sha512t_256:7c3492f1388c8254c9852c35af7e07b9844ea5f48da541c42cc9719543855e1f pkg.content-hash=gzip:sha512t_256:d336e940df47a7820632f3545e10772e64af69b6d71a5feecbbecb7aa1b25ebc pkg.csize=33141 pkg.size=98664 variant.opensolaris.zone=global
+legacy arch=i386 category=system desc="SNIA MP API plugin library for the scsi_vhci driver (Root)" hotline="Please contact your local service provider" name="Sun MP API library for the scsi_vhci driver (Root)" pkg=SUNWmpsvplr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

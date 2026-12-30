@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audioemu10k@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="Creative EMU10K Audio Driver"
+set name=pkg.description value="SunOS audio device driver for Creative EMU10K"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 063f7a1cd50b46d49e9d84367300992371e2cf12 chash=d12af6f8fb8d72126200821d29cf69b8e8226f5d elfarch=i386 elfbits=64 elfhash=7cdf27d731eec40ae811a665ab78d877f4959739 group=sys mode=0755 owner=root path=kernel/drv/amd64/audioemu10k pkg.content-hash=gelf:sha512t_256:f2d9e8805f3ec9bdfd25a9c3af5d6b6f334b45a0d613f35259801e974769c78b pkg.content-hash=gelf.unsigned:sha512t_256:f2d9e8805f3ec9bdfd25a9c3af5d6b6f334b45a0d613f35259801e974769c78b pkg.content-hash=file:sha512t_256:a6445da87c12702ac743122a68f3afe029dbc42b06b2fd6db04198691dc3ef21 pkg.content-hash=gzip:sha512t_256:74fe3659933e5e6a0c670ffd0b8271c379449bd0b1cccfe98c5a1a97e00a6d13 pkg.csize=15442 pkg.size=41344 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 6007201d9efc72a5e1456e63d8cc81e266460cd9 chash=3f71bf1d05c0888201125c288a52efda5f8a5131 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audioemu10k.4d pkg.content-hash=file:sha512t_256:e329cb17447ca0fce4693ee80f81b02bf9733fbed7e9b1f0ffcf7bab866b7d4d pkg.content-hash=gzip:sha512t_256:5070a56886141c98b0c9b5276b571b923bc51e2c802d18668749ff2aee5323c1 pkg.csize=729 pkg.size=1270 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1102,2 alias=pci1102,4 alias=pci1102,8 name=audioemu10k
+legacy arch=i386 category=system desc="SunOS audio device driver for Creative EMU10K" hotline="Please contact your local service provider" name="Creative EMU10K Audio Driver" pkg=SUNWaudioemu10k vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

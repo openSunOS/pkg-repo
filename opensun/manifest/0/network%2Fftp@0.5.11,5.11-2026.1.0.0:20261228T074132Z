@@ -1,0 +1,28 @@
+set name=pkg.fmri value=pkg://opensun/network/ftp@0.5.11,5.11-2026.1.0.0:20261228T074132Z
+set name=pkg.summary value="FTP client command"
+set name=pkg.description value="The ftp command is the user interface to the Internet standard File Transfer Protocol (FTP)"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+dir group=sys mode=0755 owner=root path=etc/default
+file 3919046309de002ebeb955993fe23f12045d8cb6 chash=fe7792bc58dfa7b355cb7384da2e27002c1fcc16 group=sys mode=0644 original_name=SUNWbip:etc/default/ftp owner=root path=etc/default/ftp pkg.content-hash=file:sha512t_256:a7a92c23be8585098857fb3f54f111599310ca3e6c8b282795ca67fffa183bca pkg.content-hash=gzip:sha512t_256:15172c171a5035844e9617b6c581bc436effaa56fb0200b3ed04b98315e312b8 pkg.csize=812 pkg.size=1515 preserve=true
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 88e5b6175d6ad8c27c2745bd8bf7fc8891ae104c chash=5ded6fdfe4844a7219fc9722be6f2c23058f0a2b elfarch=i386 elfbits=32 elfhash=f85395f9fa39c7871d4f90a20b4bb1e23af58ceb group=bin mode=0555 owner=root path=usr/bin/ftp pkg.content-hash=gelf:sha512t_256:ee2c9512720451ae01bb16eedd9b6fb0446b603a087668876c657344a63f9be3 pkg.content-hash=gelf.unsigned:sha512t_256:ee2c9512720451ae01bb16eedd9b6fb0446b603a087668876c657344a63f9be3 pkg.content-hash=file:sha512t_256:a2c584f2dbd054eefca6af4cab82a4dad85c87f8d40ba0f10809b866019bf2a8 pkg.content-hash=gzip:sha512t_256:0cfa02740418edaa1eedce0d2858446b27578272ee731b106438458c313122fb pkg.csize=50586 pkg.size=111984
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file 13171760144bb6659350e00089533a9551564495 chash=230f93f3c43887640cc75a7e80e5bdc68e2c650c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/ftp.1 pkg.content-hash=file:sha512t_256:ae5445fd938784570c18d29f9cd9db860713626fd4f25922616d705da258a7dd pkg.content-hash=gzip:sha512t_256:019c2d9c17ac5f7cba09d1391c3bf9fb33d0fec82fbe400963c37274f4a0cd5b pkg.csize=10456 pkg.size=35915 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file 45c6fb114014b32cdf8a7597f212dcb6433b23f0 chash=e847d6e6f5d38d6660a51d26713d21074d3f8a7e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/ftp.5 pkg.content-hash=file:sha512t_256:fc4bc11831846d393a60499d014b1a8c388a830ea56610d2c761bafea1ecb396 pkg.content-hash=gzip:sha512t_256:eb76e8ca725634c86f9519ee1deab595a31cc0cb418a9554ba81c7015ea31a32 pkg.csize=972 pkg.size=1876 restart_fmri=svc:/system/update-man-index:default
+file a0733ec9b4485fdc1479a85b73296a7779ba26d7 chash=8d91c09cbd8e2567e42cc0421b8814704ab1c121 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/netrc.5 pkg.content-hash=file:sha512t_256:cd493384827aed36dbdbe0678119c7ad2c3512bcde17d40a0aade117a6646d9e pkg.content-hash=gzip:sha512t_256:97a32a3be468d6d9f437a67d44316eb928270ce3b4fb13e392c9921e18a49cba pkg.csize=1825 pkg.size=4466 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Basic IP commands" hotline="Please contact your local service provider" name="Basic IP commands (Usr)" pkg=SUNWbip vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Basic IP commands (Root)" hotline="Please contact your local service provider" name="Basic IP commands (Root)" pkg=SUNWbipr vendor=Illumos version=11.11,REV=2009.11.11
+license f23d09da5cce9f93abf9eabf1dc49d2d6a3d65d3 chash=21755581ee345fb71a63c8d99981529d41c35364 license=cr_ATT pkg.content-hash=file:sha512t_256:b4be5f6a33be0acc981342823591909c4eae6bfd5ed910187a206cbfe222ff47 pkg.content-hash=gzip:sha512t_256:3572af26502ab5d6ed59eac90957b80226aab856301394ceef2399de08ae1a4a pkg.csize=87 pkg.size=84
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license ec845d09f3723f1376ce56a63d37bfd5e5e0e7db chash=a4849688e821289066455eb1efd572c85b78cc33 license=usr/src/cmd/cmd-inet/usr.bin/ftp/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:61d26282abb88f8ea077beaf557562553eb71bcd53f680b455e5037ff0734d11 pkg.content-hash=gzip:sha512t_256:57abdc00a4007ef82a26d3633f4e377e5a64dd96cb88d2065f0f90f2349284e1 pkg.csize=923 pkg.size=1829
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library/security/gss@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

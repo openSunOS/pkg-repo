@@ -1,0 +1,17 @@
+set name=pkg.fmri value=pkg://opensun/diagnostic/powertop@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="PowerTOP tool"
+set name=pkg.description value="PowerTOP tool"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file ca41a5cd610741f199b0289e1cc3d86b754fff47 chash=b1cae2699011b435c103159d8f16988904f28411 elfarch=i386 elfbits=64 elfhash=d1a4675c0902c877ff6501c5ad6de9db8e3a16ec group=bin mode=0555 owner=root path=usr/bin/powertop pkg.content-hash=gelf:sha512t_256:f5a1c01a94c907c0b98bb6858275bc927cad03fdd377580dcc1ec660690a5c32 pkg.content-hash=gelf.unsigned:sha512t_256:f5a1c01a94c907c0b98bb6858275bc927cad03fdd377580dcc1ec660690a5c32 pkg.content-hash=file:sha512t_256:2af3f700fa6b39ad7114365ccf743a6f8d824a25d97c298586f1a3323007b9c8 pkg.content-hash=gzip:sha512t_256:8072f41f8ad65749571607d31d9fa9b8c92bb1b2aa5cc3864a8e46870179325c pkg.csize=23701 pkg.size=59760
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 39230006882ea5b9c45d93eac6fd2e4ec50010e0 chash=efe0ad5e78197b49c73ba1d131e0c58d0842b72f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/powertop.8 pkg.content-hash=file:sha512t_256:e5b954f001804d8b0b18ac96e9f870b5fa797a8bc85c908878ebfcf0982f3db8 pkg.content-hash=gzip:sha512t_256:aa73b4105e48a0bc3e99d9767f77bf95918c357923f2950c6a0c8a0127b19225 pkg.csize=2563 pkg.size=5941 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="PowerTOP tool" hotline="Please contact your local service provider" name="PowerTOP tool" pkg=SUNWpowertop vendor=Illumos version=11.11,REV=2009.11.11
+license 12549569098cbb0efa8a4aa91f5f38068791fe42 chash=715782c2e0eff77fa7b2cd77b867906d537013f8 license=usr/src/cmd/powertop/common/COPYING pkg.content-hash=file:sha512t_256:e95d385f22a47a8be72f38ceaf373778718e86d5cf1870fd151247d3fd72f666 pkg.content-hash=gzip:sha512t_256:fd5ee63dcc54e6fdd8999aa526c97359de185a65e64e0b677cedb80234d9a317 pkg.csize=6839 pkg.size=17989
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/developer/dtrace@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

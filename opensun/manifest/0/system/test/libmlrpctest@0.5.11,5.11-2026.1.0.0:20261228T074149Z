@@ -1,0 +1,32 @@
+set name=pkg.fmri value=pkg://opensun/system/test/libmlrpctest@0.5.11,5.11-2026.1.0.0:20261228T074149Z
+set name=pkg.summary value="Libmlrpc Unit Test Suite"
+set name=pkg.description value="Unit Tests for libmlrpc and its consumers"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests
+file 9beaaa1684af75e860e169fbc8f975a6e057782e chash=82bfb4bf514b8f12d501f64acf66f22145333da0 group=bin mode=0444 owner=root path=opt/libmlrpc-tests/README pkg.content-hash=file:sha512t_256:d025d4bbe3360a12ce539d929870cb4f29a12d1c17bb33724b02834e3fdd0124 pkg.content-hash=gzip:sha512t_256:cf9d52f2c6b8015a0217802ee75a6f0f9c6cac630634396519504a8e564dc52a pkg.csize=1271 pkg.size=2840
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/bin
+file ae09049ecdf49c7af3a95cf5a4b749e134012e26 chash=6c8a3c8cc5c1ce369c4ecee9dae90ad2e0720c6f group=bin mode=0555 owner=root path=opt/libmlrpc-tests/bin/libmlrpctest pkg.content-hash=file:sha512t_256:d86f0ad2c2c87391ea23835ea1775e2bb7945d9acc0e7c5a2c485863a760986c pkg.content-hash=gzip:sha512t_256:7ac3f8caae169fe91761b90522914b1fba03bb1bbe945a095a9de635d232ca69 pkg.csize=639 pkg.size=1117
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/cfg
+file 4f5c98137e80b3b8e264fde410570d414a95399c chash=e1208255a2253746d34311f1de9bea076e1b9980 group=bin mode=0644 owner=root path=opt/libmlrpc-tests/cfg/krb5_pac.config pkg.content-hash=file:sha512t_256:75ff2c7f4d04fdeb60d72c60d90d6f885c723eda27143e0ddb063d1b9febc785 pkg.content-hash=gzip:sha512t_256:86a9c467e66c9ca72c1e533d622e95b81e9e4a62d35955fc67024b80c0b098aa pkg.csize=481 pkg.size=733
+file 47dca4231a95a4fbcdc742e9983887c2d880cee3 chash=087d592acc7aa410d92c4b7b4cb8c8acb3a6f83f group=bin mode=0644 owner=root path=opt/libmlrpc-tests/cfg/samlogon.config pkg.content-hash=file:sha512t_256:04b937b54900f97f3929e4f3497c112d3246b49537f019b9699ff4509d0b8afb pkg.content-hash=gzip:sha512t_256:14437834f3bf56374a3ad656fef96772a7b27f6501c16040d9c3f1557382f1e3 pkg.csize=588 pkg.size=1009
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/runfiles
+file 473d964952160fd9375fc4ab08bf8c859caff67d chash=4e900feb1e624c328e5f90f5782d935da477c53a group=bin mode=0444 owner=root path=opt/libmlrpc-tests/runfiles/default.run pkg.content-hash=file:sha512t_256:50171a35191619d50fef842a4d8800f73ec1ffd3869edd581db8a8ff08de879f pkg.content-hash=gzip:sha512t_256:0aea6b60f240ddb20f5797808663ba6e916047bc27361a965df00b5bf7eabda7 pkg.csize=443 pkg.size=748
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/tests
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/tests/netrlogon
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/tests/netrlogon/krb5_pac_tests
+file ffa268d7b8913c3e2ea5df33e956008970b868e3 chash=8fa3a8c30df198424e228d45c20cb5d7d0258930 group=bin mode=0444 owner=root path=opt/libmlrpc-tests/tests/netrlogon/krb5_pac_tests/krb5_pac.bin pkg.content-hash=file:sha512t_256:57447c3237b33662dfd5f776852deb62320f839cac40edfc3ee34ba8bdb588be pkg.content-hash=gzip:sha512t_256:ac72b9208a1da7d00b1555e830aff4e980d933f99db0201ef1da681c64f202e1 pkg.csize=2017 pkg.size=6856
+file 2a685d9b45365e9a28701cb1355dab66f04985f2 chash=161b0e28ea869f0b798b0ab6621133a7eda2c364 elfarch=i386 elfbits=32 elfhash=baa1c85120d23729e88162ced60a6022e544adf8 group=bin mode=0555 owner=root path=opt/libmlrpc-tests/tests/netrlogon/krb5_pac_tests/krb5_pac_decode pkg.content-hash=gelf:sha512t_256:fd58612d5ff379b92941000a962a2ee1df15568ffeace8db972b81b0b17887c6 pkg.content-hash=gelf.unsigned:sha512t_256:fd58612d5ff379b92941000a962a2ee1df15568ffeace8db972b81b0b17887c6 pkg.content-hash=file:sha512t_256:fccef2c22e651091a9807dec42934f4706feac50b11c7961732218d07dbb6e7c pkg.content-hash=gzip:sha512t_256:a5a8587d893ad3a75bd9c3808c58c1c87c44c7f6caf72bcd9e84cbc4e2320194 pkg.csize=4265 pkg.size=12956
+file 013ea31ac04f9593955bc8ec3cdd5b48c635b5bb chash=d3f9060c95658c72de11b53be95f88c4624cc9a9 group=bin mode=0555 owner=root path=opt/libmlrpc-tests/tests/netrlogon/krb5_pac_tests/run_krb5_pac_tests pkg.content-hash=file:sha512t_256:7c63f9d89c5a4a4a5d4860590df0d16789df1b65b4d3a99bdd5bd76f42e812f9 pkg.content-hash=gzip:sha512t_256:bce569a781825064317bff635829d3ca0c7517481f93fbc0a2cf6797d7fde789 pkg.csize=437 pkg.size=675
+dir group=bin mode=0755 owner=root path=opt/libmlrpc-tests/tests/netrlogon/samlogon_tests
+file 19f8efef317954feb0582eda06240e855e93d6bf chash=381e93361e26fdd25b2b79a2a13ba3a52528077a group=bin mode=0555 owner=root path=opt/libmlrpc-tests/tests/netrlogon/samlogon_tests/run_samlogon_tests pkg.content-hash=file:sha512t_256:a0fe84186bb28cec787938a85aa397f70bd85fd85c9154294193d50bc36cb29f pkg.content-hash=gzip:sha512t_256:9cd3cc2bf79e1b6d5c3844a67c050e423be06ac2ef647216be404120ebb4c99f pkg.csize=495 pkg.size=770
+file eebef215965d3071dcb438d28b97bd61ce4ed697 chash=5933fa469ec500b8555b1ee1b801bf3bdd1d4f65 elfarch=i386 elfbits=32 elfhash=2a4dcafadbac062d12a0125fac4d4926a44dbf80 group=bin mode=0555 owner=root path=opt/libmlrpc-tests/tests/netrlogon/samlogon_tests/samlogon pkg.content-hash=gelf:sha512t_256:2fd9b4a12acc89f4cae7db69dea5213a7b734da05ca6a4e6bbfaeda13195b5b2 pkg.content-hash=gelf.unsigned:sha512t_256:2fd9b4a12acc89f4cae7db69dea5213a7b734da05ca6a4e6bbfaeda13195b5b2 pkg.content-hash=file:sha512t_256:93cc88798b6ce29eb194d4306a7885360a677dfefccfe56ffc436a0a6b9c56f0 pkg.content-hash=gzip:sha512t_256:e942a7763fd982191798fb458f62595e05c5b5714e6b7ac5cbc78624f17eae88 pkg.csize=5983 pkg.size=17328
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/file-system/smb@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=service/file-system/smb type=require
+depend fmri=system/test/testrunner type=require

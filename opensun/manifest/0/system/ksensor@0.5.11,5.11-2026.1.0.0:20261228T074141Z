@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/system/ksensor@0.5.11,5.11-2026.1.0.0:20261228T074141Z
+set name=pkg.summary value="Kernel Sensor Framework"
+set name=pkg.description value="Kernel Sensor Framework"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c4d644056cb58a445162842ee5137928ae4069c4 chash=f0c3f8c1b74587a3a4edcb45be0254cfbc97ca7c elfarch=i386 elfbits=64 elfhash=1763e88082021462ff7d8951fffb455397c40a72 group=sys mode=0755 owner=root path=kernel/drv/amd64/ksensor pkg.content-hash=gelf:sha512t_256:13d2250c7ea648f835e48495b653d64594669bdec6e42f0c377b5c0fcf7c4a2e pkg.content-hash=gelf.unsigned:sha512t_256:13d2250c7ea648f835e48495b653d64594669bdec6e42f0c377b5c0fcf7c4a2e pkg.content-hash=file:sha512t_256:55db008f84f69e64df9ae1ec755f67e7e965adf1daebaf58e2680370b70b34db pkg.content-hash=gzip:sha512t_256:44fa2732114aa9542eed2a5fe3374ab5717b89312df982f46fb9c8f31124ff5a pkg.csize=2309 pkg.size=7808 reboot-needed=true variant.opensolaris.zone=global
+file 34e77ad3626567d33b06b22c9296ca031db2ec40 chash=93f881c6dac78ce0e4f8c04a0a0cc7631a954b7a group=sys mode=0644 owner=root path=kernel/drv/ksensor.conf pkg.content-hash=file:sha512t_256:7751a9ec2dce9d6ba25dd7f6ffe0d2134bc7f72189422c31b08c4800f2ba64cc pkg.content-hash=gzip:sha512t_256:35b1516fd5f884ecbc944f6c0042c35474d9a99ad96b3b5449a7f66088d538a0 pkg.csize=429 pkg.size=684 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+file d05c5045762efc8a55cf4ee6128cc0e6d9824a4a chash=f401e633aff8b09743bc34c2bfe1758839cef9a2 group=bin mode=0644 owner=root path=usr/include/sys/sensors.h pkg.content-hash=file:sha512t_256:518f341b8a6f3cc0ee853e3107e8c066f3973d07988a97955d36a46c475e498e pkg.content-hash=gzip:sha512t_256:ef456237e8ad5fb25ae3b03c7026d21392ce1c7666daffdc26d7f6688241f926 pkg.csize=1749 pkg.size=4279
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod variant.opensolaris.zone=global
+file 2dac2c8bd6c19dc272883e4fe666790a4a563f3c chash=9f828e44f5f964452750fdd0ce174e55251ea9bf elfarch=i386 elfbits=32 elfhash=99fbd73a9063dbeaa6e43b99755ae0b12065024a group=sys mode=0755 owner=root path=usr/lib/devfsadm/linkmod/SUNW_sensor_link.so pkg.content-hash=gelf:sha512t_256:614a1faa02e4d249f6e4fdd5c92fcb8327b64f78c4d953993ebf54f8d4f72c38 pkg.content-hash=gelf.unsigned:sha512t_256:614a1faa02e4d249f6e4fdd5c92fcb8327b64f78c4d953993ebf54f8d4f72c38 pkg.content-hash=file:sha512t_256:da68c46f1e8a797f3f4fecd3e0ec1831735e1e8245b6d75b2d93286ef7631c63 pkg.content-hash=gzip:sha512t_256:12b4671c2be354818026507f289362f809517db6e21e269fd141ff63557059a8 pkg.csize=3012 pkg.size=12056 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 928aacfcb33be87b5563e811d336807e02fafaec chash=c2ce92a6a82114d782480f02f02768bff61c9738 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ksensor.4d pkg.content-hash=file:sha512t_256:23ff33f3c3f7cf8a880d1e6de32bfcce746bd70f8e1a65fdbf5a35276467e8c3 pkg.content-hash=gzip:sha512t_256:cfa9f2f79afba3931aff0aee75471437f52134792dc83d2d46eaed40a6a4eea3 pkg.csize=674 pkg.size=1177 restart_fmri=svc:/system/update-man-index:default
+driver name=ksensor
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

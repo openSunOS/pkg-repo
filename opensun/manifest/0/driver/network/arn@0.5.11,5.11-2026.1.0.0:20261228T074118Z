@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/arn@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Atheros IEEE 802.11 Wireless NIC Driver"
+set name=pkg.description value="Atheros AR9xxx 802.11 Wireless NIC Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 6f1ba40c2387acac0ff522d4cdf055816aa0617a chash=d0ba7df5a641c0f2d6e9d8d5f417aa1d584ed189 elfarch=i386 elfbits=64 elfhash=8decaeb6157126eabc2a373c0fc4560eae217d6d group=sys mode=0755 owner=root path=kernel/drv/amd64/arn pkg.content-hash=gelf:sha512t_256:f26422f54ef973376c9963fb25e8dc0f0e13cdd4a1214111eaa84dbb906e3ff0 pkg.content-hash=gelf.unsigned:sha512t_256:f26422f54ef973376c9963fb25e8dc0f0e13cdd4a1214111eaa84dbb906e3ff0 pkg.content-hash=file:sha512t_256:585392e599b79bbf2e9b08a3f4b3393f8fd90264f3360e5a58e2e3f1ffc1efa9 pkg.content-hash=gzip:sha512t_256:6f9d3b094b16a2201f8dee168c0268978710834af9284f404d7f05d1614c2a7c pkg.csize=114259 pkg.size=333952 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 8cc335a39bcb2447e92f03386302813ba96816fb chash=167530efc99684c09c1d2e01168f1afd24e9ee4a facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/arn.4d pkg.content-hash=file:sha512t_256:121c1a4dbf3c8fba1e0e2b26237aaba0844124c51cb815f7f37137157d27c3d0 pkg.content-hash=gzip:sha512t_256:c02e27aab7ca290f2bb58b08f14bf1edab313983914004f08ae0e409b178ddd3 pkg.csize=1137 pkg.size=2210 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex168c,2a alias=pciex168c,2b clone_perms="arn 0666 root sys" name=arn perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Atheros AR9xxx 802.11 Wireless NIC Driver" hotline="Please contact your local service provider" name="Atheros IEEE 802.11 Wireless NIC Driver" pkg=SUNWarn vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license bcb5fecd8a47b910cc4bc49128b0355cbfec9ef3 chash=1b5c3264d89d61fc47ddcb6efc3fa9b32989260c license=usr/src/uts/common/io/arn/LICENSE pkg.content-hash=file:sha512t_256:4ae3b2f7e1b7c027085f76d96d89dcf49c31a97649cd939eadfb88d3c077f275 pkg.content-hash=gzip:sha512t_256:a84360b1aa7a4705e2440a25fa4490e8bbf0105d47f967cf0255a6c9a1522079 pkg.csize=578 pkg.size=2527
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

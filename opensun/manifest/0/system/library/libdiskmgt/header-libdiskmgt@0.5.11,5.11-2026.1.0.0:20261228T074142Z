@@ -1,0 +1,14 @@
+set name=pkg.fmri value=pkg://opensun/system/library/libdiskmgt/header-libdiskmgt@0.5.11,5.11-2026.1.0.0:20261228T074142Z
+set name=pkg.summary value="libdiskmgt private header file pkg"
+set name=pkg.description value="libdiskmgt private header file pkg"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file 4fb3ccb52e86278cac772ac5936c5bcd20a3a9ce chash=cf388123e92d2e87570dbd938caecd3d01c62948 group=bin mode=0644 owner=root path=usr/include/libdiskmgt.h pkg.content-hash=file:sha512t_256:188dcd3705297789883153da43f0768d46619aa6bc8eb0426dbc93e48c732ee8 pkg.content-hash=gzip:sha512t_256:aece26afb4a124104e16682a9a01099d120875374372f935c0ac779df32f8633 pkg.csize=5774 pkg.size=16695
+legacy arch=i386 category=system desc="libdiskmgt private header file pkg" hotline="Please contact your local service provider" name="libdiskmgt private header file pkg" pkg=SUNWldskint vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

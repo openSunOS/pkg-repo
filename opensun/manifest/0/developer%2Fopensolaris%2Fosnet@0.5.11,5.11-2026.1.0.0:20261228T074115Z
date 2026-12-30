@@ -1,0 +1,12 @@
+set name=pkg.fmri value=pkg://opensun/developer/opensolaris/osnet@0.5.11,5.11-2026.1.0.0:20261228T074115Z
+set name=pkg.summary value="Dependencies required to build the illumos-gate."
+set name=pkg.description value="Dependencies required to build the illumos-gate."
+set name=info.classification value="org.opensolaris.category.2008:Development/Distribution Tools"
+set name=variant.arch value=i386
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=developer/astdev type=require
+depend fmri=developer/build/make type=require
+depend fmri=developer/build/onbld type=require
+depend fmri=developer/object-file type=require
+depend fmri=system/header type=require

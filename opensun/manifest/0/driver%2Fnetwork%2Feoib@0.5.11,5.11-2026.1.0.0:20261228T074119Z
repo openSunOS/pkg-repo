@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/eoib@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="Solaris Ethernet over InfiniBand"
+set name=pkg.description value="Solaris Drivers for Ethernet over InfiniBand"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 744cdc5cd4671d5896e1839e8834b7be8e555cd5 chash=8c8991a6368e08cb6940119e7257ba785f139518 elfarch=i386 elfbits=64 elfhash=3218df73950c859639a2cb6dc9663b6154eaf764 group=sys mode=0755 owner=root path=kernel/drv/amd64/eibnx pkg.content-hash=gelf:sha512t_256:d9ffca8e6ae20f5f0b342ab83f7161f5bb0f1609585a509d76c2daadcb95812b pkg.content-hash=gelf.unsigned:sha512t_256:d9ffca8e6ae20f5f0b342ab83f7161f5bb0f1609585a509d76c2daadcb95812b pkg.content-hash=file:sha512t_256:43c9a8f8b79e69bc7ac521c6011455ba54571d2d9cc9917b914d9c0eaae1bbfe pkg.content-hash=gzip:sha512t_256:604d480e9845b24fe8df2a1d607b5b32633bc9d3cdb4cb144010a2713c871bf9 pkg.csize=34479 pkg.size=89480 reboot-needed=true variant.opensolaris.zone=global
+file 05f659f4fc91252b2df2585a5b9fbd0ca364b986 chash=14768b63f4fe5a44a0e3aac09024c2d6e469dfaa elfarch=i386 elfbits=64 elfhash=f0d84c8163df684b87d6416515549624451c06cf group=sys mode=0755 owner=root path=kernel/drv/amd64/eoib pkg.content-hash=gelf:sha512t_256:aff89d0d2f0e878b50ef02edfe378975f725a0aa61588da65389786441aa429f pkg.content-hash=gelf.unsigned:sha512t_256:aff89d0d2f0e878b50ef02edfe378975f725a0aa61588da65389786441aa429f pkg.content-hash=file:sha512t_256:bdf3545dceff8df5ca3bcedcf8c13b5b1d33d9244f5a230f6d5409636e5a1dc2 pkg.content-hash=gzip:sha512t_256:20d2c1fbb46d38023041faf432c3c4eded99511ea6c7e96ab706bbe21226c267 pkg.csize=62778 pkg.size=176264 reboot-needed=true variant.opensolaris.zone=global
+file 70068f4431a9cf60eefa351a641cf0f81e65f11d chash=45e0f2f69d9c8c281df51c0cf3d46acef2c13cca group=sys mode=0644 owner=root path=kernel/drv/eibnx.conf pkg.content-hash=file:sha512t_256:f4dda9c787e4b00707d63667a28ad8c5d06323da1be6754d4c77b47c504fce05 pkg.content-hash=gzip:sha512t_256:8128162b29a3c6071fda35da8befdb311e89d09af56b8124e2774955923417e0 pkg.csize=565 pkg.size=972 variant.opensolaris.zone=global
+driver name=eibnx perms="* 0666 root sys"
+driver clone_perms="eoib 0666 root sys" name=eoib perms="* 0666 root sys"
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

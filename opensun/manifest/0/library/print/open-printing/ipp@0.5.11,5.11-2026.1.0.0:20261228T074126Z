@@ -1,0 +1,94 @@
+set name=pkg.fmri value=pkg://opensun/library/print/open-printing/ipp@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="FSG Open Printing API IPP Print Service Module"
+set name=pkg.description value="Client side support for communicating with IPP based print servers"
+set name=info.classification value=org.opensolaris.category.2008:System/Printing
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=lp mode=0755 owner=root path=usr/lib/print
+link path=usr/lib/print/libhttp-core.so target=./libhttp-core.so.1
+file 91e59483da1a8e597d32076cb1bbdedbcee511d9 chash=a01bab42d02b0cae2d5b762451a7a8af7563564d elfarch=i386 elfbits=32 elfhash=cf9a89bb80135c129818ba018b7fb62ecdec3c54 group=bin mode=0755 owner=root path=usr/lib/print/libhttp-core.so.1 pkg.content-hash=gelf:sha512t_256:ba7b6a985bb8ea65ef303b5fcf1c88f590a18c74d948587fef52437950f64912 pkg.content-hash=gelf.unsigned:sha512t_256:ba7b6a985bb8ea65ef303b5fcf1c88f590a18c74d948587fef52437950f64912 pkg.content-hash=file:sha512t_256:75864abc28e7145be707bf4736c7e127accee5829902ceb773f99a2fa3764129 pkg.content-hash=gzip:sha512t_256:902ddd0435443fd25ac6b249e525ce8cce37b959e67bffa02b43eb748363983d pkg.csize=16110 pkg.size=34656
+link path=usr/lib/print/psm-http.so target=./psm-ipp.so
+link path=usr/lib/print/psm-ipp.so target=./psm-ipp.so.1
+file c6e3ab40992554ac164da5ca80bf295f105587ba chash=d9cd95c4bd4ee16f53cae5352ccafce360a33b4b elfarch=i386 elfbits=32 elfhash=7b5ee1c45e8d6fac1b780e50a5d2e539ed362162 group=bin mode=0755 owner=root path=usr/lib/print/psm-ipp.so.1 pkg.content-hash=gelf:sha512t_256:61199756c8482f4719bd2a335af4c1af7bccc320c42462f3533cf92f44981925 pkg.content-hash=gelf.unsigned:sha512t_256:61199756c8482f4719bd2a335af4c1af7bccc320c42462f3533cf92f44981925 pkg.content-hash=file:sha512t_256:9ffdc1a5dfd0018a320bbc1adc10551c4264c05b2bd2590344159cd5fba6f599 pkg.content-hash=gzip:sha512t_256:5c49196f726b5d1b08289ec4b4d505ce19ce3d1f7766bec93f80c653733fe73f pkg.csize=20585 pkg.size=53740
+dir group=bin mode=0755 owner=root path=usr/share/man
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddBoolean.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddCollection.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddDatetime.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddInteger.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddMetadata.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddRange.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddResolution.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListAddString.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListDelete.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListFind.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListFree.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListFromString.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetBoolean.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetCollection.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetDatetime.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetInteger.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetMetadata.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetNext.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetRange.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetResolution.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetString.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListGetValue.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiAttributeListToString.3papi restart_fmri=svc:/system/update-man-index:default target=papiAttributeListAddValue.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobCancel.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobFree.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobGetAttributeList.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobGetId.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobGetJobTicket.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobGetPrinterName.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobHold.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobListFree.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobModify.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobMove.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobPromote.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobQuery.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobRelease.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobRestart.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobStreamClose.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobStreamOpen.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobStreamWrite.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobSubmitByReference.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiJobValidate.3papi restart_fmri=svc:/system/update-man-index:default target=papiJobSubmit.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiLibrarySupportedCalls.3papi restart_fmri=svc:/system/update-man-index:default target=papiLibrarySupportedCall.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterAdd.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterDisable.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterEnable.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterFree.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterGetAttributeList.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterListFree.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterListJobs.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterModify.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterPause.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterPurgeJobs.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterQuery.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterRemove.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiPrinterResume.3papi restart_fmri=svc:/system/update-man-index:default target=papiPrintersList.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceDestroy.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetAppData.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetAttributeList.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetEncryption.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetPassword.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetServiceName.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetStatusMessage.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceGetUserName.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceSetAppData.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceSetAuthCB.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceSetEncryption.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceSetPassword.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+link facet.doc.man=true path=usr/share/man/man3papi/papiServiceSetUserName.3papi restart_fmri=svc:/system/update-man-index:default target=papiServiceCreate.3papi
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4
+legacy arch=i386 category=system desc="Client side support for communicating with IPP based print servers" hotline="Please contact your local service provider" name="FSG Open Printing API IPP Print Service Module" pkg=SUNWpsm-ipp vendor=Illumos version=11.11.0,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license bb4036dd3c56a46f525ce7fd4d859589f621eb51 chash=6de2be604b4c13ddc688e9090c5eb886f2356c52 license=usr/src/lib/print/libhttp-core/common/LICENSE.txt pkg.content-hash=file:sha512t_256:8acbbbdd6203b8fc3b8886730d6775551b54d9ae77a219399da713e90733ccef pkg.content-hash=gzip:sha512t_256:75543ed48f7c84320e19b46defd204c3b29cb3c9555fe1a2642c5dcc57a56704 pkg.csize=13098 pkg.size=48724
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/library/print/open-printing@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/print/lp/ipp/libipp@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/system/kernel/cpu-counters@0.5.11,5.11-2026.1.0.0:20261228T074140Z
+set name=pkg.summary value="CPU Performance Counter driver"
+set name=pkg.description value="Kernel support for CPU Performance Counters"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file a916b0e41853ab4f6e49508c5c829ea7f60626c5 chash=367859a8f9c3fc94115a2f6d995fe4b78be189f7 elfarch=i386 elfbits=64 elfhash=60dfae3032349d03b4ab3c16e1a85dea01cd3310 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/cpc pkg.content-hash=gelf:sha512t_256:8f0393b84d698b5073081e21f8d0ca8ab0d6f8fac8b32465a451e102287e38b8 pkg.content-hash=gelf.unsigned:sha512t_256:8f0393b84d698b5073081e21f8d0ca8ab0d6f8fac8b32465a451e102287e38b8 pkg.content-hash=file:sha512t_256:29cf1859fe4a4d86daddd3f16a0183a5f37b0cb0aa7cff5136b3d905df509697 pkg.content-hash=gzip:sha512t_256:aa8969e6c4040ef2000b3d511424b6c57f57350d751276a3d9c36253bf2ea1b1 pkg.csize=17762 pkg.size=28272 reboot-needed=true variant.opensolaris.zone=global
+file 823bcd4bf064608567ee5696343d503c63a22020 chash=a424b05039cc6da049ac65b2038c0cc2aad1eafb group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/cpc.conf pkg.content-hash=file:sha512t_256:fae4c94a99991be51299ba268cd0834d789b45a510c479156a4f62c5f19b36bf pkg.content-hash=gzip:sha512t_256:58a8337ea80617a4032cdbba4257e537ba193666cf01be3a4e5657ee7413be03 pkg.csize=573 pkg.size=962 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/sys variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/sys/amd64 variant.opensolaris.zone=global
+hardlink path=platform/i86pc/kernel/sys/amd64/cpc target=../../drv/amd64/cpc variant.opensolaris.zone=global
+driver name=cpc perms="shared 0666 root sys"
+legacy arch=i386.i86pc category=system desc="Kernel support for CPU Performance Counters" hotline="Please contact your local service provider" name="CPU Performance Counter driver" pkg=SUNWcpc.i vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

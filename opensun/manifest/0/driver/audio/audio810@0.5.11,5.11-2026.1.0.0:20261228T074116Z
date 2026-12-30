@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audio810@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="SUNW W1100z & W2100z Audio Drivers"
+set name=pkg.description value="SunOS audio device driver for W1100z & W2100z workstations"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=info.keyword value=audioi810
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file ecf04a5638bf4f62355e91132b8e8a85de227c47 chash=2c090bc96ef39a419c9f2a36b637f8f54e0f6bcc elfarch=i386 elfbits=64 elfhash=6fba3a326980bb63dd8e24d7d902867f64551aeb group=sys mode=0755 owner=root path=kernel/drv/amd64/audio810 pkg.content-hash=gelf:sha512t_256:87b9b7224cdef76b99660a2e75fb1fd1c6bd15a3921a5a059562de14d508c6e1 pkg.content-hash=gelf.unsigned:sha512t_256:87b9b7224cdef76b99660a2e75fb1fd1c6bd15a3921a5a059562de14d508c6e1 pkg.content-hash=file:sha512t_256:654db12d542041ec246648db7b4af7c01b7eb8e31d77d280b1db7d37b7f98c47 pkg.content-hash=gzip:sha512t_256:443aa7bcd92b69b55d9e732cae7ff6a7bd264d0a6ca663374f15b6b06a2495bf pkg.csize=7266 pkg.size=21464 reboot-needed=true variant.opensolaris.zone=global
+file b12561b5911f7c8ce98389dbca155ca8ff1cd0e8 chash=02bc8b3bbe74872afbbe3b882c3124d5cd681eba group=sys mode=0644 original_name=SUNWad810:kernel/drv/audio810.conf owner=root path=kernel/drv/audio810.conf pkg.content-hash=file:sha512t_256:a34a8164b96a68e55727e20c7bf1cacbe43120d95d1d4bcb21b005297ce3ce9c pkg.content-hash=gzip:sha512t_256:4cee0394a7665137b8914c9215605e65d1e257fef21793c48fffd5028a83d4be pkg.csize=1289 pkg.size=2772 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file bba5ed7d31badac0d7f80571f43455dd87babb90 chash=5d1eaf8fb1a92fb4a902ad653109070982b3b5b1 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audio810.4d pkg.content-hash=file:sha512t_256:fd283873106b2897be911fbd577af45067825b9d0eadbce6b19ff70830c96430 pkg.content-hash=gzip:sha512t_256:1faf02a98584044f2a767672062ed8cf66a9cfffcf3dae16dd4fdd9c84002cad pkg.csize=1146 pkg.size=2099 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1022,7445 alias=pci1022,746d alias=pci1039,7012 alias=pci10de,3a alias=pci10de,59 alias=pci10de,6a alias=pci10de,8a alias=pci10de,da alias=pci10de,ea alias=pci10de,1b1 alias=pci10de,26b alias=pci8086,2415 alias=pci8086,2425 alias=pci8086,2445 alias=pci8086,2485 alias=pci8086,24c5 alias=pci8086,24d5 alias=pci8086,25a6 alias=pci8086,266e alias=pci8086,2698 alias=pci8086,27de alias=pci8086,7195 name=audio810
+legacy arch=i386 category=system desc="SunOS audio device driver for W1100z & W2100z workstations" hotline="Please contact your local service provider" name="SUNW W1100z & W2100z Audio Drivers" pkg=SUNWad810 vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

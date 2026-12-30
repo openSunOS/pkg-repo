@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/atge@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="Atheros/Attansic L1E Gigabit Ethernet 10/100/1000 Base (AR8121/AR8113)"
+set name=pkg.description value="Atheros/Attansic L1E Gigabit Ethernet"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 57048cd0ba0ecfad80ff27cc6033ec2053e53827 chash=dea7be7ab6da54df6d1ff8bd2963b3b4b827ad75 elfarch=i386 elfbits=64 elfhash=9d29acd70f28f8d7779146e474525c6189019ac5 group=sys mode=0755 owner=root path=kernel/drv/amd64/atge pkg.content-hash=gelf:sha512t_256:3ff37c3a25d1f198e64dca8024d191fd3a77018d78a80b4dfe65641912b37c9a pkg.content-hash=gelf.unsigned:sha512t_256:3ff37c3a25d1f198e64dca8024d191fd3a77018d78a80b4dfe65641912b37c9a pkg.content-hash=file:sha512t_256:f9200fff308b01c6d7036c6cba2fdab1cfe3d70cac896341b4c935a5d87bc23a pkg.content-hash=gzip:sha512t_256:3c02e377a1807c564504c5a826beeb7318b2b86df77348ba9e32f000c948b973 pkg.csize=24759 pkg.size=75464 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ae3b1e03d5c89c6337c7f39226f71113744a6c6e chash=e4aa68aea8a62fced270b46e9c81827a5408dacc facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/atge.4d pkg.content-hash=file:sha512t_256:e122c347d1f09cab5419b62e1706e111326f1217547f2c2aa81e3a0e589d389d pkg.content-hash=gzip:sha512t_256:4f4193eed70d7db07585c4cc9793f718eb0f6a8aab99d640e09d95c7e0b72a33 pkg.csize=1376 pkg.size=2947 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1969,1026 alias=pciex1969,1048 alias=pciex1969,1062 alias=pciex1969,1063 alias=pciex1969,1073 alias=pciex1969,1083 alias=pciex1969,2060 alias=pciex1969,2062 name=atge
+legacy arch=i386 category=system desc="Atheros/Attansic L1E Gigabit Ethernet" hotline="Please contact your local service provider" name="Atheros/Attansic L1E Gigabit Ethernet 10/100/1000 Base (AR8121/AR8113)" pkg=SUNWatge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

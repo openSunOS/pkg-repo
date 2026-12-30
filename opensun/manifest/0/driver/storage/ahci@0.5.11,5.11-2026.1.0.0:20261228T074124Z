@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/ahci@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="Advanced Host Controller Interface (AHCI) SATA HBA Driver"
+set name=pkg.description value="Advanced Host Controller Interface (AHCI) SATA HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 4bdecf6955438817094acf357e146f0c84d2a336 chash=233fa40c754ec9fe7f42946aa8a1bfbf906a67c7 elfarch=i386 elfbits=64 elfhash=13dcca1ff4ca73fcb7e55938b0b2d4d23d19eb8f group=sys mode=0755 owner=root path=kernel/drv/amd64/ahci pkg.content-hash=gelf:sha512t_256:f51c86a8f8f7f51c91853970a27b89ace43d78f513a10104781a3a241dfb12c3 pkg.content-hash=gelf.unsigned:sha512t_256:f51c86a8f8f7f51c91853970a27b89ace43d78f513a10104781a3a241dfb12c3 pkg.content-hash=file:sha512t_256:cf488a3c2bd94f3a71518d932d0bd91ab23334835e60d353cdfba2dc86e27b85 pkg.content-hash=gzip:sha512t_256:3e7dd09525545c23b4d29bd3ef2c478026df68b2ac2545122cfa663f8fcabf0e pkg.csize=47700 pkg.size=149192 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/ahci variant.opensolaris.zone=global
+file 1aee2380fff579da44a5569035387aa334f2a3da chash=bbdd0970460f12b303f778feec09471e78059945 elfarch=i386 elfbits=32 elfhash=1ef0e1e6076379663b5008b3934face9a68a7839 group=bin mode=0555 owner=root path=usr/lib/ahci/ahciem pkg.content-hash=gelf:sha512t_256:92b433634d73b25b0301e3688137fcf4994d6232b30318b4ccd327736a6fede8 pkg.content-hash=gelf.unsigned:sha512t_256:92b433634d73b25b0301e3688137fcf4994d6232b30318b4ccd327736a6fede8 pkg.content-hash=file:sha512t_256:99fdc4e23f04ccac6d3f94a91bc9cc7f1795808d78992c5bafc82eac7d39ad6c pkg.content-hash=gzip:sha512t_256:e4c26ed19b8bdccdfba20f638bb5e45c17b4ca1c5fbd968890c6a6af17fb2f01 pkg.csize=5587 pkg.size=13364 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file cf857cd3b81a893e81b8a8442446d93f6c38de9d chash=2ce32b403b008e8e695fd9d91bc8f33bcc59353e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ahci.4d pkg.content-hash=file:sha512t_256:e45a0ba1d5cb0bf95c0f59fe01ca10ebcd1d4be757aca74ebe9b0e03b56a7f07 pkg.content-hash=gzip:sha512t_256:f76e0a20db85d7bb1ad3603a81015b8fdc791e349e495c2717c29cd55e4cfc72 pkg.csize=1371 pkg.size=2815 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci8086,2822,p alias=pci8086,282a,p alias=pciclass,010601 class=scsi-self-identifying name=ahci perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Advanced Host Controller Interface (AHCI) SATA HBA Driver" hotline="Please contact your local service provider" name="Advanced Host Controller Interface (AHCI) SATA HBA Driver" pkg=SUNWahci vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

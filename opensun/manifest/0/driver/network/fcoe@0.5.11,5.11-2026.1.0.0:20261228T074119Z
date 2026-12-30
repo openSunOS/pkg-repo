@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/fcoe@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="Sun FCoE Transport Driver"
+set name=pkg.description value="Sun FCoE (Fibre Channel over Ethernet) Transport Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file a10327865e627698f5807ba75646ff73545a413f chash=67aaa1898def12bd2cfbb060e8e2dfe19bd0fc4d elfarch=i386 elfbits=64 elfhash=2a5764ce9cbc57e707d091eb05018319b7bb1bda group=sys mode=0755 owner=root path=kernel/drv/amd64/fcoe pkg.content-hash=gelf:sha512t_256:23ff108b903e06ccec504c9696b24bea5bf42c725ea93af65edd606268713172 pkg.content-hash=gelf.unsigned:sha512t_256:23ff108b903e06ccec504c9696b24bea5bf42c725ea93af65edd606268713172 pkg.content-hash=file:sha512t_256:66e79dd495d5260987d46cd583481332859aa7513d864bc3edfc18e13ed8c117 pkg.content-hash=gzip:sha512t_256:3bafef504081aca7eae44888359d0fc77ea18edcb32a60c1132d4483fa1b521a pkg.csize=14155 pkg.size=37960 reboot-needed=true variant.opensolaris.zone=global
+file d237d2535ed487181765c7d0b9493e92f112abdd chash=015f44301001378c9769763d6f24b521d3a0266c group=sys mode=0644 owner=root path=kernel/drv/fcoe.conf pkg.content-hash=file:sha512t_256:b6cdc070553398d41a690f30fc708aa17ebbef320157d1661da54e38a54bc4b2 pkg.content-hash=gzip:sha512t_256:7ec535ef76021c4ed4b81fb5462a0a4a9d5e6dc97024086f46251cdf772130d4 pkg.csize=591 pkg.size=1031 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 6d2d228bfa142c5fc3068ba539fc1b803c831a38 chash=e3d430ec89cf1953e7c301119f8707594c7191c7 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/fcoe.4d pkg.content-hash=file:sha512t_256:4a5f1831b900c7e02a88d16fe37569b8dda6dc94610c96b1417264336fc8f35f pkg.content-hash=gzip:sha512t_256:9f713985d7b7036685381bd858459b57bf8a645d911bdc793665a19337fda22e pkg.csize=952 pkg.size=1747 restart_fmri=svc:/system/update-man-index:default
+driver name=fcoe perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Sun FCoE (Fibre Channel over Ethernet) Transport Driver" hotline="Please contact your local service provider" name="Sun FCoE Transport Driver" pkg=SUNWfcoe vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

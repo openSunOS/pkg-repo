@@ -1,0 +1,74 @@
+set name=pkg.fmri value=pkg://opensun/system/storage/sasinfo@0.5.11,5.11-2026.1.0.0:20261228T074148Z
+set name=pkg.summary value="SM-HBA Libraries and CLI"
+set name=pkg.description value="T11 Storage Management HBA API Libraries and CLI"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+file 55e4a88524c7965d9c164b943aff9e9b51444306 chash=0a002f11d8ea69a71ef556234c8ffe3e7afe61e2 group=sys mode=0644 original_name=SUNWsmhba:etc/smhba.conf owner=root path=etc/smhba.conf pkg.content-hash=file:sha512t_256:96b2b954492d1d5bf289802158269c179bf53df5df69c62fa05fb2c40d95a0c1 pkg.content-hash=gzip:sha512t_256:9d238aa73c3018d6d0fa8f77469f9c1d6ac5a492990b0602646678960558878a pkg.csize=662 pkg.size=1199 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/include
+file 8cb2b3ca9fa185af3d6e15a50174e2948bacd593 chash=9f9636e2ed09418e9c12543bcda71cc396dd8b8e group=bin mode=0644 owner=root path=usr/include/smhbaapi.h pkg.content-hash=file:sha512t_256:268d10dcd689974ee057e3a2895ec9a8cad387ad14f83b9fbf3f088901d0c50f pkg.content-hash=gzip:sha512t_256:50493eedd8cfd882aed7f764cb898d9f51013f3e72b63ca9d3c95217f073f26f pkg.csize=4762 pkg.size=18744
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/amd64 variant.opensolaris.zone=global
+link path=usr/lib/amd64/libSMHBAAPI.so target=libSMHBAAPI.so.1 variant.opensolaris.zone=global
+file bfd467d7ae54c4bf06745226a014cec22b57d465 chash=0fca193d3a84aa4893ff6a47a0d8ef5db1371b87 elfarch=i386 elfbits=64 elfhash=94bb555a7a25ee2965fdf767611d1c55570b25d2 group=bin mode=0755 owner=root path=usr/lib/amd64/libSMHBAAPI.so.1 pkg.content-hash=gelf:sha512t_256:67c1851c2f34098fa6c249242e26ba3acfbf90a311b4f68621b6b77bc312400c pkg.content-hash=gelf.unsigned:sha512t_256:67c1851c2f34098fa6c249242e26ba3acfbf90a311b4f68621b6b77bc312400c pkg.content-hash=file:sha512t_256:c9fcb2614ecb51af7d4c77fdfc6276e449c843d2b87c8b120b04a7817f7baba1 pkg.content-hash=gzip:sha512t_256:b303c4f6459eca7d311304b7147a84e13890a973f8a4deb03d3f1b97d8b5c785 pkg.csize=28825 pkg.size=88440 variant.opensolaris.zone=global
+link path=usr/lib/amd64/libsun_sas.so target=libsun_sas.so.1 variant.opensolaris.zone=global
+file 54d100c99688fab3ac4ae13ef833d45c6341d707 chash=be12e1ab223aa8d9446f2f94d2486745dceb5c66 elfarch=i386 elfbits=64 elfhash=7de03d6ee125da18589d84341cbf2d0b8e9b5ffa group=bin mode=0755 owner=root path=usr/lib/amd64/libsun_sas.so.1 pkg.content-hash=gelf:sha512t_256:e03a645d527857be12b3b3c606b2ca06009287b28d52cc0b46e72993f9de1e58 pkg.content-hash=gelf.unsigned:sha512t_256:e03a645d527857be12b3b3c606b2ca06009287b28d52cc0b46e72993f9de1e58 pkg.content-hash=file:sha512t_256:1f640ea19ab3907f058c1c5993c7d8917b3b1c5bf2eb53f7fe9f6bb83cffcd0a pkg.content-hash=gzip:sha512t_256:9e55c8fedb43628e256d1e3b7ccee1d6d5cca1eeef2d959ac6cd1a568fad8148 pkg.csize=44613 pkg.size=117672 variant.opensolaris.zone=global
+link path=usr/lib/libSMHBAAPI.so target=libSMHBAAPI.so.1 variant.opensolaris.zone=global
+file 5dc49a4ca0ef33ae6f2f8ed60115d594af0ab3be chash=c81f9189822e8f65fcc9534318865dfd7bdc806b elfarch=i386 elfbits=32 elfhash=4443a64b329de7399928562654c038c0759058c7 group=bin mode=0755 owner=root path=usr/lib/libSMHBAAPI.so.1 pkg.content-hash=gelf:sha512t_256:6fdd2b97d0fc1ec30c89eb4947d89950ce32d62ec565990d06e3502f188e44cd pkg.content-hash=gelf.unsigned:sha512t_256:6fdd2b97d0fc1ec30c89eb4947d89950ce32d62ec565990d06e3502f188e44cd pkg.content-hash=file:sha512t_256:58dd2fcefc406b243a64b91bcbe7de23245bb6eb96add9248945d660a08d11ae pkg.content-hash=gzip:sha512t_256:95423f7c9408dd508f7995e1f25463f629e89ce897bc66379c5af6c9b8d30132 pkg.csize=30270 pkg.size=92636 variant.opensolaris.zone=global
+link path=usr/lib/libsun_sas.so target=libsun_sas.so.1 variant.opensolaris.zone=global
+file 5ab1bc0123705d7ef4de74233e5a9e9272d7142b chash=cee62361bc4e66abb8cb8ef12f593dfb1d5011c4 elfarch=i386 elfbits=32 elfhash=ee7cac158ac72a9de7d308d511925f3ff8c3c015 group=bin mode=0755 owner=root path=usr/lib/libsun_sas.so.1 pkg.content-hash=gelf:sha512t_256:c6259a3a240b3108d1fb5fca3bd0e1d4620b2209908d39ea5558eacb08bd0f16 pkg.content-hash=gelf.unsigned:sha512t_256:c6259a3a240b3108d1fb5fca3bd0e1d4620b2209908d39ea5558eacb08bd0f16 pkg.content-hash=file:sha512t_256:f1949787ba85d0ac5736b107df3cb116ee168053ee0a8701fe06049b2b6c8e4d pkg.content-hash=gzip:sha512t_256:a83b595d10c110fc5ba42043f1faf5b3108fb6d0b5ef20267d24a4df288f084e pkg.csize=40124 pkg.size=103368 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/sbin variant.opensolaris.zone=global
+file 4eb3074535113dae750590677b07d3872036396c chash=c464dafe39fad988de93829178225d8d887b404a elfarch=i386 elfbits=32 elfhash=50f3ba9d263f46302fbda7315ec17c668b66817d group=bin mode=0555 owner=root path=usr/sbin/sasinfo pkg.content-hash=gelf:sha512t_256:feddc8405b5429fd92bc0561edf04b99430a5a59545dce89430de79d4f0d3aad pkg.content-hash=gelf.unsigned:sha512t_256:feddc8405b5429fd92bc0561edf04b99430a5a59545dce89430de79d4f0d3aad pkg.content-hash=file:sha512t_256:dfbd7334d60c24f646f29c64da918e6f8dfafc2683ab718419fa81c500e1c445 pkg.content-hash=gzip:sha512t_256:4ce27d297bdae14dc6cbbf014c8202ae69fb155450be1fb6abd07ff0c3b4d9f7 pkg.csize=21972 pkg.size=50932 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetAdapterAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetAdapterPortAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetBindingCapability.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetBindingSupport.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetDiscoveredPortAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetFCPhyAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetLUNStatistics.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetNumberofPorts.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetPersistentBinding.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetPhyStatistics.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetPortAttributesByWWN.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetPortType.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetProtocolStatistics.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetSASPhyAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetTargetMapping.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetVendorLibraryAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetVersion.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_GetWrapperLibraryAttributes.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForAdapterAddEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForAdapterEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForAdapterPhyStatEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForAdapterPortEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForAdapterPortStatEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterForTargetEvents.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RegisterLibrary.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RemoveAllPersistentBindings.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_RemovePersistentBinding.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_ScsiInquiry.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_ScsiReadCapacity.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_ScsiReportLuns.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_SendECHO.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_SendSMPPassThru.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_SendTEST.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_SetBindingSupport.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+link facet.doc.man=true path=usr/share/man/man3lib/SMHBA_SetPersistentBinding.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+file 606af80d361f97a708eb7932726a28429db61b23 chash=36b043f0c37bef44692753beb900acbca9249c2c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3lib/libSMHBAAPI.3lib pkg.content-hash=file:sha512t_256:ffaa01c86893dfca1daaaaef353047838b473f701a88c4e6aba0db2c104be15c pkg.content-hash=gzip:sha512t_256:70ec6f10d6be5ff78a29275f29d00661082049b87697a12f11cb4ce795efb1cb pkg.csize=2384 pkg.size=8824 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3lib/libsmhbaapi.3lib restart_fmri=svc:/system/update-man-index:default target=libSMHBAAPI.3lib
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man5
+file 729a1bfeb8ee18a8ab8ce92aafa72b4f68b5cf8b chash=78ea8de53eb9b98b2dfa2e9e228d4bd9cf1793a4 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man5/smhba.conf.5 pkg.content-hash=file:sha512t_256:2296daefd55a699232774017b3633f55c0c0d971adda2201d99271200d296c2d pkg.content-hash=gzip:sha512t_256:835a09915d581af043ade3fe3554c04d3c05fe6c98afe5046a02aa84b10c1a36 pkg.csize=1503 pkg.size=3114 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 6ecc608d5161b4953caa0dff579f7878a71a7e20 chash=f495b45e4f26a2af7594f058bf9c24fa44dc8973 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/sasinfo.8 pkg.content-hash=file:sha512t_256:e0cbbf5476adbf23311a7078fe624c19211474e9711b9c24ca6b64c6469e36c4 pkg.content-hash=gzip:sha512t_256:42ed364fd4f8465595c06b40e21d4c80ce650229b55f1394294680b9051b3c13 pkg.csize=3413 pkg.size=19260 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="T11 Storage Management HBA API Libraries and CLI" hotline="Please contact your local service provider" name="SM-HBA Libraries and CLI" pkg=SUNWsmhba vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="T11 Storage Management HBA API Libraries and CLI (root)" hotline="Please contact your local service provider" name="SM-HBA Libraries and CLI (root)" pkg=SUNWsmhbar vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license c371f1c0c6e5a5f59ff3d4c8ed567f2001498384 chash=8b3aa0262523758edabfb3eaf37c50f33111c489 license=usr/src/lib/smhba/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:cf5b0b88527e32a392d4762074eba0b645fee409c6239dc644a498ae0380d8b4 pkg.content-hash=gzip:sha512t_256:5c4d5e973be1acaf3d8fd92042c88395b11b76ab34b71be8116d41d36c6af392 pkg.csize=7778 pkg.size=23959
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

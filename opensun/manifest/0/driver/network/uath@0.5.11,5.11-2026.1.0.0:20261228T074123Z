@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/uath@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Atheros AR5523 USB IEEE802.11b/g Wireless Network Driver"
+set name=pkg.description value="Atheros AR5523 USB IEEE802.11b/g Wireless Network Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 2879e6ee2aa18c739e7cd5fb96a43b171a8e7bdc chash=bf84b6ac2691e07ae37183b2ac01390a6dbbf9e4 elfarch=i386 elfbits=64 elfhash=8113f527e657a4f553e52de867a0f3b794eb260c group=sys mode=0755 owner=root path=kernel/drv/amd64/uath pkg.content-hash=gelf:sha512t_256:7a6a494aa8986d72a0fae4a07c4f261c1129d096c4aab54e8c1d01d4d4455a35 pkg.content-hash=gelf.unsigned:sha512t_256:7a6a494aa8986d72a0fae4a07c4f261c1129d096c4aab54e8c1d01d4d4455a35 pkg.content-hash=file:sha512t_256:321f981477acf69faefed85225c53f8b6c648221bc1135dce7eac481f555aebe pkg.content-hash=gzip:sha512t_256:77147060dc176cb65be224658697af0b57a297fdd369dc1122460f06f4d1485e pkg.csize=23880 pkg.size=49336 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 1fb38f734c00ede2dfc7071ea72233e38ec03a37 chash=7b2fbbac39c511dd13469f092fa8ec7612aee53f elfarch=i386 elfbits=64 elfhash=4a35e717cc8042cbed92db85c3c82db2caec9fcb group=sys mode=0755 owner=root path=kernel/misc/amd64/uathfw pkg.content-hash=gelf:sha512t_256:7584e1ad1bb65e53ebb437cb33ff6dbf5c7a82c3a593c9b691ad1b9b3cd00d1f pkg.content-hash=gelf.unsigned:sha512t_256:7584e1ad1bb65e53ebb437cb33ff6dbf5c7a82c3a593c9b691ad1b9b3cd00d1f pkg.content-hash=file:sha512t_256:e50f0c2c0b6aef1a0d9687067724cd61aa7d73c072572996478285f849bbc59f pkg.content-hash=gzip:sha512t_256:c7e1c8932e069515110bf6b71dae128e8c75bce2add90d500b2926946b6e864e pkg.csize=71873 pkg.size=152544 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file c6411c52d7f8e5dfb7d0b21e03ce02ce5ee89ae4 chash=bfcf08152935408aba6e60816817b5b40dd41967 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/uath.4d pkg.content-hash=file:sha512t_256:dbe86930001ba8e27c6ddb4e51bf23b9550342d72de0c618a83871da0299a3f0 pkg.content-hash=gzip:sha512t_256:0764fa54cd0557d67083b822f11a368849591532af089bcd248f6ad2f5e9d834 pkg.csize=1214 pkg.size=2487 restart_fmri=svc:/system/update-man-index:default
+driver alias=usbcf3,2 alias=usbcf3,3 alias=usb1385,4251 alias=usb1385,4252 clone_perms="uath 0666 root sys" name=uath perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Atheros AR5523 USB IEEE802.11b/g Wireless Network Driver" hotline="Please contact your local service provider" name="Atheros AR5523 USB IEEE802.11b/g Wireless Network Driver" pkg=SUNWuath vendor=Illumos version=11.11,REV=2009.11.11
+license 5ffd80a140524606e2667a0a6c75011d36e0346a chash=96bd3bedca6c2db3cdabf948a2fd09fd4c4bcdb9 license=usr/src/uts/common/io/uath/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:617cdf081f7b9b73f2b86d1519f43f636db3f17d0eec9ea809ba3f1ad3a265b1 pkg.content-hash=gzip:sha512t_256:1bde5e4a1b4797353361b7c7764f672d8f5b5592fce4af228b2071bf2d5b5a06 pkg.csize=1199 pkg.size=2499
+license 1613a14cb77de22bffa0d4ae3960afc03fd8f8f0 chash=ba32a9dc325613ba84f869c1fbc7ae0d17d7da87 license=usr/src/uts/common/io/uath/uath_fw/LICENSE pkg.content-hash=file:sha512t_256:e26ed3d9dc08058f4193cf4b76a1fec47511559180d449b29f2167ed9c1a85fd pkg.content-hash=gzip:sha512t_256:e108bd35332e8029dbd334c1376ee3fe5485ef8ecf830aa32a7b660210de66f6 pkg.csize=943 pkg.size=1792
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

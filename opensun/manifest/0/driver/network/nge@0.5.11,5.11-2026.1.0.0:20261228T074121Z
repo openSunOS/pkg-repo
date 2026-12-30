@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/nge@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Nvidia CK8-04 GE driver"
+set name=pkg.description value="Nvidia CK8-04 GE driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file d3baded31d2bbbebc3e2737e4b8a73b0296a5d3d chash=8a0c71fe1e46705793f63b8efeadb6eaf32c252e elfarch=i386 elfbits=64 elfhash=102365a9387c83e7f2b5f269116a9c3d32ece7eb group=sys mode=0755 owner=root path=kernel/drv/amd64/nge pkg.content-hash=gelf:sha512t_256:60325f67aac2514ab210536050ec56f8dcf4d83d69aaf3fa7cabaefceabd6870 pkg.content-hash=gelf.unsigned:sha512t_256:60325f67aac2514ab210536050ec56f8dcf4d83d69aaf3fa7cabaefceabd6870 pkg.content-hash=file:sha512t_256:d94a88bb1e4510a9012d01d5ddf7c440cbc0807587016b6d194b1050ad56ec90 pkg.content-hash=gzip:sha512t_256:f083f7a6cdd782453829139adfb7c57dfe38183f911ead69635faf01fa5ce3c4 pkg.csize=38057 pkg.size=92728 reboot-needed=true variant.opensolaris.zone=global
+file 6722a140776416eb8038ace93ff093f6b916aeef chash=a261a665818c578e7c1225ad6558b7ab369e254c group=sys mode=0644 owner=root path=kernel/drv/nge.conf pkg.content-hash=file:sha512t_256:02de931958d7720492a733bb18ce38d77460d43398093f7e126c29485132cad0 pkg.content-hash=gzip:sha512t_256:a8815ca372987e8d2e21c726981ac2bf1302e68b79097582da6cf7ccb92873e8 pkg.csize=681 pkg.size=1283 variant.opensolaris.zone=global
+driver alias=pci10de,37 alias=pci10de,38 alias=pci10de,56 alias=pci10de,57 alias=pci10de,df alias=pci10de,e6 alias=pci10de,268 alias=pci10de,269 alias=pci10de,372 alias=pci10de,373 alias=pci10de,3ee alias=pci10de,3ef alias=pci10de,760 alias=pci10de,ab0 clone_perms="nge 0666 root sys" name=nge perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Nvidia CK8-04 GE driver" hotline="Please contact your local service provider" name="Nvidia CK8-04 GE driver" pkg=SUNWnge vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

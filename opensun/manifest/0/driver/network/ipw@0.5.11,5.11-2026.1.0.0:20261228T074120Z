@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/ipw@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel Pro. Wireless 802.11b IPW2100B Driver"
+set name=pkg.description value="Intel Pro. Wirless 802.11b IPW2100B Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 540895b1e97381e4e5a8bb3fa13bfa3b6f998f74 chash=53ad5533d3f3c231d2d8eace1c4ea5f7da789cf4 elfarch=i386 elfbits=64 elfhash=21dbd243e987882555af652ebc06bb7e5655fc8f group=sys mode=0755 owner=root path=kernel/drv/amd64/ipw pkg.content-hash=gelf:sha512t_256:819bed0cefe37dd0d0776b9b566612016f6588614661fb55d7f982a8fc5ede4e pkg.content-hash=gelf.unsigned:sha512t_256:819bed0cefe37dd0d0776b9b566612016f6588614661fb55d7f982a8fc5ede4e pkg.content-hash=file:sha512t_256:0f6aa5bac0d1ae9d81c87523e377587f8ed2d674001fdf73ec7a77e33b43eece pkg.content-hash=gzip:sha512t_256:366c5096c98cb0d930f57d907550ff71b90e88ce29afbe5d5d47a149423d5685 pkg.csize=104559 pkg.size=256408 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 33c3c9b32112f094d99e4ed512a0a22093aaaf11 chash=503bae2f8dd4f0031793d86c9be404092672ec9c facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/ipw.4d pkg.content-hash=file:sha512t_256:10545d93934561018ed10da95fc164fba153d023f837d328fb6dc687dbb447ea pkg.content-hash=gzip:sha512t_256:3420923d59ea069d9a8db5fa7e8980dbb28213358759fdc37bac53b8cc45f10b pkg.csize=1334 pkg.size=2570 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci8086,1043 clone_perms="ipw 0666 root sys" name=ipw perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel Pro. Wirless 802.11b IPW2100B Driver" hotline="Please contact your local service provider" name="Intel Pro. Wireless 802.11b IPW2100B Driver" pkg=SUNWipw vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 9eb597c993a4e515002e8aef89664991221323a5 chash=9b070e96208546b6ad013eb4ce3639d8a7cf4b35 license=usr/src/uts/common/io/ipw/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:69705ebe284764b509b7a38524c089c9a8e2eb79940ad55bb59fbfa105d6ecea pkg.content-hash=gzip:sha512t_256:22706800ec871197ee34eebe8b2d8f3cbce6bd9b713ad77f10abf23be2f040eb pkg.csize=747 pkg.size=1401
+license 37e80aa36bb02d1ea1d4b2b663fcd7669e89af9e chash=0e9e64d8e74b43609dcbf34769e2443fbe5b64c0 license=usr/src/uts/common/io/ipw/fw-ipw2100/LICENSE pkg.content-hash=file:sha512t_256:df760b93392f144ab12de8befc95f4f066efb1d64dfbbee713d5da8c6797d201 pkg.content-hash=gzip:sha512t_256:c090840270ff08dfc3755379f98b2cbfdd7cb586495afb84923b17b161c1939c pkg.csize=4217 pkg.size=11880
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

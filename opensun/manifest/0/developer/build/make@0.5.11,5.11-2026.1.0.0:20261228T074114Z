@@ -1,0 +1,29 @@
+set name=pkg.fmri value=pkg://opensun/developer/build/make@0.5.11,5.11-2026.1.0.0:20261228T074114Z
+set name=pkg.summary value="Parallel make(1) build tool"
+set name=pkg.description value="Parallel make(1) build tool"
+set name=info.classification value="org.opensolaris.category.2008:Development/Source Code Management"
+set name=variant.arch value=i386
+link path=usr/bin/dmake target=make
+file fbe80dca2d0dc738a04d95e24fb07724daef5f4a chash=968d5031e1dd5e33ed12725b4acc1b5d7b902fa0 elfarch=i386 elfbits=32 elfhash=28074410d52841fe47ae4f807cb275c8a0b6b260 group=bin mode=0555 owner=root path=usr/bin/make pkg.content-hash=gelf:sha512t_256:317a3ab863335036dd64c66992d7ca77c5af1542ad5c0ac237c2942532e7cd38 pkg.content-hash=gelf.unsigned:sha512t_256:317a3ab863335036dd64c66992d7ca77c5af1542ad5c0ac237c2942532e7cd38 pkg.content-hash=file:sha512t_256:f509c3dbdc9f0cc29baab9513d4e02614ccd2ec65b5134d88d50fb5c6b11b917 pkg.content-hash=gzip:sha512t_256:92f3c1661a670d4addc043787522e2ac5c46853cd1bd4005b7379115a0054d01 pkg.csize=100230 pkg.size=221972
+link path=usr/ccs/bin/make target=../../bin/make
+link path=usr/ccs/lib/svr4.make target=../../bin/make
+file c4dafd976fb9b3803878eac29976d987e38f801a chash=9c4a863518d0c79e8b33b54f5cd697e05af11341 elfarch=i386 elfbits=64 elfhash=c68a8732a0d78b9998adaef363f3942e32e977dd group=bin mode=0755 owner=root path=usr/lib/amd64/libmakestate.so.1 pkg.content-hash=gelf:sha512t_256:4d840e527ae921fe599e5573e47c0cc0c87e39469d00397456b57b61d5048401 pkg.content-hash=gelf.unsigned:sha512t_256:4d840e527ae921fe599e5573e47c0cc0c87e39469d00397456b57b61d5048401 pkg.content-hash=file:sha512t_256:6b8a398a55bb8e3c3483a8492781f34a0831e4da6b720e0e232c1de5d1741019 pkg.content-hash=gzip:sha512t_256:d7659d8c7f52cdc7b90f2e28624ce107bbeeb5d78533e2f0b75dd270caa67abd pkg.csize=5484 pkg.size=19976
+file 229981cf5f5daabfa61db1fab35e76ad35d13f19 chash=35447807cdf6ec61a3f9c670fd15379b40f8e6f2 elfarch=i386 elfbits=32 elfhash=377afa2f595cf04b3f4637143826b577b1938ad5 group=bin mode=0755 owner=root path=usr/lib/libmakestate.so.1 pkg.content-hash=gelf:sha512t_256:e19ac3bed7c4b90f415f66e4de3fd90053c002a3c2e6fb003192bf3474f3c5e3 pkg.content-hash=gelf.unsigned:sha512t_256:e19ac3bed7c4b90f415f66e4de3fd90053c002a3c2e6fb003192bf3474f3c5e3 pkg.content-hash=file:sha512t_256:200e9cae6bdfcaf412075e178e5233dff53c249ccc17870a25f2e5461d14943d pkg.content-hash=gzip:sha512t_256:bae280d68129e6c825093e1192797b310559be909ac1efc092b5d5603d8657f3 pkg.csize=5253 pkg.size=14636
+link path=usr/lib/svr4.make target=../bin/make
+dir group=bin mode=0755 owner=root path=usr/share/lib/make
+file a5a0f07edbdc6926f63497befe40313c9d0ac3b0 chash=25d230da3db839049464ab4977a7d7e7d24ccd2b group=bin mode=0444 owner=root path=usr/share/lib/make/make.rules pkg.content-hash=file:sha512t_256:d081b08f166f4e96bc6ebe1132946f98dc64dda2124bdcfcee4493e754e1d4e8 pkg.content-hash=gzip:sha512t_256:358e8a7f51cfe8b5585082253818b204cd6fabb337782612ff8235cccf55cd7e pkg.csize=2392 pkg.size=10206
+file c139934b99b22f7aaccf7ff5ba5b975401fb6277 chash=84b1b962caa93e1e886f95c7932cd1c9fe64b8ec group=bin mode=0444 owner=root path=usr/share/lib/make/svr4.make.rules pkg.content-hash=file:sha512t_256:24ba2ce3edc39235408018a57948dcba50189fd89a95355b9ccc735785f7bdae pkg.content-hash=gzip:sha512t_256:6d3d4f21494bba844db9a33cda653fc34f0d595ea3f838a8a9bce1c7f79babf2 pkg.csize=1352 pkg.size=4597
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+link facet.doc.man=true path=usr/share/man/man1/dmake.1 restart_fmri=svc:/system/update-man-index:default target=make.1
+file 84e308147261edb179f52b4ef2706bc9992f2936 chash=93ff5a1ad669b51c02d175c05086a201756a90fb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/make.1 pkg.content-hash=file:sha512t_256:5bc454943c01432c2eec1b8bdf462f379d4ddfeac3bf0121c956e2661c098235 pkg.content-hash=gzip:sha512t_256:2975024ef703c1f91c0141d4c0018e6781d3cf4684a9a5706ba02fb1c58f2cc0 pkg.csize=19613 pkg.size=74134 restart_fmri=svc:/system/update-man-index:default
+file f3e0bc04b7f197e072db4f0961a29336e334e8e2 chash=3c92af357c99ef129cadd4f309f68ef7201b3170 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/sysV-make.1 pkg.content-hash=file:sha512t_256:13b04c8f8009ca3860650db445eac63d3dbfb27fd92e386ef7ab171a1648bc83 pkg.content-hash=gzip:sha512t_256:0084ecde81a3abe6d25d4c721de50afbd12ad4bec6b3981372332cdeefec84d0 pkg.csize=6859 pkg.size=18859 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1s
+link facet.doc.man=true path=usr/share/man/man1s/dmake.1s restart_fmri=svc:/system/update-man-index:default target=../man1/make.1
+link facet.doc.man=true path=usr/share/man/man1s/make.1s restart_fmri=svc:/system/update-man-index:default target=../man1/make.1
+link path=usr/xpg4/bin/make target=../../bin/make
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library/g++-10-runtime@10.5.0-2026.0.0.3 type=require
+depend fmri=pkg:/system/library/gcc-10-runtime@10.5.0-2026.0.0.3 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

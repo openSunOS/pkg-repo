@@ -1,0 +1,5 @@
+set name=pkg.fmri value=pkg://opensun/system/management/snmp/sea@0.5.11,5.11-0.148:20261228T074145Z
+set name=pkg.obsolete value=true
+set name=variant.arch value=i386
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal

@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/axf@0.5.11,5.11-2026.1.0.0:20261228T074118Z
+set name=pkg.summary value="ASIX AX88172/772 USB to Fast Ethernet Driver"
+set name=pkg.description value="ASIX AX88172/772 USB to Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 029cc9fb826b5e8dd8549b8a51ab0467e53b9e2e chash=8bc56fb677d1e2f90407d7018a465bb1d4a5cdca elfarch=i386 elfbits=64 elfhash=4e8db19ae69d5043a61088eca2601218a0a5994a group=sys mode=0755 owner=root path=kernel/drv/amd64/axf pkg.content-hash=gelf:sha512t_256:862cd25edccbf6de989ba070a05cd1fd80338ceb71f191d8547c2c9c40667e6b pkg.content-hash=gelf.unsigned:sha512t_256:862cd25edccbf6de989ba070a05cd1fd80338ceb71f191d8547c2c9c40667e6b pkg.content-hash=file:sha512t_256:5d4145aa2a32d253ba69452ebd798ea1dc8b28bcc123bf2ddaeb6badfa46d3bc pkg.content-hash=gzip:sha512t_256:eba59501c3cb6e6088ea5cb3feb8409c351dab8d33046d622da250258e03f2ec pkg.csize=10175 pkg.size=22424 reboot-needed=true variant.opensolaris.zone=global
+driver alias=usb411,3d alias=usb557,2009 alias=usb5ac,1402 alias=usb77b,2226 alias=usb7aa,17 alias=usb7b8,420a alias=usb7d1,3c05 alias=usb846,1040 alias=usb8dd,90ff alias=usbb95,1720 alias=usbb95,7720 alias=usbb95,772a alias=usb1189,893 alias=usb13b1,18 alias=usb1557,7720 alias=usb1631,6200 alias=usb2001,1a00 alias=usb2001,3c05 alias=usb6189,182d clone_perms="axf 0666 root sys" name=axf perms="* 0666 root sys"
+license 456c5f1066a8d23ccc348f3a348f087e5f77e3fc chash=be47af04d70fdb360a6cce371f9918c5c7191cd8 license=usr/src/uts/common/io/axf/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:60071065aa536c59032a314f46e847da129fa52afc88245737a80f3b8720d081 pkg.content-hash=gzip:sha512t_256:19fa09a00f25f76a13e6f5060670f31314641d25ab1f46f12d91f43931e8ba8f pkg.csize=894 pkg.size=1662
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=driver/usb/usbgem type=require
+depend fmri=pkg:/driver/usb/usbgem@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/i86pc/fipe@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Intel 5000/7300 memory power management driver"
+set name=pkg.description value="Intel 5000/7300 memory power management driver"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file dfd4720f35852fa49015cf569751b2fbc1460ddf chash=ecd0c689296f916eb4d6d36b81c24c62e1bb1735 elfarch=i386 elfbits=64 elfhash=0942b6004382423de0653801ef90e4dae09c3f73 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/fipe pkg.content-hash=gelf:sha512t_256:605a25983a861d78e8bd882a768f1478880bf1d39f78667263ce80e121caa727 pkg.content-hash=gelf.unsigned:sha512t_256:605a25983a861d78e8bd882a768f1478880bf1d39f78667263ce80e121caa727 pkg.content-hash=file:sha512t_256:c9750c9e2d6e2933cd659e6304c848012142ecb300c705a9ba2adaa1b0616396 pkg.content-hash=gzip:sha512t_256:5aee2b227640227fa3027bca30355d11cc73610ab9b8959b885310921181ae06 pkg.csize=22856 pkg.size=45080 reboot-needed=true variant.opensolaris.zone=global
+file 6b6e29cafdfe4c38e48b08d597f1f0d10261b0bb chash=9adabaf96bf74119b474667425391cbe6c8a3038 group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/fipe.conf pkg.content-hash=file:sha512t_256:f3633290842195bbd01e57d3e9e0a9b002b6976f1a768784f1899f80bac80054 pkg.content-hash=gzip:sha512t_256:1e7a91e8fc3707c9961e05c3e5be373eb5bb88c6550a1f6af3ed71a54481a110 pkg.csize=764 pkg.size=1456 variant.opensolaris.zone=global
+driver alias=pci8086,25f0 alias=pci8086,360c name=fipe
+legacy arch=i386 category=system desc="Intel 5000/7300 memory power management driver" hotline="Please contact your local service provider" name="Intel 5000/7300 memory power management driver" pkg=SUNWfipe vendor=Illumos version=11.11,REV=2009.11.11
+license f37e86fac2cf0c68f7bd0643816a758a98cf4d38 chash=3f2943032075c2a0f3bdecbc15922e620c09aa0a license=usr/src/uts/i86pc/io/fipe/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:d4d3b3405a0bc4486274277b0be0f72b2903dfa78482118957d4d0b7acc6457b pkg.content-hash=gzip:sha512t_256:4a676333aedeef928a67f336f5346956bd368c073edf313acbe714583065011f pkg.csize=508 pkg.size=893
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/i86pc/ioat@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

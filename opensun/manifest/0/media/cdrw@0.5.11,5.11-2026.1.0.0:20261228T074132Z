@@ -1,0 +1,25 @@
+set name=pkg.fmri value=pkg://opensun/media/cdrw@0.5.11,5.11-2026.1.0.0:20261228T074132Z
+set name=pkg.summary value="utility for writing to CD-R/RW and DVD{+-}R/RW disks"
+set name=pkg.description value="utility for writing to CD-R/RW and DVD{+-}R/RW disks"
+set name=info.classification value=org.opensolaris.category.2008:System/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 971b190b7694a00dd822b583129f926afa179fcc chash=aa3d4b189abcebbd2abb99742ace9b954102edcd elfarch=i386 elfbits=32 elfhash=56aec6980c15c92021a061ffe986726a8760c087 group=bin mode=4755 owner=root path=usr/bin/cdrw pkg.content-hash=gelf:sha512t_256:504409c3a7ed3738ccbe59bd277f83bd38cc4f1cac238a3d73d322e2d7f12e25 pkg.content-hash=gelf.unsigned:sha512t_256:504409c3a7ed3738ccbe59bd277f83bd38cc4f1cac238a3d73d322e2d7f12e25 pkg.content-hash=file:sha512t_256:72f8ddd1d5d752240872c7132b658ffcb02033cd0f2c3f8eb9cc1b4ff66264f9 pkg.content-hash=gzip:sha512t_256:18a63de6ba888979051419c9ac83092e5c89572525e0a7975e71ec84091de521 pkg.csize=37974 pkg.size=83012
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/help
+dir group=bin mode=0755 owner=root path=usr/lib/help/auths
+dir group=bin mode=0755 owner=root path=usr/lib/help/auths/locale
+dir group=bin mode=0755 owner=root path=usr/lib/help/auths/locale/C
+file 0e8bf41a33812ef4b4b7bb085f861bfee0d8d349 chash=60004d25376bc5048395eeb881657663ebb94f82 group=bin mode=0444 owner=root path=usr/lib/help/auths/locale/C/DevCDRW.html pkg.content-hash=file:sha512t_256:689747f647cf2d3e6b110527d33455c3cf889a398a240e00f789344eb8f818ec pkg.content-hash=gzip:sha512t_256:a7e5ac003a46751ab2a2a84e5353ed4742b5bf08cf8c53242c4aab5fdb4ce3b1 pkg.csize=835 pkg.size=1480
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file aab08c85ac64cb61c882563d84f735ca600df965 chash=1fb63866862340b389feff0de49a5d9299239a40 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/cdrw.1 pkg.content-hash=file:sha512t_256:a2a55ddee6dab07113a14348eb74e3989596d673764962fdc1ff6ed9202f81d0 pkg.content-hash=gzip:sha512t_256:edce0b620371f0a226722f04c4acc981d0c9744a62bcba98a0da1ca8295d1112 pkg.csize=5737 pkg.size=16975 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="utility for writing to CD-R/RW and DVD{+-}R/RW disks" hotline="Please contact your local service provider" name="utility for writing to CD-R/RW and DVD{+-}R/RW disks" pkg=SUNWcdrw vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/hal@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/libdbus/32@1.16.2-2025.0.0.1 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

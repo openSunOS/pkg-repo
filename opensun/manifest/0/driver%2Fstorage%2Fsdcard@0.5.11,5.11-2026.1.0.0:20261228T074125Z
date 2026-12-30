@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/sdcard@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="SD/MMC Drivers"
+set name=pkg.description value="SD/MMC Drivers"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file bdabb497c9cb653087f68feceb7c32a1eb165cec chash=3fbcf9734375fb13641bcf998cc8940250dabb6d elfarch=i386 elfbits=64 elfhash=f0a3e8b8c8e6f0a74a705ef6728d4954044c3897 group=sys mode=0755 owner=root path=kernel/drv/amd64/sdhost pkg.content-hash=gelf:sha512t_256:41b4b18dd909b013f407f30e12599eba4409be7691fcdc9de20f9f25d6473749 pkg.content-hash=gelf.unsigned:sha512t_256:41b4b18dd909b013f407f30e12599eba4409be7691fcdc9de20f9f25d6473749 pkg.content-hash=file:sha512t_256:d4e46101e6689313287ce7e164bbe48ef13810ec9741fb7d110f4534ab4d393a pkg.content-hash=gzip:sha512t_256:3640086e3abb2e4bd15b8fe6eeae8745a4dbf4f61d66ff2889f770b0e4dff8a3 pkg.csize=9703 pkg.size=25424 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file 29b1741c48c76234004cbf3b6c14cd1586399575 chash=fefeb12aaea760734a2b08b9f62142611148c526 elfarch=i386 elfbits=64 elfhash=545b042bc1390671cfefa541f2a8e811327c466b group=sys mode=0755 owner=root path=kernel/misc/amd64/sda pkg.content-hash=gelf:sha512t_256:a9198db9f1b1139410665f833a2c28fae156a7b279b4541a561b592d3e0e0fb8 pkg.content-hash=gelf.unsigned:sha512t_256:a9198db9f1b1139410665f833a2c28fae156a7b279b4541a561b592d3e0e0fb8 pkg.content-hash=file:sha512t_256:c766d175e8cb544becce9e978009621208f504d71c8f2cedc1ef4bd3fddf7669 pkg.content-hash=gzip:sha512t_256:fb98898371a046738b1886b6c540f6d0b826944478921f8f7170d20b2b2890b4 pkg.csize=13965 pkg.size=33288 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file c97dda9422046448781d68a3755c4876cb40f56b chash=eeac43d39f346ac0fa136414489e53fd7e0d3535 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/sda.4d pkg.content-hash=file:sha512t_256:a1a664c930885861293d85252c9bda6504e0a945d6295ab40292dfa3d0dd86d6 pkg.content-hash=gzip:sha512t_256:db37f2179dcc1d0cbbf6157d25af89a4ee824708558dc027237a50d143c965ac pkg.csize=938 pkg.size=1730 restart_fmri=svc:/system/update-man-index:default
+file 95a5d662730fb11c07b2e557f7f790600ba12977 chash=e875b580442b080985119ae2e238ae16919973d5 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/sdhost.4d pkg.content-hash=file:sha512t_256:e33e1e1247416bd443dc588de82cb6856e1257af1a484f7095b1d903803d2edf pkg.content-hash=gzip:sha512t_256:3d7a05a9d7623a08332cc20465120ffd5a67c50f878e685014e44b77bebd13b9 pkg.csize=869 pkg.size=1565 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciclass,080500 alias=pciclass,080501 name=sdhost perms="* 0644 root root"
+legacy arch=i386 category=system desc="SD/MMC Drivers" hotline="Please contact your local service provider" name="SD/MMC Drivers" pkg=SUNWsdcard vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/storage/blkdev@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/iwi@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Intel Pro. Wireless 802.11a/b/g IPW2200B/G IPW2915A/B/G Driver"
+set name=pkg.description value="Intel Pro. Wirless 802.11a/b/g IPW2200B/G IPW2915A/B/G Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 40a5de71e7bd5fccef37088dfccd6b3bea5ec21e chash=38a7f64a40ea68ab362c0b8964f3f3937ac9356f elfarch=i386 elfbits=64 elfhash=1a4d4471b8ed341c1376a6280001cd174d77cf95 group=sys mode=0755 owner=root path=kernel/drv/amd64/iwi pkg.content-hash=gelf:sha512t_256:97f0e4bd79715af4553e09d0033b579a05e8e18e03ebcce417000ca869b2590d pkg.content-hash=gelf.unsigned:sha512t_256:97f0e4bd79715af4553e09d0033b579a05e8e18e03ebcce417000ca869b2590d pkg.content-hash=file:sha512t_256:e972b9e9df4fa2758fdc042853e5bd70bfea6547eda501cb06eb2fe436149f21 pkg.content-hash=gzip:sha512t_256:cf580c5a78eaa634da860f7d52451f62ddaac5d7e712e9ea33ae9a5943d1d935 pkg.csize=111246 pkg.size=241472 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file b5a3d012f2a8adcabd3cce2c223401d5303e61e5 chash=74697c958142923ac78019933d456a6e13d5fbdb facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/iwi.4d pkg.content-hash=file:sha512t_256:0b529392de900b21b16bbbc87bb35f212fbafcd17781dd056cb54cdbec9ebbc4 pkg.content-hash=gzip:sha512t_256:ace4671bb5e7a9cd934f00aa6107322ef07fd4675c13e84cc3f853275ac7337a pkg.csize=1405 pkg.size=2855 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci8086,4220 alias=pci8086,4223 alias=pci8086,4223.8086.1000 alias=pci8086,4223.8086.1001 alias=pci8086,4224 alias=pci8086,4224.8086.1010 alias=pci8086,4224.8086.1011 clone_perms="iwi 0666 root sys" name=iwi perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel Pro. Wirless 802.11a/b/g IPW2200B/G IPW2915A/B/G Driver" hotline="Please contact your local service provider" name="Intel Pro. Wireless 802.11a/b/g IPW2200B/G IPW2915A/B/G Driver" pkg=SUNWiwi vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 5728bc0db7a2362375b58d3dd7e3198421d74418 chash=0788fbefc482f754208d74a51f6fa8cdd3d6a80c license=usr/src/uts/common/io/iwi/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:87dbd76f34a675b86272d09095828751ce051f7c1930693998918f322aece90d pkg.content-hash=gzip:sha512t_256:5662887ae891a9e30dfdd6a6011e10d22e1368fe5adcf2f5048d57a608751251 pkg.csize=750 pkg.size=1414
+license c0f63ba957099e5cc7fb1f0ca3722bd9271e337f chash=ece6ace9cfa56a6e755dce0440245157f84b06db license=usr/src/uts/common/io/iwi/fw-ipw2200/LICENSE pkg.content-hash=file:sha512t_256:97cc9fb86ee9a1926e21d668edb9aca42a19381d960f52c349e3e9e30095085f pkg.content-hash=gzip:sha512t_256:62069edee61335f45b27dfc264bcfed757c4815f9cb20012e94a12f41ee9a3b9 pkg.csize=4258 pkg.size=12007
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

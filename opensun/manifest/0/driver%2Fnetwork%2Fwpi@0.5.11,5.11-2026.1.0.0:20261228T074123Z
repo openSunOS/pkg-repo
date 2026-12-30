@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/wpi@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Intel(R) PRO/Wireless 3945ABG driver"
+set name=pkg.description value="Intel(R) PRO/Wireless 3945ABG driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 63dd2246388355bd9382b5dd05a026dacd9ed48b chash=dcf3cd3fc02d498e4289cd0a5fb2ac457ce3862f elfarch=i386 elfbits=64 elfhash=9f237564e65ec99165f98f9f6d9e458ac357ef48 group=sys mode=0755 owner=root path=kernel/drv/amd64/wpi pkg.content-hash=gelf:sha512t_256:5c607fa813c336db0956965b1c37c829161735a49d8daff7075f435a304367b4 pkg.content-hash=gelf.unsigned:sha512t_256:5c607fa813c336db0956965b1c37c829161735a49d8daff7075f435a304367b4 pkg.content-hash=file:sha512t_256:2cda80adaf36c101a81ad56ad8e164fce6e4713b12de099bc20e4483af975925 pkg.content-hash=gzip:sha512t_256:0c4c03e787cd15ef693bc1cd666f7290e2acfb9d0afcfe3378869246cbc406df pkg.csize=84983 pkg.size=170104 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 0be61a6f2abc2b285031450bdf30841d5370a5ed chash=43bfe5a3a839791fb0f6bf6d3a36af090af206dd facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/wpi.4d pkg.content-hash=file:sha512t_256:8f093aa778ef4ab8beb55b146001382555750482eb8dacb1fb1bf1662544ffd2 pkg.content-hash=gzip:sha512t_256:dac6cd27fd0c5e1784014804eff5ca84f2dbb3343caff8f77775021563227642 pkg.csize=1460 pkg.size=2862 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex8086,4222 alias=pciex8086,4222.8086.1000 alias=pciex8086,4222.8086.1001 alias=pciex8086,4222.8086.1005 alias=pciex8086,4222.8086.1034 alias=pciex8086,4222.8086.1040 alias=pciex8086,4222.8086.1041 alias=pciex8086,4222.8086.1044 alias=pciex8086,4222.8086.1050 alias=pciex8086,4222.8086.1053 alias=pciex8086,4227 alias=pciex8086,4227.8086.1011 alias=pciex8086,4227.8086.1012 alias=pciex8086,4227.8086.1014 clone_perms="wpi 0666 root sys" name=wpi perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel(R) PRO/Wireless 3945ABG driver" hotline="Please contact your local service provider" name="Intel(R) PRO/Wireless 3945ABG driver" pkg=SUNWwpi vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 45f79b1db4ff7fd9a66336aafed95b6bb2dad053 chash=007dab6e439fba8a4ae11f1cd2a01ca41a407733 license=usr/src/uts/common/io/wpi/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:78f39d9ae3d8805b7dbf581803a7e1689c73758bf1eb0634c30f2e32834b173c pkg.content-hash=gzip:sha512t_256:82963b73adb22767dd31b2f1e9123da753f1172c8c9e5df22b28dc7d5682c903 pkg.csize=507 pkg.size=805
+license 888c55a15b94ecb5757fda19a4ad74b8c77b16fd chash=0c786263fd3b8abfd5ca5346daee9271d3e325e0 license=usr/src/uts/common/io/wpi/fw-wpi/LICENSE pkg.content-hash=file:sha512t_256:81edb289787b5dec8f043984c2cff7ef92556a8701302d9210b534494657a028 pkg.content-hash=gzip:sha512t_256:34d8529cebf11e68e566038da4453e2e101cc5f5a7e9c4a6e16d580011b61912 pkg.csize=1117 pkg.size=2070
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

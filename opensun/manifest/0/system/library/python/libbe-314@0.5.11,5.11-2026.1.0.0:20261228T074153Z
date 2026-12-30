@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/system/library/python/libbe-314@0.5.11,5.11-2026.1.0.0:20261228T074153Z
+set name=pkg.summary value="py_libbe module, python 3.14"
+set name=pkg.description value="Boot Environment Management Python3 Module"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/python3.14
+dir group=bin mode=0755 owner=root path=usr/lib/python3.14/vendor-packages
+file f9f6d638e37e74d9743ab93aeaab41d51e86c31b chash=3a847c7cd1060616f8cf6909177de0c0a3bc7a6c elfarch=i386 elfbits=64 elfhash=334fa23e9123380c6e141c80230edae20a0ec108 group=bin mode=0755 owner=root path=usr/lib/python3.14/vendor-packages/libbe_py.so pkg.content-hash=gelf:sha512t_256:9f3acc9775be7e074426a9582b2463159e921bac4110f231cea6f4ed81207161 pkg.content-hash=gelf.unsigned:sha512t_256:9f3acc9775be7e074426a9582b2463159e921bac4110f231cea6f4ed81207161 pkg.content-hash=file:sha512t_256:8b1fd399d8df9ce767292268f0276a8966c054c79220ea255b9692f0a8fb967c pkg.content-hash=gzip:sha512t_256:5f12250f482f5b468b849904ac6053fdc2c53d212317864f03c846e94d2b0b0b pkg.csize=14254 pkg.size=40904
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/install/beadm@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/runtime/python-314@3.14.10-2026.0.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=runtime/python-314 type=require

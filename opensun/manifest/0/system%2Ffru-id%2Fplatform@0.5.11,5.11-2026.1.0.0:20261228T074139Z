@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/system/fru-id/platform@0.5.11,5.11-2026.1.0.0:20261228T074139Z
+set name=pkg.summary value="FRU ID Platform Modules"
+set name=pkg.description value="FRU ID platform data module and access library"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=sys mode=0755 owner=root path=usr/lib/picl
+dir group=sys mode=0755 owner=root path=usr/lib/picl/plugins
+file 104e69f7cefc1498b66f4a3a7cbabc761d996d27 chash=31777314fb75bd0e259ccc2c4f253ad456f67c8e group=sys mode=0644 owner=root path=usr/lib/picl/plugins/fru_container.conf pkg.content-hash=file:sha512t_256:b80809f2db7320b04935ccdfde1b8109b4c8aac873eee80a4993ee8a305ce7ba pkg.content-hash=gzip:sha512t_256:1e07ca85af29a8ec9a9570962251c4476d637bdf96fef3b3644c66f1f45ee487 pkg.csize=854 pkg.size=1536
+legacy arch=i386.i86pc category=system desc="FRU ID platform data module and access library" hotline="Please contact your local service provider" name="FRU ID Platform Modules (Usr)" pkg=SUNWfruip.i vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

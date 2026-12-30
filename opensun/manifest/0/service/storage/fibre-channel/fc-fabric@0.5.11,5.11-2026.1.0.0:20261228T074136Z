@@ -1,0 +1,34 @@
+set name=pkg.fmri value=pkg://opensun/service/storage/fibre-channel/fc-fabric@0.5.11,5.11-2026.1.0.0:20261228T074136Z
+set name=pkg.summary value="fp cfgadm plug-in library"
+set name=pkg.description value="Provides the fp plug-in library of libcfgadm."
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system/device variant.opensolaris.zone=global
+file eb2d1a4ffd7a8ad1bfd0b4c60be08f9ec4c8d64a chash=024b634192967a76f80847479755596c30409e8d group=sys mode=0444 owner=root path=lib/svc/manifest/system/device/devices-fc-fabric.xml pkg.content-hash=file:sha512t_256:d3c680486473097c9c846a514369462525601d6ffd93631b498f287fc5e946de pkg.content-hash=gzip:sha512t_256:9f2507318c89a81eef454f03e2a23a2aba77853ba7884841d85cafca7e9f995d pkg.csize=1061 pkg.size=2264 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file 36d7b81766b6382fec0f8f0f3b6da72217d87e5e chash=162d02583a5b90c79b4c10ad4b8df874ae2a9f84 group=bin mode=0555 owner=root path=lib/svc/method/fc-fabric pkg.content-hash=file:sha512t_256:d13b7b671dba15cb48bb341af53c3cf7a90fe493caf57c0716165868f307e954 pkg.content-hash=gzip:sha512t_256:6a06c4a0dc2ac4992cb87b07fb644b4080c9247bdfa1f338a47b2926bc887cab pkg.csize=758 pkg.size=1465 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/cfgadm
+dir group=bin mode=0755 owner=root path=usr/lib/cfgadm/amd64
+link path=usr/lib/cfgadm/amd64/fp.so target=fp.so.1
+file e7ce468db7b8a8d6cb13ac9cf961c13e21e392ff chash=587c1624788be170af626d46803768b1b767c7f5 elfarch=i386 elfbits=64 elfhash=64655cd23c8a04cde4e29475786e3da99e74b85b group=bin mode=0755 owner=root path=usr/lib/cfgadm/amd64/fp.so.1 pkg.content-hash=gelf:sha512t_256:e2b4d2d24f37cf3e7d22f44e82a5e1dd5493900915c7e82b2092b3a168683beb pkg.content-hash=gelf.unsigned:sha512t_256:e2b4d2d24f37cf3e7d22f44e82a5e1dd5493900915c7e82b2092b3a168683beb pkg.content-hash=file:sha512t_256:89425150c318db482050d32b7c5126e9251f46b328a2b6f868bba0370a7e651c pkg.content-hash=gzip:sha512t_256:fd5177b939919d9982503b4b2f3857cac5c7527e4757f192e228066d00f4b919 pkg.csize=53703 pkg.size=128640
+link path=usr/lib/cfgadm/fp.so target=fp.so.1
+file 4945ca36f3a91572a95678a97f0fcd25b3aa443e chash=f87c6840c03c1ae3c3e187e3b64b02cf555d3179 elfarch=i386 elfbits=32 elfhash=a3731ad62e9513ec9898f996b30215d3d3313cd0 group=bin mode=0755 owner=root path=usr/lib/cfgadm/fp.so.1 pkg.content-hash=gelf:sha512t_256:aad565f0eeb67dfe136fbf45b8b0e605606672d66deac40a24592680377c1008 pkg.content-hash=gelf.unsigned:sha512t_256:aad565f0eeb67dfe136fbf45b8b0e605606672d66deac40a24592680377c1008 pkg.content-hash=file:sha512t_256:4c81874c4536e84c6ac37d5ae548b75e7011608167c964086f6333aecb6d50c0 pkg.content-hash=gzip:sha512t_256:daa525247238ee12b70138647f73cf37bd2b2b62afb7d8189bcc9dda32b23f36 pkg.csize=49251 pkg.size=114812
+legacy arch=i386 category=system desc="Provides the fp plug-in library of libcfgadm." hotline="Please contact your local service provider" name="fp cfgadm plug-in library" pkg=SUNWcfpl vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Provides support for fp plug-in library of libcfgadm." hotline="Please contact your local service provider" name="fp cfgadm plug-in library (root)" pkg=SUNWcfplr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/device/fc-fabric value=svc:/system/device/fc-fabric:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcsd@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library/storage/fibre-channel/hbaapi@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=system/storage/luxadm type=require

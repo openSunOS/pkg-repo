@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/system/fault-management/eversholt-utilities@0.5.11,5.11-2026.1.0.0:20261228T074138Z
+set name=pkg.summary value="Eversholt unbundled utilities"
+set name=pkg.description value="Sun Eversholt compiler and other utilities (ESC)"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/fm
+file eeb7a740a29222f1137774ea326e8657eb230a98 chash=6cffe2ec7d82e1bec63537825eca07135c3693ff group=bin mode=0555 owner=root path=usr/lib/fm/buildcode pkg.content-hash=file:sha512t_256:e71003b8b8567dd805fc726140d92c3839458b9042b779d4b214425b35110914 pkg.content-hash=gzip:sha512t_256:17e99569533a72dc177db99b3fd6c7829434102beb669e509ace8713fe526412 pkg.csize=4964 pkg.size=11948
+file 7dfdf1c571c57c0588b7e2b9f993538e715adacb chash=a1801327d1e90d6c81557bc06e38d3f1dd4d5068 group=bin mode=0555 owner=root path=usr/lib/fm/bustcode pkg.content-hash=file:sha512t_256:bed43c81bc2cb11a2631f3d36e441b534efd3f54cb2d0fad691739fc856244c8 pkg.content-hash=gzip:sha512t_256:df47a6afcba43b23bd5925b697d566508a6c2bc0ff798d2ee51c334eb1d2643b pkg.csize=4829 pkg.size=11129
+file 271aa72c86956ec510e58441328fe65fdfee09ba chash=074cf971026dc9ac52aa374ea45ba1d88ff6ca62 group=bin mode=0555 owner=root path=usr/lib/fm/dictck pkg.content-hash=file:sha512t_256:7c19c378b9eadd430c99ac668446dfa29a8496652ebc7e04f1d727079c53e799 pkg.content-hash=gzip:sha512t_256:e5bb1c5d16cd5067458f6d030327f7432e0d3221ffef5c8ad60df6dabf52525c pkg.csize=2823 pkg.size=7445
+file e7c0dc0fb0d988c9d89e9f026840946b074528d9 chash=775e0c769c6fe611d5dabf0cc44fefb8378d339d elfarch=i386 elfbits=32 elfhash=e05110a1e81ef38719c237797c15966e4ca3dd98 group=bin mode=0555 owner=root path=usr/lib/fm/eftinfo pkg.content-hash=gelf:sha512t_256:7f429270cdb7630378ba238f94d8d5aa15b9d469dda75610698a1449608e4122 pkg.content-hash=gelf.unsigned:sha512t_256:7f429270cdb7630378ba238f94d8d5aa15b9d469dda75610698a1449608e4122 pkg.content-hash=file:sha512t_256:d3d73760a74fda290db2b327bd2ee240cf2b59a740fb3d9bd14c5dbaa9ea25a6 pkg.content-hash=gzip:sha512t_256:67fc00905e3281285019bffda628d20cf7bf71343dcf33583b0194b2804f56e6 pkg.csize=48164 pkg.size=116176
+file 8ded0ae9d5c29bce3d29eab926520463774d6cd7 chash=353590039464b232e133d8822ce64de29fd4eb10 elfarch=i386 elfbits=32 elfhash=df47c92f494ae7b4fe0b20f0e6c9536950d816cb group=bin mode=0555 owner=root path=usr/lib/fm/esc pkg.content-hash=gelf:sha512t_256:8d960afbaaa1fec75ddb1398372e06cfb23b3252a3725e20b4c8161537e4e5b9 pkg.content-hash=gelf.unsigned:sha512t_256:8d960afbaaa1fec75ddb1398372e06cfb23b3252a3725e20b4c8161537e4e5b9 pkg.content-hash=file:sha512t_256:1fec6eaf8be35497235e7a91923b3a35213aebb8c706e29b7c390da0d683327a pkg.content-hash=gzip:sha512t_256:0752107988863b63e9a433ffe4d964d4f13612ba2c7d5fc797186c307e4012a7 pkg.csize=49684 pkg.size=120872
+legacy arch=i386 category=system desc="Sun Eversholt compiler and other utilities (ESC)" hotline="Please contact your local service provider" name="Eversholt unbundled utilities" pkg=SUNWonfmes vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/runtime/perl-542@5.42.3-2026.0.0.1 fmri=pkg:/runtime/perl-538@5.38.5-2026.0.0.0 type=require-any

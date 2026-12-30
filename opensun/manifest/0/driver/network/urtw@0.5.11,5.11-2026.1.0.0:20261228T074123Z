@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/urtw@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="RealTek RTL8187L/B USB 802.11b/g Wireless Driver"
+set name=pkg.description value="RealTek RTL8187L/B USB 802.11b/g Wireless Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 3ff3a241ca82d33fa138f5b0f4c6a399d7c9f2b2 chash=9cac7357f56f35daad7add789f519ab3b8c02189 elfarch=i386 elfbits=64 elfhash=45c6ba9e21deb92d1f3d87c7445cbe25607769bb group=sys mode=0755 owner=root path=kernel/drv/amd64/urtw pkg.content-hash=gelf:sha512t_256:e4eae1388cda8c523ad759206ca9a31662751deb7f96f4dd51d2d8f5a74742aa pkg.content-hash=gelf.unsigned:sha512t_256:e4eae1388cda8c523ad759206ca9a31662751deb7f96f4dd51d2d8f5a74742aa pkg.content-hash=file:sha512t_256:9aee2d566199687c9ed1d3a0cf1ce2c03d6857cc06457b29aa0dbd3831f6a20d pkg.content-hash=gzip:sha512t_256:8e5cca06be6daac08eec36a41c80757b60d356cc3c4835d6a8305ee3ac17207d pkg.csize=27897 pkg.size=65576 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file cde2c810c47b7d3f3cf303ced4882b603fd6937b chash=f0ea2939af2406025717f47e33c248d924b13f6a facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/urtw.4d pkg.content-hash=file:sha512t_256:d1205a13283505e2f63f6222cac06ef8d14ea682f5fb4dc5d8bf6488d24d1ead pkg.content-hash=gzip:sha512t_256:f90fbea8f97cae96901f8b8802085f50aa80b2ea99db101d55c246a91687c1da pkg.csize=1197 pkg.size=2168 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb50d,705e alias=usb769,11f2 alias=usb789,10c alias=usb846,4260 alias=usb846,6a00 alias=usbbda,8187 alias=usbbda,8189 alias=usbbda,8197 alias=usbbda,8198 alias=usbdf6,28 alias=usb114b,150 alias=usb1371,9401 clone_perms="urtw 0666 root sys" name=urtw perms="* 0666 root sys"
+legacy arch=i386 category=system desc="RealTek RTL8187L/B USB 802.11b/g Wireless Driver" hotline="Please contact your local service provider" name="RealTek RTL8187L/B USB 802.11b/g Wireless Driver" pkg=SUNWurtw vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license a602be4786dd762cfa260eb0071a2fa0888b1bd1 chash=90438f837f0e96f1599dcd78becd67dbd40f4262 license=usr/src/uts/common/io/urtw/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:4ddf5ff54aa7d7b1034ca43b17cd4d279049097226c1811b3a88a537ebd73938 pkg.content-hash=gzip:sha512t_256:d4929a5f4a8de421c1caf6169da5df23e945baf50054e5ceb90977ecaab4db12 pkg.csize=826 pkg.size=1539
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

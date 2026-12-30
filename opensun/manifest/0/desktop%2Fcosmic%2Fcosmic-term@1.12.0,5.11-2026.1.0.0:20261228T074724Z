@@ -1,0 +1,40 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-term@1.12.0,5.11-2026.1.0.0:20261228T074724Z
+set name=pkg.summary value="COSMIC terminal"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-term
+set name=info.source-url value=https://github.com/pop-os/cosmic-term.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0 pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+file d59d34bfcbccd6b7c208245031225d3fd1c150cf chash=075247e35b8e381ebd8afad7f294a6aaaa63c03f elfarch=i386 elfbits=64 elfhash=c880050905a67a4bc5213231ce9745be9fc72809 group=bin mode=0755 owner=root path=usr/bin/cosmic-term pkg.content-hash=gelf:sha512t_256:fd2d7897d7ee1458098b6d8c69f92c5428399ca44ddf3a09f1f94960791b92f1 pkg.content-hash=gelf.unsigned:sha512t_256:fd2d7897d7ee1458098b6d8c69f92c5428399ca44ddf3a09f1f94960791b92f1 pkg.content-hash=file:sha512t_256:ce1914da965aa800f5a5f26f860a315dfb6565721e43e915efd6b6c252ea3766 pkg.content-hash=gzip:sha512t_256:499e412d826bf852a6b82b963fc704c599730ef409a392188b38ab2a66098fcf pkg.csize=47092411 pkg.size=150513832
+dir group=bin mode=0755 owner=root path=usr/share/metainfo
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=other mode=0755 owner=root path=usr/share/icons
+file b11e342077af3eba40cfef00bf498a71ccda2634 chash=27224ffd2109551099c2fe139667b1ad39b50414 group=bin mode=0644 owner=root path=usr/share/metainfo/com.system76.CosmicTerm.metainfo.xml pkg.content-hash=file:sha512t_256:d24b6ac8e89a0417df1da4738c1d038ca0aa71cdeabd54d6f5960f5c6fae4681 pkg.content-hash=gzip:sha512t_256:9548b2bfd53d2996952396d4e65bb567fca675325dbf44a0fc50d2dda9ab554f pkg.csize=3049 pkg.size=14929
+file ca7995382a180bbe025344f7d364e13c25e38814 chash=95277d757497aed616a1e0cc3087ff80117e7e4c group=bin mode=0644 owner=root path=usr/share/applications/com.system76.CosmicTerm.desktop pkg.content-hash=file:sha512t_256:e39a7d830bc07869d929b0534ca64dfa77b97831d40c1000911a1d2de8992288 pkg.content-hash=gzip:sha512t_256:bcf146610b1010257de746c47ad9c308d11841b403061b3c64ccf6a7f2055b8c pkg.csize=2274 pkg.size=5767
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/32x32/apps
+file b6a8e8643d6ac22da83d2ae488aaec33a125678e chash=6486217eeb162c6bc8986ddccf32d1158779a428 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/32x32/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:7485553d1428fce2f43e22708438f2fd5cdbb118a1f9bae9813b1ac4916e1557 pkg.content-hash=gzip:sha512t_256:cafe0fa209839e241875dd286dfabbf861de9f790a35e8c3accd95eaae0d394e pkg.csize=688 pkg.size=1483
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/128x128/apps
+file a8bbc8c2f844fb427f21812f2c65fcff74930d8a chash=e5b4039fef303035fc1c1bf1cae384ee4679a0f1 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/128x128/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:c7bf8d04868cf22bab65fda8c51e12d910ec683f65e7f0bac4ce0d031b427c5c pkg.content-hash=gzip:sha512t_256:39dfde4b7ec199e6661c8361f398c04defde558e3f0c5125599a2bcad87851ab pkg.csize=691 pkg.size=1534
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/16x16/apps
+file d59bbf7fe40b218107b36dfe840ab103d6678904 chash=3e4850b8f478bfd8ab30b23d4b312e379d0edf61 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/16x16/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:4e8cf24b6e26b832f5b55dbdaf902c13aaea3610dd9fb561a6140ef865e194e9 pkg.content-hash=gzip:sha512t_256:29d071a086db18125d3a7781526134ef80722270a097f12888514b24da3afb47 pkg.csize=697 pkg.size=1498
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/256x256/apps
+file ec024536c2582d152c0971c15da7615eda86d3a5 chash=7e1c09367d70738ff4142180ba522cd573324d58 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/256x256/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:78f206b818363fcc23aa7d1a1b12ea1f1a654763671333f5c8d428825aeb7d52 pkg.content-hash=gzip:sha512t_256:997f4867ce374c0b86d5deb37ca71d8a6f0a89b1b6b8d72ca77c7531a6ed76d5 pkg.csize=693 pkg.size=1540
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/24x24/apps
+file 8e7b4bbc8cbb00d64a69a9e783a6ff41eaada9da chash=45cb75c393f48bc244e396491a544f90fb89e5a0 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/24x24/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:80b4c4da76948910b514adf911114cb8e4fa8d50fbd78429b3ef056b8a6f3aec pkg.content-hash=gzip:sha512t_256:23945fa8e23b7d36f843d0578183184afc87786c7f3762c3395c0db5bdb4a484 pkg.csize=718 pkg.size=1537
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/64x64/apps
+file 7029271add04611d663cbbc486fb56075b1a8636 chash=5f3cfe445e5de66ced1a6dc384fae60d1eb71324 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/64x64/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:d40f88ea77bbbf5068d8ef14ff334df830268696d11690ae4ee63d0412d80bcb pkg.content-hash=gzip:sha512t_256:913059dfaece85a923df23e1cab088a6bb6d0c57bdd763c12e11bb79f5cb58a0 pkg.csize=678 pkg.size=1498
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/48x48/apps
+file 740678e11f40dbff24316c98639d46bbf6c9f8fb chash=caf04d6bf070610e3d51fba74769285a17de6a7e group=bin mode=0644 owner=root path=usr/share/icons/hicolor/48x48/apps/com.system76.CosmicTerm.svg pkg.content-hash=file:sha512t_256:e3c06514844ef38d3b8cd2f12eceb41e833ae9cadc1e21190d779e7bd5253723 pkg.content-hash=gzip:sha512t_256:94b826ebd8edb4cd95025b468a845fada78bfb5004f7564c4188b1ca09ad854f pkg.csize=702 pkg.size=1515
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

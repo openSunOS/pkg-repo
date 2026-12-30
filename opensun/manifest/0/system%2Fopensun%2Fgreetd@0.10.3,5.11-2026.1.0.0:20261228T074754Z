@@ -1,0 +1,12 @@
+set name=pkg.fmri value=pkg://opensun/system/opensun/greetd@0.10.3,5.11-2026.1.0.0:20261228T074754Z
+set name=pkg.summary value="greetd login manager daemon"
+set name=info.upstream-url value=https://git.sr.ht/~kennylevinsen/greetd
+set name=info.source-url value=https://git.sr.ht/~kennylevinsen/greetd
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0 pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+file 0c302c3e9945691d8232858fd3b4e413afd9ed85 chash=d85c5b4ac325f4eef35dcd1f22b5e89a3ec622d1 elfarch=i386 elfbits=64 elfhash=309aa53a0ea2c0947fbabcb67d7ce14bfa171c90 group=bin mode=0755 owner=root path=usr/bin/agreety pkg.content-hash=gelf:sha512t_256:eb4a8b2862286e72e2bab80e036dae9a0dba3d59ee5c21049ba9f5758bdf3564 pkg.content-hash=gelf.unsigned:sha512t_256:eb4a8b2862286e72e2bab80e036dae9a0dba3d59ee5c21049ba9f5758bdf3564 pkg.content-hash=file:sha512t_256:9b7340eb0a2d186e70cbb0a2d065a66b6779a16eba509222dfee8f4786f7b30c pkg.content-hash=gzip:sha512t_256:5d3bc86ce7e2d73d5802afdb002ed23e9ef9ddf5a22d33aeba0de2cd4ea440c1 pkg.csize=757987 pkg.size=2302160
+file 883359cc9bbb2579fafa254a29507dee67831813 chash=ad93bfb1cee877fc619d1903af010aaf54a6ec8a elfarch=i386 elfbits=64 elfhash=b03f002fcf3da432c3b2ac480a5c9983ea58028f group=bin mode=0755 owner=root path=usr/bin/greetd pkg.content-hash=gelf:sha512t_256:ce75dc542ec99b36b26cb636c4d5483fc105a5f3a91f7300ff7a3fc8bd3c09e1 pkg.content-hash=gelf.unsigned:sha512t_256:ce75dc542ec99b36b26cb636c4d5483fc105a5f3a91f7300ff7a3fc8bd3c09e1 pkg.content-hash=file:sha512t_256:649d4dd4f98d71122143d9935e1630258305b9debdae36420792b357e334c88b pkg.content-hash=gzip:sha512t_256:3f52072cc510e9ef5a9ecde2174ffd72035fcdb5d96cce063de9ac61d844d37a pkg.csize=1157302 pkg.size=3889184
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

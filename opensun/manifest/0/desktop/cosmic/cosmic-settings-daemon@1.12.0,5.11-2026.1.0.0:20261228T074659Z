@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-settings-daemon@1.12.0,5.11-2026.1.0.0:20261228T074659Z
+set name=pkg.summary value="COSMIC settings daemon (theme, wallpaper, input, display settings)"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-settings-daemon
+set name=info.source-url value=https://github.com/pop-os/cosmic-settings-daemon.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7f074de5cd1a1602153296a6092d77a794e51089 chash=c422656b8acf887b349f322cae4b70a8294ce4ba license=GPL-3.0 pkg.content-hash=file:sha512t_256:541532f684489d20ae201e3f808b20b8a3a056c7ac393fcedb62c007333f00d1 pkg.content-hash=gzip:sha512t_256:150713458bde1eeb431fbf17a84875b314e65e13c04b165dc3f6f3ae6810f273 pkg.csize=12149 pkg.size=35158
+dir group=bin mode=0755 owner=root path=usr/share/cosmic
+dir group=bin mode=0755 owner=root path=usr/share/polkit-1
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts
+dir group=bin mode=0755 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/v1
+file 43cf13a0722b6ee07aba6125b0ef7e64580e23c8 chash=d1c7a6a261c94f9799fda6199296d6ed393d500d group=bin mode=0644 owner=root path=usr/share/cosmic/com.system76.CosmicSettings.Shortcuts/v1/system_actions pkg.content-hash=file:sha512t_256:8e99371e8b9a15f099c1b3da75e42442921f16f04892b0a891e74378b378d382 pkg.content-hash=gzip:sha512t_256:431296f6554710181d5a579d86a0310d0e579f90f9da35010ab267a6e46fe813 pkg.csize=803 pkg.size=2867
+dir group=bin mode=0755 owner=root path=usr/share/polkit-1/rules.d
+file 28aaa2165508c331b9c2baa4b77e30b2e16a3cc7 chash=f00e36ecb8217498d7e2c16c45817caab721aa32 group=bin mode=0644 owner=root path=usr/share/polkit-1/rules.d/cosmic-settings-daemon.rules pkg.content-hash=file:sha512t_256:817fa5dfc0cd67ce664d9da08f4dfaa8a7ab558f10e0288a4aafb0c80e540231 pkg.content-hash=gzip:sha512t_256:b6da261f2107ffed37cbb0cf83fef8e6a50d1fbad345db567c57a3e87a3ccf46 pkg.csize=185 pkg.size=278
+file 901341f1fe10b67786da706a52de60df18740d5f chash=18168d0776f9646997246f3d5af9d521534333c7 elfarch=i386 elfbits=64 elfhash=5dff8255487c659741298cfef1dec22d28560840 group=bin mode=0755 owner=root path=usr/bin/cosmic-settings-daemon pkg.content-hash=gelf:sha512t_256:377272a2f4e0f98794369eda93631f283a16d98380f211d6acf20dd9c066e133 pkg.content-hash=gelf.unsigned:sha512t_256:377272a2f4e0f98794369eda93631f283a16d98380f211d6acf20dd9c066e133 pkg.content-hash=file:sha512t_256:2f3147e4319544865eba7365acf4ec98f4480ea71fc98286ca5e92659447c687 pkg.content-hash=gzip:sha512t_256:308bfb2cd6e93aa4f9ad9520d0e611d1c16251adf79eda93cf2336f23d1b66e6 pkg.csize=20683404 pkg.size=68284632
+depend fmri=pkg:/library/opensun/libudev@0.4.1-2026.1.0.0 type=require
+depend fmri=pkg:/library/opensun/pipewire@1.6.12-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

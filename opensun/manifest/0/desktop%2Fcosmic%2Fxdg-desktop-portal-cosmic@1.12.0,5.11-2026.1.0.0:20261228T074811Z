@@ -1,0 +1,33 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/xdg-desktop-portal-cosmic@1.12.0,5.11-2026.1.0.0:20261228T074811Z
+set name=pkg.summary value="COSMIC desktop portal backend"
+set name=info.upstream-url value=https://github.com/pop-os/xdg-desktop-portal-cosmic
+set name=info.source-url value=https://github.com/pop-os/xdg-desktop-portal-cosmic.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7f074de5cd1a1602153296a6092d77a794e51089 chash=c422656b8acf887b349f322cae4b70a8294ce4ba license=GPL-3.0 pkg.content-hash=file:sha512t_256:541532f684489d20ae201e3f808b20b8a3a056c7ac393fcedb62c007333f00d1 pkg.content-hash=gzip:sha512t_256:150713458bde1eeb431fbf17a84875b314e65e13c04b165dc3f6f3ae6810f273 pkg.csize=12149 pkg.size=35158
+dir group=bin mode=0755 owner=root path=usr/share/xdg-desktop-portal
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1
+dir group=other mode=0755 owner=root path=usr/share/icons
+dir group=bin mode=0755 owner=root path=usr/share/xdg-desktop-portal/portals
+file c09de5c6e34ab0bed6d6f2c215efb32a8eefcab5 chash=f912fd3f126c8b7d3b6ae8b8ea98d35d2dd282d0 group=bin mode=0644 owner=root path=usr/share/xdg-desktop-portal/cosmic-portals.conf pkg.content-hash=file:sha512t_256:79d4d4fc2b0255fc1a48d2a384e82ed1f4373477b7755f62210158023cceec18 pkg.content-hash=gzip:sha512t_256:f307ed7b9c5efd7aba79428fc3681441d71609678e10fe8ccf22278ae69ee1eb pkg.csize=101 pkg.size=93
+file 84563e1a19607b98dd1a23dd6c388803ceafe0e2 chash=702fae3c6cf2867ab00f74e455d21a069c889ab7 group=bin mode=0644 owner=root path=usr/share/xdg-desktop-portal/portals/cosmic.portal pkg.content-hash=file:sha512t_256:7093f69b5fe2c819a7f635592f490bba614043c301c0de3f8f8e6e6189eb9268 pkg.content-hash=gzip:sha512t_256:acb0288217d1d95a1bd453ab5ee6377d9f2037ae069ba0947755c621f41f50b5 pkg.csize=145 pkg.size=317
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1/services
+file 980d2abb6b5bdba2124a4d687dc05277ffb62cf9 chash=8c7ebb6b1b625b57dde2a88cc4ea7e1680d37158 group=bin mode=0644 owner=root path=usr/share/dbus-1/services/org.freedesktop.impl.portal.desktop.cosmic.service pkg.content-hash=file:sha512t_256:5a026c7dbce963f41eec14fa319b200fdefea3da7b6a7ef66df4d5901435c3b4 pkg.content-hash=gzip:sha512t_256:68d9dc977d643bec2a02cac76ef79e2d3ea946f8a74abf2145d8b41d0a316402 pkg.csize=123 pkg.size=174
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable/actions
+file c0243053195857620446d533158c6648dba7a3d2 chash=23866144e1b5fff69f0a5dcde7993fde7717f8c4 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/scalable/actions/screenshot-window-symbolic.svg pkg.content-hash=file:sha512t_256:24907f73c12a8cf8680c171c519c4f66a339b722c8315c162eb7d78234fba231 pkg.content-hash=gzip:sha512t_256:857fe022534553f0f8c51b7bd2c086f5334cae6150c2cc5d223fe52df40a43c4 pkg.csize=228 pkg.size=372
+file e2931f757ec93c99e66b5628b7bf9647ebe98e36 chash=a337116d5350f12252c6643269fbda1fd749a736 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/scalable/actions/screenshot-selection-symbolic.svg pkg.content-hash=file:sha512t_256:576b8ed516f8f7f8eaba7cdafbb36f870eef096fe63f1f7a464b56d14f662c07 pkg.content-hash=gzip:sha512t_256:c6ce28e344dfb5021fad23887cfe7312be5c34460af975511ff73c015b421687 pkg.csize=263 pkg.size=482
+file f802a1b8cc7c8a02e94a3f18147ea7d6a3edafb6 chash=77b8ff1b1e39c660d64e24beb5d1b565ac2d4167 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/scalable/actions/screenshot-screen-symbolic.svg pkg.content-hash=file:sha512t_256:2c124c09c65dc7137d9f226d1f0dd6da5d3fce9c74217ea5b6b84dd1e71908a6 pkg.content-hash=gzip:sha512t_256:602ba0a9a399522809d38f283e06eef25bbeec7888b44d60c5e87a578f4db677 pkg.csize=394 pkg.size=898
+dir group=bin mode=0755 owner=root path=usr/lib/systemd
+dir group=bin mode=0755 owner=root path=usr/lib/systemd/user
+file d7a55f7d7d37afca8afca0f3259ac691b9c97f4c chash=6e9217a7bd2b1e83a24c0210939d3cde7b41bfa2 group=bin mode=0644 owner=root path=usr/lib/systemd/user/org.freedesktop.impl.portal.desktop.cosmic.service pkg.content-hash=file:sha512t_256:a8d02772ee2dfc0c1cff412091f7bbf2694bcc13aef478c4497fef7c4c39e743 pkg.content-hash=gzip:sha512t_256:625e53463413bcfce76335dcefb79db28a00d4d1fdddaf6671eb00e69e502671 pkg.csize=157 pkg.size=179
+file 9362478a5afe4b6ca05cc37197495762edb09ced chash=97cd723c6af47c242a2e2f4b2aa5fec6e63ab212 elfarch=i386 elfbits=64 elfhash=1f7f232077034dc8cf0e8610541f91eb786cfd6d group=bin mode=0755 owner=root path=usr/libexec/xdg-desktop-portal-cosmic pkg.content-hash=gelf:sha512t_256:56ccae36bfd69b0d41d728e181e3f8d1775c653bc05e4fdbda2592dc16e2990b pkg.content-hash=gelf.unsigned:sha512t_256:56ccae36bfd69b0d41d728e181e3f8d1775c653bc05e4fdbda2592dc16e2990b pkg.content-hash=file:sha512t_256:e33ea18a81eeb83ef6af136d5e11ae11e2494b784d8098e610bfb33c340b0ac6 pkg.content-hash=gzip:sha512t_256:39fb1ec8028d512cfe8cff87fc617d65d2d2adfe6efcf915210afe80aac88409 pkg.csize=46453802 pkg.size=155383584
+depend fmri=pkg:/library/glib2@2.86.5-2026.0.0.0 type=require
+depend fmri=pkg:/library/opensun/pipewire@1.6.12-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require
+depend fmri=pkg:/library/opensun/mesa@26.3.3-2026.1.0.0 fmri=pkg:/x11/library/mesa@21.3.9-2025.0.0.3 type=require-any

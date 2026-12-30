@@ -1,0 +1,39 @@
+set name=pkg.fmri value=pkg://opensun/system/storage/fibre-channel/port-utility@0.5.11,5.11-2026.1.0.0:20261228T074148Z
+set name=pkg.summary value="Fibre Channel HBA Port utility"
+set name=pkg.description value="Utility for Fibre Channel Host Bus Adapters"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/network variant.opensolaris.zone=global
+file 34dc43bb1a1843990bb5977dec2bce3a04ea9496 chash=d77826d5121af63b89bc2f1b1067b7205a6d2a68 group=sys mode=0444 owner=root path=lib/svc/manifest/network/npiv_config.xml pkg.content-hash=file:sha512t_256:f8f136e8215c9fc301283e46a3e17d580fe63cad4e5bf2a0221bb8db979c0c55 pkg.content-hash=gzip:sha512t_256:fabccd89701555cb1239c880cc5c60bfc5e37554e03514ddcbdf5a1c1f8e344f pkg.csize=972 pkg.size=2107 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system variant.opensolaris.zone=global
+file 2e2a930bf90a2bb829fcb946eb699e8620940ad8 chash=2d0c153177473b0ba50f4d865bd476550b034050 group=sys mode=0444 owner=root path=lib/svc/manifest/system/fcoe_initiator.xml pkg.content-hash=file:sha512t_256:a3bcc4262efe80e9124298e34cf2e62aa64305eb6d05262e9a99d67a0b6da8b7 pkg.content-hash=gzip:sha512t_256:9de820ebd58b3ed26d8201cebbf56a39608e5f84a130033396795376cc7a84ba pkg.csize=1122 pkg.size=2420 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+file 373c4b8663a35bb2ae6416b3cd91c8242be141dd chash=87a84334406732a7a42f0173566b12be21420887 group=sys mode=0444 owner=root path=lib/svc/manifest/system/fcoe_target.xml pkg.content-hash=file:sha512t_256:e501c80ab69ea078ab398390d958ccde9c50fdf7c7d9b781f6c90ccff4a1a4b6 pkg.content-hash=gzip:sha512t_256:ccfd1313a545f5386504045008b4c92885421a2ac7771f23cfc2b6f2cb23dca2 pkg.csize=1148 pkg.size=2560 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file 9d976fd9d34ddb1454884a86af0b63f777bd9d60 chash=c71b61fb2d3b2b04a3e74277d048020de271a622 group=bin mode=0555 owner=root path=lib/svc/method/npivconfig pkg.content-hash=file:sha512t_256:3f24e5e355760dbe0746697684d757a8a4113dd60127147f80ef910882acbfb1 pkg.content-hash=gzip:sha512t_256:aec6432c10c95884333128e66f105f6ab03d8463a02ff54a257ce65ccd7586a8 pkg.csize=688 pkg.size=1231 variant.opensolaris.zone=global
+file e004779513fadaa14c9c62b5fb51796cb6154f47 chash=12290612b8e80dc488fed1647a67fdda5dc5581e elfarch=i386 elfbits=32 elfhash=8ee90dbfe61479000a164e70b47d4b0a83462cbc group=bin mode=0555 owner=root path=lib/svc/method/svc-fcoei pkg.content-hash=gelf:sha512t_256:d9fb0d2d7804098007da60ef21461f7e985129a71a4d0b4d539e32bd70ae8bac pkg.content-hash=gelf.unsigned:sha512t_256:d9fb0d2d7804098007da60ef21461f7e985129a71a4d0b4d539e32bd70ae8bac pkg.content-hash=file:sha512t_256:d15a3cc9fa7e863f516a490aeb57aa06a103d1ec3bc76538ab1543f16d3b8945 pkg.content-hash=gzip:sha512t_256:fb56d2c6411346a3f3142620c7dc4101b7b2d73c1caa02fc706f61aea93e6419 pkg.csize=3345 pkg.size=12452 variant.opensolaris.zone=global
+file d7bad69c7f90eb3fd177e531c89f81f2e8f9d754 chash=ecee8cd609c6497f1f36f0e1f232009bb97cc3bd elfarch=i386 elfbits=32 elfhash=0e66f028b3f2dc4d61b5509d9583e95c80388409 group=bin mode=0555 owner=root path=lib/svc/method/svc-fcoet pkg.content-hash=gelf:sha512t_256:587256675b1726f43d0cd9f4e74922e46e53d01f54ce9315fd6a90775b85001b pkg.content-hash=gelf.unsigned:sha512t_256:587256675b1726f43d0cd9f4e74922e46e53d01f54ce9315fd6a90775b85001b pkg.content-hash=file:sha512t_256:1cdf8be9471d6de5d357b24f7d14fb9bc53c4cedf2aea399c6dbf1cdafb7d644 pkg.content-hash=gzip:sha512t_256:2a9004e6fe228fbe21b1f5275388d15abccb2d0859eac9e817e025c4738a8676 pkg.csize=3345 pkg.size=12452 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/sbin
+hardlink path=usr/sbin/fcadm target=../../usr/sbin/fcinfo
+file 89f24f4c30fc8c51d0d3b5aa3d6be5a58be5bdac chash=3d7820c7ef1680c94e29cb74abba85cb9c4601dc elfarch=i386 elfbits=32 elfhash=ff45762f4efcacd2ddf0bd4fb6321141bd0fc706 group=bin mode=0555 owner=root path=usr/sbin/fcinfo pkg.content-hash=gelf:sha512t_256:6d1f497ceb12387e950c0ffdfc01d634d69b265ce0be843b5d2a19db0041e402 pkg.content-hash=gelf.unsigned:sha512t_256:6d1f497ceb12387e950c0ffdfc01d634d69b265ce0be843b5d2a19db0041e402 pkg.content-hash=file:sha512t_256:fd7385a2683fc45fdc5fbe5be07086a878f689af0682c98624e2860ca958f6a8 pkg.content-hash=gzip:sha512t_256:314c981f8b59c0beeb24372d5a1598a0fe35ecea344235b3acc9f29a72e93be3 pkg.csize=27019 pkg.size=65228
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+link facet.doc.man=true path=usr/share/man/man8/fcadm.8 restart_fmri=svc:/system/update-man-index:default target=fcinfo.8
+file 47c989a73028508f9deca496c09c38435539e381 chash=0703f4a097371a3650c16477ff8fc61436ef2a89 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/fcinfo.8 pkg.content-hash=file:sha512t_256:f31864223c52ace9487409973eb66081b7fafaa6a3faad463b2fd208b59c35ca pkg.content-hash=gzip:sha512t_256:8727fd1502292b0fd38a08359b5df98f5a63e31c22951ace87714a12e19dc467 pkg.csize=5123 pkg.size=32524 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Utility for Fibre Channel Host Bus Adapters" hotline="Please contact your local service provider" name="Fibre Channel HBA Port utility" pkg=SUNWfcprt vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="NPIV Utility for Fibre Channel Host Bus Adapters (root)" hotline="Please contact your local service provider" name="Fibre Channel HBA Port NPIV utility (root)" pkg=SUNWfcprtr vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/network/npiv_config value=svc:/network/npiv_config:default value=svc:/system/fcoe_initiator value=svc:/system/fcoe_initiator:default value=svc:/system/fcoe_target value=svc:/system/fcoe_target:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcsd@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/storage/stmf@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library/libfcoe@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library/storage/fibre-channel/hbaapi@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=service/storage/fibre-channel/fc-fabric type=require

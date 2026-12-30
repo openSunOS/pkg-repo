@@ -1,0 +1,17 @@
+set name=pkg.fmri value=pkg://opensun/system/boot/real-mode@0.5.11,5.11-2026.1.0.0:20261228T074138Z
+set name=pkg.summary value="Realmode Modules"
+set name=pkg.description value="Realmode Modules"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=boot variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=boot/solaris variant.opensolaris.zone=global
+hardlink path=boot/solaris.xpm target=splashimage.xpm variant.opensolaris.zone=global
+file 785e120126fde35eca303f7518c86e9aa2dc1e29 chash=df2290103b54c2fbd93e9398bd97dd5934ff996f group=sys mode=0644 original_name=SUNWrmodr:boot/solaris/bootenv.rc owner=root path=boot/solaris/bootenv.rc pkg.content-hash=file:sha512t_256:d40d8e15bcf2647413d768f353a6c4fd39c69784b440826da11388a9dde8b842 pkg.content-hash=gzip:sha512t_256:30a4c722cb412b42a4c4ff2690342f53697a99307605285ef21440299beab285 pkg.csize=658 pkg.size=1418 preserve=renamenew variant.opensolaris.zone=global
+file e0aa931fff69c9f62a95fa6410502e18dd3aeca1 chash=648b35009d84e5b6c6e0b60ff81e24b113f51480 group=sys mode=0644 owner=root path=boot/splashimage.xpm pkg.content-hash=file:sha512t_256:a8808b154be9cc5916bfa112a8d15617d6c5383744dc6e057fa0321374dfce02 pkg.content-hash=gzip:sha512t_256:783dedd18b62af00cb587db246df24abf2afa7c95ba193773ac1facc2debbd23 pkg.csize=2229 pkg.size=309500 variant.opensolaris.zone=global
+legacy arch=i386 category=system desc="Realmode Modules, (Root)" hotline="Please contact your local service provider" name="Realmode Modules, (Root)" pkg=SUNWrmodr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Realmode Modules, (Usr)" hotline="Please contact your local service provider" name="Realmode Modules, (Usr)" pkg=SUNWrmodu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/service/fault-management/snmp-notify@0.5.11,5.11-2026.1.0.0:20261228T074134Z
+set name=pkg.summary value="SNMP Notification Daemon for System Events"
+set name=pkg.description value="snmp-notify is a small, lightweight daemon that subscribes to both software and FMA problem lifecycle events.  Upon receipt of an event, it produces an SNMP notification based on a set of notification preferences which are stored in the SMF service configuration repository."
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system/fm
+file ca44b243498d8d7d0603d6d055f27746f87883e4 chash=cfc6aabb419910dad07b00a5c70e6e41f8262260 group=sys mode=0444 owner=root path=lib/svc/manifest/system/fm/snmp-notify.xml pkg.content-hash=file:sha512t_256:8d59526d80a068450a355719a291d1d7a588dd735883b2c5ff83e48b16d7f134 pkg.content-hash=gzip:sha512t_256:75a4c91f20b47bf439dfcf26889d33e0dcbfaeb2966f1d4c0611fe255c7af1b7 pkg.csize=1640 pkg.size=4330 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/fm
+dir group=bin mode=0755 owner=root path=usr/lib/fm/notify
+file 9a88a8f4bd96a626fce87a8116a32611b970bbc4 chash=cbd3635cca46205e44c2e9fb44379d391582a226 elfarch=i386 elfbits=32 elfhash=9d9c79865e51f0c883e8a373115ab4a354d52529 group=bin mode=0555 owner=root path=usr/lib/fm/notify/snmp-notify pkg.content-hash=gelf:sha512t_256:26b40dc2e83081222678d387d6ab0500e9f6eaf1ee28a58169283076ada62f81 pkg.content-hash=gelf.unsigned:sha512t_256:26b40dc2e83081222678d387d6ab0500e9f6eaf1ee28a58169283076ada62f81 pkg.content-hash=file:sha512t_256:af96307aba5f003bbf6762e217ffa951c4c7a07176687077742d60d2bc418d00 pkg.content-hash=gzip:sha512t_256:651a56d4236a3f43bbed1c4f352f4fe612eacc0fca507c20ea3b33688c32be49 pkg.csize=11831 pkg.size=29468
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/fm/snmp-notify value=svc:/system/fm/snmp-notify:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/service/fault-management@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/management/snmp/net-snmp/32@5.9.4-2026.0.0.6 type=require
+depend fmri=pkg:/system/management/snmp/net-snmp@5.9.4-2026.0.0.6 type=require

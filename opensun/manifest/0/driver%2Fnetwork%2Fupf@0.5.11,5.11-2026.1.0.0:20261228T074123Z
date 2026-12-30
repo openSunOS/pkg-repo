@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/upf@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="ADMtek USB to Fast Ethernet Driver"
+set name=pkg.description value="ADMtek USB to Fast Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file fe26fb5a3a9898f01e31b7d1852347a299100843 chash=903c179fd0c5e87d8172f01540617539e7060f1f elfarch=i386 elfbits=64 elfhash=f87599eea52c07fb18ce28008d0491e53365a66b group=sys mode=0755 owner=root path=kernel/drv/amd64/upf pkg.content-hash=gelf:sha512t_256:8ae9ac130059c11e2cdf79d822561c7fd6c0f73025f20770ac9bece909ddccb7 pkg.content-hash=gelf.unsigned:sha512t_256:8ae9ac130059c11e2cdf79d822561c7fd6c0f73025f20770ac9bece909ddccb7 pkg.content-hash=file:sha512t_256:fb906f6e955e69184dd17a4b69843dd96035b28557102340b6ebafc6a7cfaf6e pkg.content-hash=gzip:sha512t_256:7409078e6d72480f10807271b938f408377b6bf02c2a5ce95151ede2e8a062ec pkg.csize=9398 pkg.size=21408 reboot-needed=true variant.opensolaris.zone=global
+driver alias=usb334,1701 alias=usb3f0,811c alias=usb411,1 alias=usb411,5 alias=usb411,9 alias=usb45e,7a alias=usb49f,8511 alias=usb4bb,904 alias=usb4bb,913 alias=usb4bb,93a alias=usb506,4601 alias=usb50d,121 alias=usb557,2007 alias=usb56e,200c alias=usb56e,4002 alias=usb56e,4005 alias=usb56e,400b alias=usb56e,4010 alias=usb56e,abc1 alias=usb5cc,3000 alias=usb66b,8b4 alias=usb66b,200c alias=usb66b,2202 alias=usb66b,2203 alias=usb66b,2204 alias=usb66b,2206 alias=usb66b,400b alias=usb67c,1001 alias=usb707,200 alias=usb707,201 alias=usb7a6,986 alias=usb7a6,1986 alias=usb7a6,8511 alias=usb7a6,8513 alias=usb7a6,8515 alias=usb7aa,4 alias=usb7aa,d alias=usb7b8,110c alias=usb7b8,200c alias=usb7b8,4002 alias=usb7b8,4004 alias=usb7b8,4007 alias=usb7b8,400b alias=usb7b8,400c alias=usb7b8,4102 alias=usb7b8,4104 alias=usb7b8,abc1 alias=usb7c9,b100 alias=usb83a,1046 alias=usb83a,5046 alias=usb83a,b004 alias=usb846,1020 alias=usb8d1,3 alias=usb8dd,986 alias=usb8dd,987 alias=usb8dd,988 alias=usb8dd,8511 alias=usb951,a alias=usbb39,109 alias=usbb39,901 alias=usbdb7,2 alias=usbe66,400c alias=usb1044,8002 alias=usb1342,304 alias=usb15e8,9100 alias=usb15e8,9110 alias=usb2001,200c alias=usb2001,4001 alias=usb2001,4002 alias=usb2001,4003 alias=usb2001,400b alias=usb2001,4102 alias=usb2001,abc1 clone_perms="upf 0666 root sys" name=upf perms="* 0666 root sys"
+license 48a60842b9aafdcaf41fab79ada8a2a397a3aa17 chash=c5318a18f162b9d70e7fcc23a5ee1b72de9539af license=usr/src/uts/common/io/upf/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:b424dbef8476c08cb4cff00a78d13134bb9416893ba9206187d3c83c033bdefb pkg.content-hash=gzip:sha512t_256:d16a98d914d7ef9f6adb2284ad2420510d99271ae5ad2a69afbbfb4798a6b37f pkg.csize=837 pkg.size=1585
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=driver/usb/usbgem type=require
+depend fmri=pkg:/driver/usb/usbgem@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

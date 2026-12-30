@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/system/ficl@4.1.0,5.11-2026.1.0.0:20261228T074138Z
+set name=pkg.summary value="FICL Forth Implementation"
+set name=pkg.description value="Forth Inspired Command Language"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+dir group=bin mode=0755 owner=root path=usr/bin/i86
+file 02c9b4b09882fc7652000b118815841ef8693747 chash=ae9d0921f2421979f0a5e51afa3b516881d02478 elfarch=i386 elfbits=32 elfhash=c574bcdba9d653971502cbc63e0bf77eb9c1a56f group=sys mode=0555 owner=root path=usr/bin/i86/ficl-sys pkg.content-hash=gelf:sha512t_256:ecd1515f905ea9140e66c3f938a589854ebef5658030592733f3cd4771f36892 pkg.content-hash=gelf.unsigned:sha512t_256:ecd1515f905ea9140e66c3f938a589854ebef5658030592733f3cd4771f36892 pkg.content-hash=file:sha512t_256:712ea54d4c6eddd1b3797ef2c95e319229ceb329f5efb27033f9172a8e0c88fe pkg.content-hash=gzip:sha512t_256:753356b5a022f5c1c4242a91e30ed73e209ee5d8335ac5e615d777fc929305b6 pkg.csize=5826 pkg.size=15668
+file 57c3cd31f5c4fc83e15e3bb2f4646525a53a2d84 chash=d38563504c351217fe47c442e0873a6283888bc1 elfarch=i386 elfbits=64 elfhash=b0fe686bafd0e4ad423f434955bd5bcdcf2fcf21 group=sys mode=0555 owner=root path=usr/bin/ficl-sys pkg.content-hash=gelf:sha512t_256:e57cbe837f9d334eb29b19c8880a5e3ed8fd4bd62fd0efb8b3745604b8914519 pkg.content-hash=gelf.unsigned:sha512t_256:e57cbe837f9d334eb29b19c8880a5e3ed8fd4bd62fd0efb8b3745604b8914519 pkg.content-hash=file:sha512t_256:53fae2d232e6f753f5a40dad3c1a62584f3a4501a6317dba4a78e35c0cb69712 pkg.content-hash=gzip:sha512t_256:bd52921b4af3686ee04996e779e2086dd84b9b4bf3604e622a18d6716928bb2d pkg.csize=5936 pkg.size=17592
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+file f5f98d59ddd5b36e367ca6d670538d5727488ee9 chash=2ee5abc668d781a119ce4ce0ea860e7d73513733 elfarch=i386 elfbits=64 elfhash=1aa1e3a315f737fb0005b0ad3663a31c32332f3f group=sys mode=0755 owner=root path=usr/lib/amd64/libficl-sys.so.4.1.0 pkg.content-hash=gelf:sha512t_256:40c9f50f2aed0b7a8c0b3882673b942449e10d6e40ba4f057014f22e91e70de4 pkg.content-hash=gelf.unsigned:sha512t_256:40c9f50f2aed0b7a8c0b3882673b942449e10d6e40ba4f057014f22e91e70de4 pkg.content-hash=file:sha512t_256:3b40e38d9e0bdb6995a3b1a3291446d560578bdf97488933e30adab6d3152310 pkg.content-hash=gzip:sha512t_256:b6fbfa414130b6bbf98edb29ea8e11c6710bf354aca0c9668db5502e9b6544c4 pkg.csize=111534 pkg.size=279480
+file 0e5f6debfaa9a2e0bd9d0a69e8ff1af95ecd272f chash=d636ec45c16e3f99a24e5d8a527d6735815ed6ca elfarch=i386 elfbits=32 elfhash=eb7e85404ebb9a2af470753e8969bc1b635751b3 group=sys mode=0755 owner=root path=usr/lib/libficl-sys.so.4.1.0 pkg.content-hash=gelf:sha512t_256:aed7305813ec4d7f0721cbe9793f404c9b12e052bae442a85b8bce3a1c786b23 pkg.content-hash=gelf.unsigned:sha512t_256:aed7305813ec4d7f0721cbe9793f404c9b12e052bae442a85b8bce3a1c786b23 pkg.content-hash=file:sha512t_256:5c290555283a59db13a32fda2dbf086e095ebf2ca6775a2ac563b2a0a07189b6 pkg.content-hash=gzip:sha512t_256:1dd3d303758ce6374f76c33510b7bf82fb33b9174c41a6b5987d046516631bab pkg.csize=100925 pkg.size=224468
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 37d37038bb7af319769286db5afb5211c92b63f0 chash=b57e786008247f8d95c6786ef50f4f3063e1d3fa license=usr/src/common/ficl/LICENSE pkg.content-hash=file:sha512t_256:3c3489cdb8189e4a7c20bb17ff483cda742817964c38dcd2177ec55d0e9631c1 pkg.content-hash=gzip:sha512t_256:8c56ede0f9ea0a4dced6f43a17390f8f12daf10232edeb2af95811dcefc5356b pkg.csize=665 pkg.size=1239
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/library/libtecla@1.6.0-2026.1.0.0 type=require
+depend fmri=pkg:/library/zlib@1.3.2-2026.0.0.0 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

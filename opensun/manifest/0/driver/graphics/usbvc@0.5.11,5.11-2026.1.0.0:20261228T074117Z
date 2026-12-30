@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/graphics/usbvc@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="USB Video Class Driver"
+set name=pkg.description value="usbvc (USB Video Class Driver)"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 81345b6042fe01e629e5db7c1608d535d16aa20e chash=cc594e26803417c6541682be9d471509aaaf4175 elfarch=i386 elfbits=64 elfhash=870d187d39c81ada9d565bcd106786f9240ae8e6 group=sys mode=0755 owner=root path=kernel/drv/amd64/usbvc pkg.content-hash=gelf:sha512t_256:71481e4cc6aad583fc5d5796f4b39bd89d08af3156ec021a3c294b801bf26725 pkg.content-hash=gelf.unsigned:sha512t_256:71481e4cc6aad583fc5d5796f4b39bd89d08af3156ec021a3c294b801bf26725 pkg.content-hash=file:sha512t_256:3c279e052661b5bae019e4fa59b1a3187d39db1c1aa200341e7c4463daa780d8 pkg.content-hash=gzip:sha512t_256:2af96e7c101052dc51e21e8dba17304f30c4d2ca9a9152be649f112fc45baa8a pkg.csize=26661 pkg.size=66760 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 6a28cae0a6642e8adf673fd85221653c336241c7 chash=7a88d7083440e991817aabf0a9417227d4f271bf facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/usbvc.4d pkg.content-hash=file:sha512t_256:16172e0ba05ea4bf4fc70c9f071acc075354f07fe60645d06de7822803ea9a74 pkg.content-hash=gzip:sha512t_256:6d605fa11e69b9b19fe8d30f0a674b02989817a9fa4bcb51291e9dc3375933fa pkg.csize=3260 pkg.size=9172 restart_fmri=svc:/system/update-man-index:default
+driver alias=usbia46d,8c1.config1.0 alias=usbia46d,8c2.config1.0 alias=usbia46d,8c3.config1.0 alias=usbia46d,8c5.config1.0 alias=usbia,classe name=usbvc perms="* 0666 root sys"
+legacy arch=i386 category=system desc="usbvc (USB Video Class Driver)" hotline="Please contact your local service provider" name="USB Video Class Driver" pkg=SUNWusbvc vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

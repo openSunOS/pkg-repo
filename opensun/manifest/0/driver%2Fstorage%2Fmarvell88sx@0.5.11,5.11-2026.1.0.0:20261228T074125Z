@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/marvell88sx@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="Marvell 88sx sata driver"
+set name=pkg.description value="Marvell 88sx sata driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 0c277c3a88c70edd60fb2864754730d1c6b70b0b chash=f0e36caf60419308a277076ad7fb117d9b737254 elfarch=i386 elfbits=64 elfhash=6d1c7f1458656aa7ff0616e27af7f8111d0c1f2f group=sys mode=0755 owner=root path=kernel/drv/amd64/marvell88sx pkg.content-hash=gelf:sha512t_256:2b08ffe1042eaceff2a13b1de26845caae354e4e3b14e65a891dc3f4fb7192cd pkg.content-hash=gelf.unsigned:sha512t_256:2b08ffe1042eaceff2a13b1de26845caae354e4e3b14e65a891dc3f4fb7192cd pkg.content-hash=file:sha512t_256:585002e1307a65e0e4dc88c12991ab84dae14c9c7b8e82c58a56a16e23f25e34 pkg.content-hash=gzip:sha512t_256:8b0d1e6ca4abeafb976fa3aa192649ca3ff3688fa89c85a788d02a8f8ecc5fc5 pkg.csize=26017 pkg.size=95112 reboot-needed=true variant.opensolaris.zone=global
+driver alias=pci11ab,5040 alias=pci11ab,5041 alias=pci11ab,5080 alias=pci11ab,5081 alias=pci11ab,6041.9 alias=pci11ab,6081.9 class=scsi-self-identifying name=marvell88sx perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Marvell 88sx sata driver" hotline="Please contact your local service provider" name="Marvell 88sx sata driver" pkg=SUNWmv88sx vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

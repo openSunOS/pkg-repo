@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audiovia823x@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="SUNW Audio Driver for VIA VT823x"
+set name=pkg.description value="SunOS audio device driver for VIA VT823x south bridges"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 1679333f3d57f2a37167fe21065e85e32e8a581b chash=b2f723559af7b36b3045ea6134d05f72b4cd7322 elfarch=i386 elfbits=64 elfhash=012e0d376a619d7b020f8747fe5c2d02ebd2ae30 group=sys mode=0755 owner=root path=kernel/drv/amd64/audiovia823x pkg.content-hash=gelf:sha512t_256:0a3ca69c5681f53e1bea22f28e8cb8c442c934fe1a6628ea6b4dbb2069640931 pkg.content-hash=gelf.unsigned:sha512t_256:0a3ca69c5681f53e1bea22f28e8cb8c442c934fe1a6628ea6b4dbb2069640931 pkg.content-hash=file:sha512t_256:211f1b99bcaff61510c56a42846a22adb2f91cd61a1acb22a104e889845d5e2b pkg.content-hash=gzip:sha512t_256:32432f46bf9e65f1b55cca5f4c53dba432badaf42adfd0c32bd7b202d357289c pkg.csize=5252 pkg.size=15488 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 5cb4ef13c55d5cc013a812f1d68530238c6ed6fb chash=3317164d60cb7345e079bc0072f2a5cc2050986e facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audiovia823x.4d pkg.content-hash=file:sha512t_256:457c2fa0a240867a51eff17f7112bd92ff354dbaf55d1824cf2c17a66dc8b130 pkg.content-hash=gzip:sha512t_256:c34eb9fab07149df5ab242c174ad7debe128114f6453a3df30bf0414462a9835 pkg.csize=855 pkg.size=1470 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1106,3059 name=audiovia823x
+legacy arch=i386 category=system desc="SunOS audio device driver for VIA VT823x south bridges" hotline="Please contact your local service provider" name="SUNW Audio Driver for VIA VT823x" pkg=SUNWvia823x vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

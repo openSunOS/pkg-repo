@@ -1,0 +1,28 @@
+set name=pkg.fmri value=pkg://opensun/system/library/libutempter@0.5.11,5.11-2026.1.0.0:20261228T074143Z
+set name=pkg.summary value="Interface to record user sessions in utmpx database"
+set name=pkg.description value="Interface to record user sessions in utmpx database"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+file d4dc694b2a4b7793ff2d8997878bb5202bcdda57 chash=8b5c91d241b2303dcd2a0c30aa80cb22a5d174e6 group=bin mode=0644 owner=root path=usr/include/utempter.h pkg.content-hash=file:sha512t_256:2723903f9e270ec97f19c8e2baa617a494b7c3e832c3375e102b14bec8e722b3 pkg.content-hash=gzip:sha512t_256:e9bc6b2448e4000669ce59ec71780c97d80b52bfc73a3aedf82be22e670fe1a2 pkg.csize=922 pkg.size=1796
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libutempter.so target=libutempter.so.1
+file 7b5db4daedbac0eaf36b665b4cb74d52a89f5ea3 chash=239e6647bbaa25d4a58a61a6c7933f352d00e12e elfarch=i386 elfbits=64 elfhash=c0e0ab476c7701f33f9c6ba89c540f9cb48f8ec5 group=bin mode=0755 owner=root path=usr/lib/amd64/libutempter.so.1 pkg.content-hash=gelf:sha512t_256:6b530c831da7844e62dec23bfaf4c1a1f0f79ebff3eca87fb0640a4837682a1b pkg.content-hash=gelf.unsigned:sha512t_256:6b530c831da7844e62dec23bfaf4c1a1f0f79ebff3eca87fb0640a4837682a1b pkg.content-hash=file:sha512t_256:bf1acd4a8fb0b3045e6c6048581d36d5234110fcd8c9229766e415ce7ccf269c pkg.content-hash=gzip:sha512t_256:e7d0ab524d1d32f4924b9c34475f752ff17bbd3c96ba16bfa4f7c39555850b8b pkg.csize=4354 pkg.size=14816
+link path=usr/lib/libutempter.so target=libutempter.so.1
+file b80b01413950ce11f2843e253c42eafa29e91b5a chash=9c9c3126a525ec417157d6bcbb4d75525808a4e9 elfarch=i386 elfbits=32 elfhash=e597b11998368fd153eaa6ec0c3527c610bae52f group=bin mode=0755 owner=root path=usr/lib/libutempter.so.1 pkg.content-hash=gelf:sha512t_256:958970c9d510fb5b15e57261e8df4fb58a0701c53e375ee6a20478eb957124e2 pkg.content-hash=gelf.unsigned:sha512t_256:958970c9d510fb5b15e57261e8df4fb58a0701c53e375ee6a20478eb957124e2 pkg.content-hash=file:sha512t_256:ce8e5d8ed3515a08aa6a671afcd3556c1219c580c635896b1bb35fec42d4478c pkg.content-hash=gzip:sha512t_256:bcbf1594fe6d39b2479a555c587ed4b0ff4123b85d6b13097234430532c98101 pkg.csize=4092 pkg.size=13388
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man3utempter
+link facet.doc.man=true path=usr/share/man/man3utempter/addToUtmp.3utempter restart_fmri=svc:/system/update-man-index:default target=utempter_add_record.3utempter
+link facet.doc.man=true path=usr/share/man/man3utempter/removeFromUtmp.3utempter restart_fmri=svc:/system/update-man-index:default target=utempter_add_record.3utempter
+link facet.doc.man=true path=usr/share/man/man3utempter/removeLineFromUtmp.3utempter restart_fmri=svc:/system/update-man-index:default target=utempter_add_record.3utempter
+file 43b6c9cf586bc4f58e0ae25e581d95f2188a1a6a chash=6c0e51aee1ead9bfc67b26ad6de3bcca1cb7ff4d facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man3utempter/utempter_add_record.3utempter pkg.content-hash=file:sha512t_256:d0f68c33eb7fa2abfcba9f893c42cd0aa40a606ffa69d7ab97457472aa95e91b pkg.content-hash=gzip:sha512t_256:d055770befc9f1a71334e5e039aa8f25c1be8105b91b8a92f754071e0478aabf pkg.csize=1697 pkg.size=3936 restart_fmri=svc:/system/update-man-index:default
+link facet.doc.man=true path=usr/share/man/man3utempter/utempter_remove_added_record.3utempter restart_fmri=svc:/system/update-man-index:default target=utempter_add_record.3utempter
+link facet.doc.man=true path=usr/share/man/man3utempter/utempter_remove_record.3utempter restart_fmri=svc:/system/update-man-index:default target=utempter_add_record.3utempter
+license ee252905db4110d2236b35a6a1ec043e8b4a8c33 chash=974fc019ee30105672e4498ac6f0e3efc5c68356 license=usr/src/lib/libutempter/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:2bb9b329b8b4d7b715c86d58726dec180c1458ab0b28a3079d115d4c5d9862c2 pkg.content-hash=gzip:sha512t_256:6f9b1deac56ba0099277cfcc4960266959db0d39f122181a1c87001eef39a3dd pkg.csize=703 pkg.size=1295
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

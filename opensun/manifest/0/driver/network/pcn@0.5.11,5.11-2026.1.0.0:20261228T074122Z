@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/pcn@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="PCnet Ethernet Driver"
+set name=pkg.description value="PCnet Fast Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file bb603a96c619ddec37e7a8448d34a9803b4b4bfa chash=53d1b27e6c5e48096dd326fb6c29ad48ee7df88e elfarch=i386 elfbits=64 elfhash=f71904658aefb1c39d29926cff1f97a15d14b920 group=sys mode=0755 owner=root path=kernel/drv/amd64/pcn pkg.content-hash=gelf:sha512t_256:d5e52cdd4da4d0f17dae1f5addde9b7b4574e2cdc3d06501d1028f561ffb0f7d pkg.content-hash=gelf.unsigned:sha512t_256:d5e52cdd4da4d0f17dae1f5addde9b7b4574e2cdc3d06501d1028f561ffb0f7d pkg.content-hash=file:sha512t_256:d9c812f3cbf5c24e8f57082041a6df489f94d83362480224edf0a402a7216694 pkg.content-hash=gzip:sha512t_256:be07edc78284df11ca6c7661fd9148ad0e3109cc8d2ec0d19bb08188f697edf6 pkg.csize=12458 pkg.size=32368 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file dd90490bcb68ac2b206559936c4cb93fb5fc637c chash=8ffe9dadcee604326f8019b6310432c617598242 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/pcn.4d pkg.content-hash=file:sha512t_256:ce45b78978c96f590f26ee4e5e6e901d3c5e5bccc43b49ee2e56b832c0191991 pkg.content-hash=gzip:sha512t_256:78b73e8d7603546dc0c81aa40ad16151befa0cbd9526058f535ed76326110904 pkg.csize=2258 pkg.size=4790 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1022,2000 alias=pci103c,104c clone_perms="pcn 0666 root sys" name=pcn perms="* 0666 root sys"
+license de9c0ec03b5fb8e39899d51febee58fa6b1a528c chash=73b84340a3aa8c929b92d68956cad0ddc7b0227a license=license_in_headers pkg.content-hash=file:sha512t_256:2edcb03b8e2400d0533106f1d7472e5bd389b23852fa03616d58ebf241af0254 pkg.content-hash=gzip:sha512t_256:1e2fe85d573c2a27410bf80ec6df0ca85d7e53ef91373e8a60d67ef9e892bd84 pkg.csize=179 pkg.size=271
+license 7ffcfe54c2f86786c8d58b1045f2e03088a44d81 chash=c2fec4dadefd2146651b5ca3a5475380fd7b9c4a license=usr/src/uts/common/io/pcn/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:18c9bbf9b79af9043ad5409007bec139a839e6bd94d57374f2e51605408ac94f pkg.content-hash=gzip:sha512t_256:8a7322865ed2851e6f217c9c0f55e061754b6a02f91a7c2f9bf4a1daa097b3df pkg.csize=939 pkg.size=1751
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

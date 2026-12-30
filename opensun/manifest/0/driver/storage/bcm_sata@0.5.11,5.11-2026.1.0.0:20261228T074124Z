@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/bcm_sata@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="BroadCom ht1000 sata driver"
+set name=pkg.description value="BroadCom ht1000 sata driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 8c818dbf5d9f900a484700923eaf01ea8d2469df chash=307d3093a1c3114a27dc10a7274aed9d51dd8e7b elfarch=i386 elfbits=64 elfhash=b091015712f0f2499056df62d5325374fd0d04a4 group=sys mode=0755 owner=root path=kernel/drv/amd64/bcm_sata pkg.content-hash=gelf:sha512t_256:1b82b6d4e7d9a75865b6b3d61bc407a854fd79941401c58415e9524047c258d4 pkg.content-hash=gelf.unsigned:sha512t_256:1b82b6d4e7d9a75865b6b3d61bc407a854fd79941401c58415e9524047c258d4 pkg.content-hash=file:sha512t_256:3ff16dc1f1662d7ffab86dee1a26537312822c343dd13c77ea959ed1f965a9f4 pkg.content-hash=gzip:sha512t_256:1833bf8107edb8daa6480090186ba00ce3b0f8b6485d1ab2cf7c6a31e9e6d1da pkg.csize=22191 pkg.size=81144 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file c61e25f6eafc78bf7fb5662b613ba6ebf376e565 chash=60b277765cd57f0db79d8e2baaae8a78193ef669 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/bcm_sata.4d pkg.content-hash=file:sha512t_256:141a3736410fbe93f116316da25b73831225a36731fd8419c742a1b99b295c24 pkg.content-hash=gzip:sha512t_256:13fb42614c884b1d37fd46eaafad7ed92239a7aae1cbe2f4a5ec9b6dd19527cc pkg.csize=1062 pkg.size=2096 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1166,24a class=scsi-self-identifying name=bcm_sata perms="* 0644 root sys"
+legacy arch=i386 category=system desc="BroadCom ht1000 sata driver" hotline="Please contact your local service provider" name="BroadCom ht1000 sata driver" pkg=SUNWbcmsata vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 4eb30c7016f0884adc1e2cecbef5e58035bcfe9f chash=f33fe1384160dd1acb59406cf4ad0463cd20e8b1 license=lic_OSBL pkg.content-hash=file:sha512t_256:5745fdcf0309b61d0aa2fba148bcc4f83418b53a52b5d51c62b20ae13084fe79 pkg.content-hash=gzip:sha512t_256:5df22c65b5108b4ecb3fbd4583a1185a731aceb1451f12e04503c12e9bf7f448 pkg.csize=3850 pkg.size=9113
+license 8afe81062bd1b4c68e4dfd1ce3b38f8b7a7fa502 chash=ddac923ca4275fd62c4db222ee84a3a98fc77310 license=lic_OSBL_preamble pkg.content-hash=file:sha512t_256:400973be532295ee9d1ff5062d8280c3c177c854e733365259690c5d2c82928f pkg.content-hash=gzip:sha512t_256:49041cc16b84967e237912ec1753edeca6c5e61aad6721fc3b4abf153e065879 pkg.csize=258 pkg.size=439
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/system/kernel/security/gss@0.5.11,5.11-2026.1.0.0:20261228T074141Z
+set name=pkg.summary value="kernel GSSAPI V2"
+set name=pkg.description value="Generic Security Service Application Program Interface, Version 2 - kernel"
+set name=info.classification value=org.opensolaris.category.2008:System/Security
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/amd64 variant.opensolaris.zone=global
+file d3dbe3ff05c8001578f543ea3f69790dd6486194 chash=44f772a664e55da47160e8da4c6c1e101b5a8e97 elfarch=i386 elfbits=64 elfhash=b37ae6a9909bad503e86fb4c0ddd07070aec3964 group=sys mode=0755 owner=root path=kernel/misc/amd64/kgssapi pkg.content-hash=gelf:sha512t_256:b8aa6629ca438865e7116dd9e01d4630ea783c1609f09bfc3f2c364f830a15df pkg.content-hash=gelf.unsigned:sha512t_256:b8aa6629ca438865e7116dd9e01d4630ea783c1609f09bfc3f2c364f830a15df pkg.content-hash=file:sha512t_256:56cd6d961e11e7892a6a2a3500dd746f1b24412633c2db420388df46341693f2 pkg.content-hash=gzip:sha512t_256:0b5e7212ac39f1df1a8be0de0bb72e0c3834ecb39aa6e60342943ef7d4bc025f pkg.csize=17627 pkg.size=56816 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/kgss variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/kgss/amd64 variant.opensolaris.zone=global
+file e298d6a00f14529fca1bcbdd55d00595a9c6761b chash=97d0a352be477de9407c8bd6c81bf09e1997dbf3 elfarch=i386 elfbits=64 elfhash=733829e87f7eb2b7a729ec6b769097b1e9d693b7 group=sys mode=0755 owner=root path=kernel/misc/kgss/amd64/kmech_krb5 pkg.content-hash=gelf:sha512t_256:4f8b4fa47ade481ed84b5619018ea77217ad564e23c541f060ffdb8a8b09c2e3 pkg.content-hash=gelf.unsigned:sha512t_256:4f8b4fa47ade481ed84b5619018ea77217ad564e23c541f060ffdb8a8b09c2e3 pkg.content-hash=file:sha512t_256:78a2c9de9e1a1445e121af6a79d1ab7635dbd55326f8e30031de4e771878d47b pkg.content-hash=gzip:sha512t_256:2429be476e9ba0884f0aa2a5fb05542dafab30817a17ca7d5038ef131f239893 pkg.csize=50060 pkg.size=181112 reboot-needed=true variant.opensolaris.zone=global
+legacy arch=i386 category=system desc="Generic Security Service Application Program Interface, Version 2 - kernel" hotline="Please contact your local service provider" name="kernel GSSAPI V2" pkg=SUNWgssk vendor=Illumos version=11.11,REV=2009.11.11
+license fbc0699c3f97d299cb1059d720ddb5fb5449cef9 chash=09bf890ef9a62eb97d6813fbbf307904dd20dc67 license=usr/src/uts/common/gssapi/mechs/krb5/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:05272f0f0664e158162e367841e7aa869e090fdd1ed378c30888875f10ba8467 pkg.content-hash=gzip:sha512t_256:a5dfb9e825e99185c75b6126cdd5cdb91d63d442bca6beb2aa92dae584244b73 pkg.csize=2292 pkg.size=9492
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

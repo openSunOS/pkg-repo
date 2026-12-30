@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-greeter@1.12.0,5.11-2026.1.0.0:20261228T092542Z
+set name=pkg.summary value="COSMIC login screen (greetd greeter)"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-greeter
+set name=info.source-url value=https://github.com/pop-os/cosmic-greeter.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 31a3d460bb3c7d98845187c716a30db81c44b615 chash=f87ba51996129fb38429c5ba71777c771279958a license=GPL-3.0 pkg.content-hash=file:sha512t_256:9369f6abef58259b39c56e6434c93e33110f7d09777e85e2c1a78bb218d1a913 pkg.content-hash=gzip:sha512t_256:18adb407b6d5ef48964d7f5f3cde4954861e215072d8585491a07a12dde80f9c pkg.csize=12124 pkg.size=35149
+file 7def0cc83fe4cc45cb7e9404db401fcb635ecd34 chash=fd54f93d44c7a9a5c2017a6e07e9c3696511dbdb elfarch=i386 elfbits=64 elfhash=a77674961ae33f8e8f1808148cb8a8b4513fa921 group=bin mode=0755 owner=root path=usr/bin/cosmic-greeter pkg.content-hash=gelf:sha512t_256:3f1e98424b24ffe5392fe56f9d31a1d8c704857ba08c1a79d737730b24fe7e94 pkg.content-hash=gelf.unsigned:sha512t_256:3f1e98424b24ffe5392fe56f9d31a1d8c704857ba08c1a79d737730b24fe7e94 pkg.content-hash=file:sha512t_256:278b5a615c97fb9ae3fb2efce3baf47e652a8f6533147581bbcc63f410501e1a pkg.content-hash=gzip:sha512t_256:9b09a3497e539f39e90531d1028a35d4b6105f56b4c8084d65850bae94ac7c3f pkg.csize=38278355 pkg.size=111196024
+file d2754de1d0a9bbdeb87c7e6c1bd4daded1ca4529 chash=7b76727ce9a453acf011919c4683eeb53cfc646d group=bin mode=0755 owner=root path=usr/bin/cosmic-greeter-start pkg.content-hash=file:sha512t_256:17e2cb20c246cf0051d55fcebfc22f27413f38fe6b6dafa66538bdf4749d6de1 pkg.content-hash=gzip:sha512t_256:8d77d63d9807b800f33a61451aa3aa3438851e4e793ea4a2916cc3a6091393b3 pkg.csize=126 pkg.size=148
+file 19b8ce16f70645b7b74f78b9f9de20d21ea83b81 chash=2f6d0cdfa42178301dd78530f0411defcd1c9afb elfarch=i386 elfbits=64 elfhash=03d8254439857e005c36a8d6d8f0559dc8ee49ce group=bin mode=0755 owner=root path=usr/bin/cosmic-greeter-daemon pkg.content-hash=gelf:sha512t_256:c09bc76112b20896001d91d0a96f5816f565b567af572441c405264787ab8799 pkg.content-hash=gelf.unsigned:sha512t_256:c09bc76112b20896001d91d0a96f5816f565b567af572441c405264787ab8799 pkg.content-hash=file:sha512t_256:509349b4b834bf72b248ad6a37777c5f814e86fecc8a112f129733089dc47686 pkg.content-hash=gzip:sha512t_256:3003d2b6a0edb521f7995069c2fc5b14a5caefe3501401d6ab7e7576e613e47f pkg.csize=7677468 pkg.size=26306424
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1/system.d
+file fbaab823bf22772847d78cb04e89ef0eeb1fa2cd chash=ec79c77d5dd5588bceaf67a293e12c6e9797da23 group=bin mode=0755 owner=root path=usr/share/dbus-1/system.d/com.system76.CosmicGreeter.conf pkg.content-hash=file:sha512t_256:418709ca730e23dd97982e94a966fc3b57e783ad7a343b5c0cc473f501460b00 pkg.content-hash=gzip:sha512t_256:30246e29ebfec2db72d7bc2ca9b62c4b47ad96595daf2a96d1e19947a4032fe6 pkg.csize=249 pkg.size=576 refresh_fmri=svc:/system/dbus:default
+depend fmri=pkg:/library/video/dav1d@1.5.1-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

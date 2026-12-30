@@ -1,0 +1,5 @@
+set name=pkg.fmri value=pkg://opensun/source/security/tcp-wrapper@7.6,5.11-0.148:20261228T074136Z
+set name=pkg.obsolete value=true
+set name=variant.arch value=i386
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal

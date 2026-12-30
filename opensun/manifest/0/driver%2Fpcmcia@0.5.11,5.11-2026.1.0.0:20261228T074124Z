@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/driver/pcmcia@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="PCMCIA Card Services"
+set name=pkg.description value="kernel modules and start-up files for PCMCIA card services"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 2433beb0c4635be6b4903f76dc51f1c83d5f3bf8 chash=0ae4a6a5db7ab1a613c9c7c16a6713a1d039f40d elfarch=i386 elfbits=64 elfhash=6c63cbffcb699ee90e0250ea542c74f092e8ed6f group=sys mode=0755 owner=root path=kernel/drv/amd64/pcic pkg.content-hash=gelf:sha512t_256:4cb18d5038d6205449631428aae4526ed4d7fe945c56135794cb8fa51ae2e5c5 pkg.content-hash=gelf.unsigned:sha512t_256:4cb18d5038d6205449631428aae4526ed4d7fe945c56135794cb8fa51ae2e5c5 pkg.content-hash=file:sha512t_256:d343488d6fda43b4df16b1338a9e77a29e6907eba30cd20960360904d4de79db pkg.content-hash=gzip:sha512t_256:3a6c57ec06f13fb5624d05644cdea3cd9e3186a1893ab639a3e42acf7a415989 pkg.csize=29046 pkg.size=78088 reboot-needed=true variant.opensolaris.zone=global
+file 11307c5216b6c31665c60dc1888da64ffb37245d chash=273c0880d5154cdd41dacdcb9ed4108510f6d608 elfarch=i386 elfbits=64 elfhash=94e57cf5eed885e1afa9dc21bc945a979263314d group=sys mode=0755 owner=root path=kernel/drv/amd64/pcs pkg.content-hash=gelf:sha512t_256:13a681c7c24d806b90be9de960b65b4e630a1ad3fd629bf03c9141473d2b2e01 pkg.content-hash=gelf.unsigned:sha512t_256:13a681c7c24d806b90be9de960b65b4e630a1ad3fd629bf03c9141473d2b2e01 pkg.content-hash=file:sha512t_256:b58fd01f9211ffb48c0dcde57ac6074251dbed3ca73f5dda186ec03c3b92fd69 pkg.content-hash=gzip:sha512t_256:98e8c88a0778e0989c1b8a16b8f3e371afb08319f64712731f5bb350d632b8d0 pkg.csize=1408 pkg.size=4704 reboot-needed=true variant.opensolaris.zone=global
+file 966dab2d8d758d32597cac2a756468846a185f5b chash=be53a558743e360252b2719c32b70011faf4416c group=sys mode=0644 owner=root path=kernel/drv/pcic.conf pkg.content-hash=file:sha512t_256:4046c23c7fe18602b6dc996a5d316e43688ad210e8a2d49b1ca705ad5d46d1d3 pkg.content-hash=gzip:sha512t_256:d644942758af96cf298a2837a3257f90c316166f24cc5f18b3a25406c0450ff3 pkg.csize=673 pkg.size=1177 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file c8c2297111bfca579489e8a7b0fb00e233301b42 chash=56631dd023f0ba25ef2665b8c10c343aa592199d facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/pcic.4d pkg.content-hash=file:sha512t_256:f2c94dd8b5d507f331db64cc47b488042c12de9cca5225cae99979ea8fbe9486 pkg.content-hash=gzip:sha512t_256:92c197909fc4b1c0913aeba1e4c15a9dbbb212e32834f26361d36679f87e2a1a pkg.csize=1383 pkg.size=2862 restart_fmri=svc:/system/update-man-index:default
+file 3ffcfd0c8540a5e271de11511156eb3f7675d01b chash=549844965454067791b8c0a175f4a632228a76ba facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/pcmcia.4d pkg.content-hash=file:sha512t_256:5c9704ce18617485f12f0c15507b7ac14bba15cbef1c2f3dfacf0e8abc12f5fa pkg.content-hash=gzip:sha512t_256:74c939121dbb86a90fa3698477f916ae816352a1efaae9cf677ab0f9c3e4b786 pkg.csize=687 pkg.size=1175 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciclass,060500 alias=pciclass,060700 class=pcmcia name=pcic
+driver name=pcs
+legacy arch=i386 category=system desc="kernel modules and start-up files for PCMCIA card services" hotline="Please contact your local service provider" name="PCMCIA Card Services, (Root)" pkg=SUNWpcmci vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

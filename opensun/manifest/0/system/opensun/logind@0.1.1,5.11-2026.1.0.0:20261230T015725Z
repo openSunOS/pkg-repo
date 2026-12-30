@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/system/opensun/logind@0.1.1,5.11-2026.1.0.0:20261230T015725Z
+set name=pkg.summary value="logind D-Bus API (org.freedesktop.login1) and loginctl for OpenSun"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license ef4395cfc242cf79180bf12e9da891ba595373ad chash=4dc51ff1ecb039ca852a8f3e57815cafe47481b4 license=CDDL-1.0 pkg.content-hash=file:sha512t_256:234de29dfe64af17bfc6077cf0d5205aff992c4f6d98e211e7a3af5963e8c604 pkg.content-hash=gzip:sha512t_256:d48c1668e5b185a2ca0c449107a3d5e27010189ee7214e368ed3d62d31962054 pkg.csize=29 pkg.size=9
+dir group=bin mode=0755 owner=root path=lib
+file 9732ab4b5f2be1b344ee254b3a2e5767147cb09e chash=de8360011acfd003d27a4e192fd2a25f12ab383c elfarch=i386 elfbits=64 elfhash=00e6f6d49388c40e41b510f21dea1706b7f714f9 group=bin mode=0555 owner=root path=usr/bin/loginctl pkg.content-hash=gelf:sha512t_256:c58fc0efd2f95c94b7785769be3afbb54a9224ce05893c2481c05cdbaa396360 pkg.content-hash=gelf.unsigned:sha512t_256:c58fc0efd2f95c94b7785769be3afbb54a9224ce05893c2481c05cdbaa396360 pkg.content-hash=file:sha512t_256:0efdc4fc5628485ae0210fda8aaee140d70cd10c690af79d6d8253d936cb494c pkg.content-hash=gzip:sha512t_256:9fbb43bb3ade1dde288f2bc2912f4ff0226a8bde4872e2bd92d598af6fe6bf8e pkg.csize=3570204 pkg.size=12341664
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1
+dir group=bin mode=0755 owner=root path=usr/share/dbus-1/system.d
+file 452ce99e7e255a17e4e4d247fb77c549bcb4b68e chash=83bc04ad12646ec876b612198b632edfd2c2a83a group=bin mode=0644 owner=root path=usr/share/dbus-1/system.d/org.freedesktop.login1.conf pkg.content-hash=file:sha512t_256:e5545834706b8001a13c41295a3a515bb017b403b498bf5c943a1b4cc776b030 pkg.content-hash=gzip:sha512t_256:910d48db821f8cbcb09dd000d060c3de575f83be9d6501acffd08a144d522119 pkg.csize=300 pkg.size=537 refresh_fmri=svc:/system/dbus:default
+dir group=bin mode=0755 owner=root path=usr/lib/opensun/bin
+file 3691730adf7d91fdcac629c87d11431519c42aaa chash=9b28391daa517b22b4edd2f9b4cc7697e846d97d elfarch=i386 elfbits=64 elfhash=7c2f3376b4cb1c98786176bbbd2c4fd9d71b485b group=bin mode=0555 owner=root path=usr/lib/opensun/bin/opensun-logind pkg.content-hash=gelf:sha512t_256:889e0b7dac26a382177b223088b380d63f97a769c74dc9f090e63d5684fe6bdc pkg.content-hash=gelf.unsigned:sha512t_256:889e0b7dac26a382177b223088b380d63f97a769c74dc9f090e63d5684fe6bdc pkg.content-hash=file:sha512t_256:b39d1445073ba6612a75415a02f6ffa80c6905a46951351c9867790fcf6f2cf4 pkg.content-hash=gzip:sha512t_256:ac8ee8f02c3c6bc6467d94471ebd0bdd6fda39ee2b458e190ac743cf02ecd48d pkg.csize=3949149 pkg.size=13612488
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file 0855d7218c0b50c35525f14bb4ca473b3cf62a82 chash=2fe9dbcfec503e4074a85ed104af986a5157eb94 group=bin mode=0444 owner=root path=lib/svc/manifest/system/opensun-logind.xml pkg.content-hash=file:sha512t_256:aa30f9ab9cd147baf16e44e7333a8472e27cb6762d76e48c5b644a2f7c97dab6 pkg.content-hash=gzip:sha512t_256:d55644eaa55d7f2a44d7721a6205562fdc318fa58fdd5ea488cb86e3b000a807 pkg.csize=542 pkg.size=1171 restart_fmri=svc:/system/manifest-import:default
+set name=org.opensolaris.smf.fmri value=svc:/system/opensun/logind value=svc:/system/opensun/logind:default
+depend fmri=pkg:/system/library/dbus@1.16.2-2025.0.0.1 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

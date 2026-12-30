@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/driver/serial/usbftdi@0.5.11,5.11-2026.1.0.0:20261228T074124Z
+set name=pkg.summary value="FT232R USB UART"
+set name=pkg.description value="FTDI FT232R USB serial driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Ports
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file f74ede4cc0c9a51e028c7549609cc694ed2b8636 chash=4cbe7679b3eff7d64391a9c1b3a9f11bd0434246 elfarch=i386 elfbits=64 elfhash=bbdf99167ffc3d7a9800fa9bbb4cb294fcbe3275 group=sys mode=0755 owner=root path=kernel/drv/amd64/usbftdi pkg.content-hash=gelf:sha512t_256:3f3bc7ffab0037f104365dfb86f6c28630e5b0b75ac16083abbed5935af1f727 pkg.content-hash=gelf.unsigned:sha512t_256:3f3bc7ffab0037f104365dfb86f6c28630e5b0b75ac16083abbed5935af1f727 pkg.content-hash=file:sha512t_256:5cf04ddb3bfb40ad47e55abc57d96160642e03dde89b70f658484d4357bd8975 pkg.content-hash=gzip:sha512t_256:9baac939069b60aeb10d0735f50450473b94125c0ec5ebc9cf019c71542a574c pkg.csize=12797 pkg.size=30864 reboot-needed=true variant.opensolaris.zone=global
+file 85854456ed4f88f2a468af2d472e6d83b0d0db9e chash=d38eddf8784d46120219357038db1aecd0628732 group=sys mode=0644 original_name=SUNWuftdi:kernel/drv/usbftdi.conf owner=root path=kernel/drv/usbftdi.conf pkg.content-hash=file:sha512t_256:5c87af275c6bb5eacae4e4b15eb69a90f6cc07e15b4c7d091aeaac137e92e2c0 pkg.content-hash=gzip:sha512t_256:7d1db8b477b2bf7292550a205c0e968ea61df7cc581196f591149d8c841c8602 pkg.csize=878 pkg.size=1628 preserve=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file ab9ee4da2b0a161dc483c9a41df5052ffeb4c52a chash=2d81f657034b51529b8e5050d832093c490df364 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/usbftdi.4d pkg.content-hash=file:sha512t_256:9e9a3877ef17a4c52b548d2d6a8266910a6a740cfea57984d0a739d52e322941 pkg.content-hash=gzip:sha512t_256:c4bcb971f68eadcb78f993796d9159c869ad5ce78c7fb7a388e233d108d66448 pkg.csize=3465 pkg.size=8741 restart_fmri=svc:/system/update-man-index:default
+driver alias=usb403,6001 alias=usb403,6014 alias=usb403,6015 alias=usb403,cc48 alias=usb403,cc49 alias=usb403,cc4a alias=usb403,e888 alias=usb403,e889 alias=usb403,e88b alias=usb403,e88c alias=usb403,fa00 alias=usb403,fa01 alias=usb403,fa02 alias=usb403,fa03 alias=usb403,fa04 alias=usb403,fc08 alias=usb403,fc09 alias=usb403,fc0b alias=usb403,fc0c alias=usb403,fc0d alias=usb403,fc82 alias=usb411,00b3 alias=usb7cc,0421 alias=usb856,ac01 alias=usb93c,0601 alias=usb93c,0701 alias=usbif403,6010.config1.1 alias=usbif9e88,9e8f.config1.1 name=usbftdi perms="* 0666 root sys"
+legacy arch=i386 category=system desc="FTDI FT232R USB serial driver" hotline="Please contact your local service provider" name="FT232R USB UART" pkg=SUNWuftdi vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/serial/usbser@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/usb@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

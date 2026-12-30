@@ -1,0 +1,11 @@
+set name=pkg.fmri value=pkg://opensun/desktop/opensun/egl-check@0.1.0,5.11-2026.1.0.0:20261228T074753Z
+set name=pkg.summary value="Check that EGL/GLES rendering works (surfaceless, any Mesa driver)"
+set name=info.upstream-url value=https://github.com/openSunOS/opensun-build
+set name=info.source-url value=local
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7bf26f2a41bb62f30b10f8a740df2508f86023e6 chash=bb3cfb38d86b4612d1c9882bc2422ed59eeb86b4 license=MIT pkg.content-hash=file:sha512t_256:9f9a8ea0792f1bb47ca52475d5ce7bafda4707f851022c8383ca40db71e67cc0 pkg.content-hash=gzip:sha512t_256:e4625a37fefb549624a33dc311fa083011d19ce3b9681fd1ec90cf29697274de pkg.csize=24 pkg.size=4
+file 1f214adb61f67bb597901cc0f2ce46b3e85a4b42 chash=4630ae64c3656659ed50d6c5d1738f39449da7fe elfarch=i386 elfbits=64 elfhash=a56bf2e59898dfb29482d95f52dd706ed939d905 group=bin mode=0755 owner=root path=usr/bin/egl-check pkg.content-hash=gelf:sha512t_256:09d7aa84a88e232b72f45f298d0577be6f0903c55b7bad2a76ebf8a8b838701b pkg.content-hash=gelf.unsigned:sha512t_256:09d7aa84a88e232b72f45f298d0577be6f0903c55b7bad2a76ebf8a8b838701b pkg.content-hash=file:sha512t_256:36f924b59ac2937d1fbefd3a48c42c8245f636beceb2f38f7a68cd7dcc4ec1cf pkg.content-hash=gzip:sha512t_256:a83df2613ecbefc0f0e86afe2337c17ebcc5a87a9021af958cded1c894cf1c04 pkg.csize=4363 pkg.size=13792
+depend fmri=pkg:/library/opensun/mesa@26.3.3-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

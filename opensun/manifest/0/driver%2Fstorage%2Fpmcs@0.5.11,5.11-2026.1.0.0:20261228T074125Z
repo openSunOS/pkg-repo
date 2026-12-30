@@ -1,0 +1,34 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/pmcs@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="PMC-Sierra SAS-2 HBA driver"
+set name=pkg.description value="PMC-Sierra SAS-2 HBA Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Storage
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 98028b374f9bdcf51e45741e56a3910b6f4f50c4 chash=162dcb21ff203c01aabb6a07a2b24e548c199369 elfarch=i386 elfbits=64 elfhash=050dcde80843f5963d67226868b17c402a8bbe6b group=sys mode=0755 owner=root path=kernel/drv/amd64/pmcs pkg.content-hash=gelf:sha512t_256:990fad2e495eb991fc619d8a851099a8425fe1948b72de6a6243f5c3e9cda47e pkg.content-hash=gelf.unsigned:sha512t_256:990fad2e495eb991fc619d8a851099a8425fe1948b72de6a6243f5c3e9cda47e pkg.content-hash=file:sha512t_256:312b072cd976cd933ed528b4ad4b501f60f76e8791c0fcbee7ce0a64432e5447 pkg.content-hash=gzip:sha512t_256:1c732bf2d08f33b0612f68466b29c5902dc715bbf349905c31e5b7e0ad3b8df0 pkg.csize=128337 pkg.size=425080 reboot-needed=true variant.opensolaris.zone=global
+file 476c6289f2fcdc089c1dff44d563e9c7865a7844 chash=b2e005386930a74c07c1239dc3fd56c630edc734 group=sys mode=0644 original_name=SUNWpmcs:kernel/drv/pmcs.conf owner=root path=kernel/drv/pmcs.conf pkg.content-hash=file:sha512t_256:ddb557c8c8dfafd06d6d47df4093d21a234befef1d5497165d75cb4586f2034d pkg.content-hash=gzip:sha512t_256:dd0fb2414d30662bf28154eed9478bdc184bf364e99da8819389f92b055f8655 pkg.csize=1545 pkg.size=3248 preserve=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/kmdb/amd64 variant.opensolaris.zone=global
+file c7c4377769b5b172ec674030da216c80a530694b chash=9ed0b8aa8fef99454872a9b0068aaeb276060d3e elfarch=i386 elfbits=64 elfhash=27a1e3ea8b375dd60371984693c23ebec89124ab group=sys mode=0555 owner=root path=kernel/kmdb/amd64/pmcs pkg.content-hash=gelf:sha512t_256:7a2c2180f9fc2beb094ec1abbcf163d0f61afbfb81e2c2de410407d0c8b032ab pkg.content-hash=gelf.unsigned:sha512t_256:7a2c2180f9fc2beb094ec1abbcf163d0f61afbfb81e2c2de410407d0c8b032ab pkg.content-hash=file:sha512t_256:26a16d659f3b9da0cdb2ee0f36964c6a2c97573c194965b60487927a2eef4010 pkg.content-hash=gzip:sha512t_256:0c9d0b8abc423056d287805294177ed520f82abbcf65524a06d5359713e521f9 pkg.csize=60916 pkg.size=111552 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/pmcs variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/misc/pmcs/amd64 variant.opensolaris.zone=global
+file 6b0fa0114ec5ab4930ae4d992a42b38b5195be31 chash=953f49a04c5febc522dd08780ab151c5391e5d2b elfarch=i386 elfbits=64 elfhash=4090e8c5357e1ed7a1b035d7b0b687c8063a101d group=sys mode=0755 owner=root path=kernel/misc/pmcs/amd64/pmcs8001fw pkg.content-hash=gelf:sha512t_256:bf994647b10a25889dbaf722b00c14e2ac3bea00d59539a739fe4c739de1c1b2 pkg.content-hash=gelf.unsigned:sha512t_256:bf994647b10a25889dbaf722b00c14e2ac3bea00d59539a739fe4c739de1c1b2 pkg.content-hash=file:sha512t_256:405db46ab2c68c5e1cc17e372e6978356ee3f8b7972fd72a1a5a216ff9c6d864 pkg.content-hash=gzip:sha512t_256:1374e95202dadeaeed74ea440bc68bff62893cb3f309a3f880a286b16be47cc6 pkg.csize=267322 pkg.size=864408 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/lib/mdb
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm
+dir group=sys mode=0755 owner=root path=usr/lib/mdb/kvm/amd64
+file 4d03c19ee664d50fd51b690f58d3b9ba18843a7c chash=1d70cf1f1dfdea8696d89e5b80e081bb3d6140b5 elfarch=i386 elfbits=64 elfhash=a5f626589f1588f262c5faa418d7d54c87c4d644 group=sys mode=0555 owner=root path=usr/lib/mdb/kvm/amd64/pmcs.so pkg.content-hash=gelf:sha512t_256:8f50bdf4d50d4a8b0ea30a092e022bee4e4ae67fa062514084078d417b45d844 pkg.content-hash=gelf.unsigned:sha512t_256:8f50bdf4d50d4a8b0ea30a092e022bee4e4ae67fa062514084078d417b45d844 pkg.content-hash=file:sha512t_256:2828d97ec064b7c4e914c89854946990a5790c77b2646182826900fe697ab3ae pkg.content-hash=gzip:sha512t_256:77440c11c4305f3555f64d4946214eb9ae2312fe90d6198910013c8a103fcbc3 pkg.csize=67942 pkg.size=161248
+driver alias=pciex11f8,8001 class=scsi-self-identifying name=pmcs perms="* 0600 root sys"
+legacy arch=i386 category=system desc="PMC-Sierra SAS-2 HBA Driver (root)" hotline="Please contact your local service provider" name="PMC-Sierra SAS-2 HBA driver (root)" pkg=SUNWpmcsr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="PMC-Sierra SAS-2 HBA driver (usr)" hotline="Please contact your local service provider" name="PMC-Sierra SAS-2 HBA driver (usr)" pkg=SUNWpmcsu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license ae9478412ff676250ffd4700be9f4e80f594d5c6 chash=835a8e18da03b5c7c28778017c056d40a8f21ec7 license=usr/src/uts/common/io/scsi/adapters/pmcs/LICENSE pkg.content-hash=file:sha512t_256:caf8fb14058705cef3a1f7f05a04c6a9a33868d1a4fa1db54799badb29f49043 pkg.content-hash=gzip:sha512t_256:ecdf27c854487125bef6687ea8631e9f6c314febeb4044b7af4d3b1f696e98ca pkg.csize=3991 pkg.size=9607
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

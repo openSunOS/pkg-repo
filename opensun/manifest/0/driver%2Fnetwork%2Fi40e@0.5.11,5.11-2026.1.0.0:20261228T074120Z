@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/i40e@0.5.11,5.11-2026.1.0.0:20261228T074120Z
+set name=pkg.summary value="Intel 710/722 Ethernet Driver"
+set name=pkg.description value="Intel 710/722 Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 2b02fb4bfb7b84d945f1a38a0f4b32fc0d2f7501 chash=1e327fd1154bff981504574c50eb1d7f8330a4f5 elfarch=i386 elfbits=64 elfhash=c50ede5f2d8a097fa86e337dc5ae522ac240fdb9 group=sys mode=0755 owner=root path=kernel/drv/amd64/i40e pkg.content-hash=gelf:sha512t_256:674f73a5e2fbd56222b84bb43fdef0667abad3696fd1207ef2d628dd09053542 pkg.content-hash=gelf.unsigned:sha512t_256:674f73a5e2fbd56222b84bb43fdef0667abad3696fd1207ef2d628dd09053542 pkg.content-hash=file:sha512t_256:44f4fd5bc7aa711da48de641b90b2a0ee45fe00f37d0952c4be6de8f1141f49f pkg.content-hash=gzip:sha512t_256:00d12fc72a8c60a690eb68580cb2e25282262578a5906e2d946b1946f3ede031 pkg.csize=108454 pkg.size=290440 reboot-needed=true variant.opensolaris.zone=global
+file f47553c492c788f6453fb613c976d36342c9a05f chash=73854e1c0037f372fcc6d808413bcb9f859dc64c group=sys mode=0644 owner=root path=kernel/drv/i40e.conf pkg.content-hash=file:sha512t_256:3e4c6af183ca5dd7e6bbc87d065d7917113a643f81f559d0e0c6802080088a76 pkg.content-hash=gzip:sha512t_256:e9384cc6bf0a1d69ce57cd18c175802aa197b364096b4349d564dea28b4501d8 pkg.csize=347 pkg.size=534 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 13a5724dbfc398c607f60700bf89eb3d2c95020e chash=742f7b217427108363d274ebd4ffb4521862f864 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/i40e.4d pkg.content-hash=file:sha512t_256:ebdb4c03a91d31b39e66c63d74691b872f0393e6c199d2592b77b76e88013de2 pkg.content-hash=gzip:sha512t_256:09282cd3ebdfe6288335e7c308b400eefb888568d203178ef980d9bfc3cb9302 pkg.csize=3009 pkg.size=8574 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex8086,cf8 alias=pciex8086,d58 alias=pciex8086,101f alias=pciex8086,104e alias=pciex8086,104f alias=pciex8086,1572 alias=pciex8086,1580 alias=pciex8086,1581 alias=pciex8086,1583 alias=pciex8086,1584 alias=pciex8086,1585 alias=pciex8086,1586 alias=pciex8086,1589 alias=pciex8086,158a alias=pciex8086,158b alias=pciex8086,15ff alias=pciex8086,37ce alias=pciex8086,37cf alias=pciex8086,37d0 alias=pciex8086,37d1 alias=pciex8086,37d2 alias=pciex8086,37d3 clone_perms="i40e 0666 root sys" name=i40e perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license a3d707465a0e583cfc86e94c2273f2566cc5bce1 chash=ffb389775a177f13df2e232df44c7642953710fe license=usr/src/uts/common/io/i40e/core/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:15bcf2f50771a88ff03d920021df9a15bfbd28433f40b0f672a4bcb74429f9cf pkg.content-hash=gzip:sha512t_256:86af6936085a50cbd8940deff44c2bebe8dca84e1bcf4ef0b58637360ecf4f34 pkg.csize=825 pkg.size=1588
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

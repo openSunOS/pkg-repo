@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/system/library/libdiskmgt@0.5.11,5.11-2026.1.0.0:20261228T074142Z
+set name=pkg.summary value="Storage Management APIs"
+set name=pkg.description value="Software libraries for storage management"
+set name=info.classification value="org.opensolaris.category.2008:System/Enterprise Management"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libdiskmgt.so target=./libdiskmgt.so.1
+file ed6784d2e32dfd6c1870036372d4a11a3d2d94fa chash=df0d6c0af40f002268f99ad50edcc42b88830bd2 elfarch=i386 elfbits=64 elfhash=23ef80e0d2e1b8d5813889449d48a79d81b9f30f group=bin mode=0755 owner=root path=usr/lib/amd64/libdiskmgt.so.1 pkg.content-hash=gelf:sha512t_256:3824ce1f8a99f46ab3b8b380e3b1f9ddfc8fb3f96ec5019c97dccaadce4a54d8 pkg.content-hash=gelf.unsigned:sha512t_256:3824ce1f8a99f46ab3b8b380e3b1f9ddfc8fb3f96ec5019c97dccaadce4a54d8 pkg.content-hash=file:sha512t_256:639d4d1c5124d490e7e23e33c6ceaca140c202847f8166de80ced39d16530055 pkg.content-hash=gzip:sha512t_256:72271f96dc55715e06a964d488819ca6a2713bd8b97cd73500f32ac57a23a58a pkg.csize=66877 pkg.size=164472
+link path=usr/lib/libdiskmgt.so target=./libdiskmgt.so.1
+file 1a1ad91c4b1092098b7be84cce1a81da28aaf94a chash=303d073d6b61b4991b907b9f18fb890056aea907 elfarch=i386 elfbits=32 elfhash=01187c4f8001d797472f277c28ff67809d25554d group=bin mode=0755 owner=root path=usr/lib/libdiskmgt.so.1 pkg.content-hash=gelf:sha512t_256:ea90e4e3bea6bbacf7191e13c6fd3b01174d83d38f1b63d5a1aa2fb89f1e3737 pkg.content-hash=gelf.unsigned:sha512t_256:ea90e4e3bea6bbacf7191e13c6fd3b01174d83d38f1b63d5a1aa2fb89f1e3737 pkg.content-hash=file:sha512t_256:215be41c99c96637175cc8d0d8f95d5069720c3fd96702f2788d204360f35b24 pkg.content-hash=gzip:sha512t_256:99351b1d5b8428520bccab1a9521cb096d59df23c18bfd429bb3b720e2147fcc pkg.csize=59461 pkg.size=138472
+legacy arch=i386 category=system desc="Software libraries for storage management" hotline="Please contact your local service provider" name="Storage Management APIs" pkg=SUNWsmapi vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

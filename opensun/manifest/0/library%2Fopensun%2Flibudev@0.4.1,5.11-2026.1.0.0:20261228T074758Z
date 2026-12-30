@@ -1,0 +1,17 @@
+set name=pkg.fmri value=pkg://opensun/library/opensun/libudev@0.4.1,5.11-2026.1.0.0:20261228T074758Z
+set name=pkg.summary value="libudev API for illumos (device discovery for Wayland, Mesa, SDL, PipeWire, ...)"
+set name=info.upstream-url value=https://github.com/openSunOS/libudev-opensun
+set name=info.source-url value=https://github.com/openSunOS/libudev-opensun.git
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7bd1961dc2902bc4a8603cf522713d5ec8e972bc chash=2d4c8373d5b7315a8718dc0923be7f518e9499fc license=MIT pkg.content-hash=file:sha512t_256:a4da85718f10c5a1e13d8efae5aee94bf047104713ec0156dd502a32afed143d pkg.content-hash=gzip:sha512t_256:0b65ffcec03f777ea08d612728dfdffee4e29445f84eefdef1a1a49f8dbe996b pkg.csize=655 pkg.size=1081
+file fa7b99086a528b024fa0a9e27dc018729272c900 chash=f2aa99d64cdab7381de5a61eae60105aaa744e6b elfarch=i386 elfbits=64 elfhash=460c30006935953aa6011df1e2b812d8f2af5f01 group=bin mode=0755 owner=root path=usr/bin/udev-list pkg.content-hash=gelf:sha512t_256:91f52ffa6befbcede086f2120d1210280e6a2208c7af957e71fc04d84736eb66 pkg.content-hash=gelf.unsigned:sha512t_256:91f52ffa6befbcede086f2120d1210280e6a2208c7af957e71fc04d84736eb66 pkg.content-hash=file:sha512t_256:434a2a2f605bfcd755b1c8f4089abfde4caac2cc47c2b54a274667b48ac2e915 pkg.content-hash=gzip:sha512t_256:b9e4c3fd2966c0094f880cfc99d4ec28f4a2357e3d604b2f2abdc5151d5f8869 pkg.csize=4124 pkg.size=13736
+file b4f5a98948b59d48f850c170579b1493f50fae4f chash=d85e48b2cbf6764948f51cd591201e12eadc00c8 elfarch=i386 elfbits=64 elfhash=7e9a0920896d9e7ce552db2523334e5b5b8fc910 group=bin mode=0755 owner=root path=usr/lib/amd64/libudev.so.1.7.7 pkg.content-hash=gelf:sha512t_256:09b3377b94f3e3b26d9fd9a43a59df5afec0a7e5e621cd3c859b7bc35e63643d pkg.content-hash=gelf.unsigned:sha512t_256:09b3377b94f3e3b26d9fd9a43a59df5afec0a7e5e621cd3c859b7bc35e63643d pkg.content-hash=file:sha512t_256:dd8199e60762ee4b1ffee2c9af98034d3b2189c0d31730d87d0082290cedc012 pkg.content-hash=gzip:sha512t_256:312940b2a25538260616c1faf897563600c66a0ddbd781161b190622bdd2eb4c pkg.csize=89509 pkg.size=219768
+link path=usr/lib/amd64/libudev.so.1 target=libudev.so.1.7.7
+link path=usr/lib/amd64/libudev.so target=libudev.so.1
+file c6d86d00b34456d36344716e7b5615cc323341a8 chash=515bc74b65ccbc1f3d0308559fb4e5bc2578db48 group=bin mode=0644 owner=root path=usr/lib/amd64/pkgconfig/libudev.pc pkg.content-hash=file:sha512t_256:cf5f5e5716ac27e7bb9262f6bb1c6e73b7f6c0169f5014dc50e2368759194a72 pkg.content-hash=gzip:sha512t_256:e8584e99c4f872b6048c40c89ec3a6bba186f868d753e1ceba8340e4f074097e pkg.csize=163 pkg.size=200
+file d9bb90e79e810073f640d69c7403aafdeb7fbeb0 chash=2bcd65c26255f60f68c9dcc14b69d23de91c2ebf group=bin mode=0644 owner=root path=usr/include/libudev.h pkg.content-hash=file:sha512t_256:bcfd2f0243ff63ed428acb850f7ad10f3563906097e2e24851a9dced9c946775 pkg.content-hash=gzip:sha512t_256:b5b611184e32ab84dce95bb1491c1f4514b9cd050e3c2a242e09da713de7e4a6 pkg.csize=1387 pkg.size=8198
+depend fmri=pkg:/system/library/g++-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require

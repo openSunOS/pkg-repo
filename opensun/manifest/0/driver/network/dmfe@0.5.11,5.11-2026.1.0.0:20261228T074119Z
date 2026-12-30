@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/dmfe@0.5.11,5.11-2026.1.0.0:20261228T074119Z
+set name=pkg.summary value="Davicom 9102 Fast Ethernet Driver"
+set name=pkg.description value="Davicom 9102 Fast Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file e49cf265f68d74b2c716772de9f96a1e8dae2697 chash=59362ca9fd4bbc8e0de625ad159c2e4070a26935 elfarch=i386 elfbits=64 elfhash=16cdb69db4de3706c62887efa90e90041c46d2e2 group=sys mode=0755 owner=root path=kernel/drv/amd64/dmfe pkg.content-hash=gelf:sha512t_256:5782d0907da10f55d0f29163fa6fb46869c33577cbbb1b5bb34451d9fd59a505 pkg.content-hash=gelf.unsigned:sha512t_256:5782d0907da10f55d0f29163fa6fb46869c33577cbbb1b5bb34451d9fd59a505 pkg.content-hash=file:sha512t_256:24a46f0e725f60743f8eae5bce7902b9df0fda02f71aaecfca6f9e240cbf1cd5 pkg.content-hash=gzip:sha512t_256:613ee85fb06b3360cc506e1fcd2ee5c8e2a1830a99633a766c9daa2394f208cf pkg.csize=16512 pkg.size=42480 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 758f117f204b7e05318d23f8fb2005b1a8556b6c chash=9825ac5025b82506f9ea00ba8ae8ad0fc4034a08 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/dmfe.4d pkg.content-hash=file:sha512t_256:b288423708e1eca6a98f234e298facd084a4b77df672e27399011c495feaaffa pkg.content-hash=gzip:sha512t_256:bc627bac9f6613132417ed76c44293f5f16f1794764e8e90b84e8c52872a889b pkg.csize=2457 pkg.size=5711 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci108e,9102 alias=pci1282,9102 clone_perms="dmfe 0666 root sys" name=dmfe perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Davicom 9102 Fast Ethernet Network Adapter Driver" hotline="Please contact your local service provider" name="Davicom 9102 Fast Ethernet Driver" pkg=SUNWdmfe vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

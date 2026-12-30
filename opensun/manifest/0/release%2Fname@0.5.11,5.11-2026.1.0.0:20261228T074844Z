@@ -1,0 +1,26 @@
+set name=pkg.fmri value=pkg://opensun/release/name@0.5.11,5.11-2026.1.0.0:20261228T074844Z
+set name=pkg.summary value="OpenSun release identification (/etc/release, /etc/os-release)"
+set name=pkg.description value="Release name and version files identifying the OpenSun operating system"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc
+file 676a63dedec748ce8b6981cf273ac983a25e4cd5 chash=15edd7029506fb0b19773583e42c1fb37f63bc76 group=sys mode=0444 owner=root path=etc/release pkg.content-hash=file:sha512t_256:ba2b5d32afbcab3d0799dd6062df4a921d54136f354f00232f3fa95c78c05c28 pkg.content-hash=gzip:sha512t_256:412a2a1b7199431e2defa358c6583c42780ebee785b57260806113383cec8c7e pkg.csize=227 pkg.size=365
+file 0e1b5b88c5c025218de755851fda36afbd1e6f7b chash=7e79b8f0dae799a7d3bc6d5ab14e1826c46e5d30 group=sys mode=0444 owner=root path=etc/os-release pkg.content-hash=file:sha512t_256:e45bb6f7ce2a89f64219dedd85710120bfcf89c11d2d8f25eac8b8aee30df9c6 pkg.content-hash=gzip:sha512t_256:4f873af265488dd3dd382560dc1d9986e92e7190e066a0c1c4dbe0f7ae5b1d59 pkg.csize=156 pkg.size=200
+license 5bda8696dcdc953ed09277c9e761e4c9c8cd44d6 chash=25cd1f53abc32c0944fb0068c3d9d3a05bee02f2 license=CDDL path=LICENSE pkg.content-hash=file:sha512t_256:4b7bea0aa6f818c64f963b13c87dc8d03ffef5b4222f96a1972cd588b043126f pkg.content-hash=gzip:sha512t_256:8fd0738b3bf7a18d0d4f953abb5485dd0be823e27383b33c63f0e12f89ee62df pkg.csize=6135 pkg.size=18924
+dir group=sys mode=0755 owner=root path=boot
+dir group=sys mode=0755 owner=root path=boot/forth
+file 6c3adf228fdf6326dd53f2d7fffad80032c0a3cd chash=d68ceadcefc43b65c139eaf078e99f7b574f4d85 group=sys mode=0444 owner=root path=boot/forth/brand-opensun.4th pkg.content-hash=file:sha512t_256:46509b3c622b0fcaff01a8e740dbec4becf5005fe761be2f21ff368ae441fde8 pkg.content-hash=gzip:sha512t_256:735d003513a087e0edfd6c163b3cadbfa46c7c7c4bfcbd5bff71d11dbfbd321b pkg.csize=530 pkg.size=1309
+dir group=sys mode=0755 owner=root path=boot/conf.d
+file 5d75d14d0b1c59b2ab8d5ef1057e69e5584a25cc chash=d7ff078bbf9110a2113da73b4d4a7c37ff1e6cfc group=sys mode=0644 owner=root path=boot/conf.d/opensun pkg.content-hash=file:sha512t_256:d4cfbb7772d54ff069aaef9f657b240b7bbc3c8b07102ed702ed7658db12d078 pkg.content-hash=gzip:sha512t_256:e3197d65548677223ccf67432f665cdfd9254cfa6b3cbfefaa3babc2d0f2d2e9 pkg.csize=278 pkg.size=410 preserve=true
+dir group=sys mode=0755 owner=root path=etc/xdg
+dir group=sys mode=0755 owner=root path=etc/xdg/fastfetch
+file 4778a5b3a5fde0e7b0403d91aadb8f841bcd1984 chash=3fe7beb6ad3d0b4938f548acf2d862f94c309f67 group=sys mode=0644 owner=root path=etc/xdg/fastfetch/config.jsonc pkg.content-hash=file:sha512t_256:a83e1e23ded87cc8ccc4fdfe00946bcc1ee72c04fa6623a5f0db430bba16861b pkg.content-hash=gzip:sha512t_256:db6e346d2d3fb8a597f627167de247a9023ccb162698eabae4a6c9fe88b2ad65 pkg.csize=447 pkg.size=750 preserve=true
+dir group=sys mode=0755 owner=root path=usr
+dir group=sys mode=0755 owner=root path=usr/share
+dir group=bin mode=0755 owner=root path=usr/share/opensun
+dir group=bin mode=0755 owner=root path=usr/share/opensun/fastfetch
+file f88b7152e59547db7852231484b8aefae8789c9e chash=fa049f5447e8b64d21233cde334b24ff6c63369d group=bin mode=0444 owner=root path=usr/share/opensun/fastfetch/sun.txt pkg.content-hash=file:sha512t_256:3f7033394a5a7fb9370b5c2360ff836460566abb591d7b14c1e10224b5cbd55a pkg.content-hash=gzip:sha512t_256:a3ea254263bf17a255c5424de842c2881718f7544e7781be2af242c6303e526a pkg.csize=116 pkg.size=705
+dir group=bin mode=0755 owner=root path=usr/share/backgrounds
+dir group=bin mode=0755 owner=root path=usr/share/backgrounds/opensun
+file d5b88b51e6d558c36ce9d6a647da26ccee184abf chash=6c77b03308f76666d78c17c70cf6e8eb0766357a group=bin mode=0444 owner=root path=usr/share/backgrounds/opensun/magnificent-outburst.jpg pkg.content-hash=file:sha512t_256:173f2f6a52196562777358dff58eb12c068c36ae8701820713fea676d56fc63f pkg.content-hash=gzip:sha512t_256:fe67f8947719af24578cef1f8367f7ebbc0b19a23c4a4ab5ae81bd8cb37223a3 pkg.csize=1593049 pkg.size=1674957
+file 07e354d8de5e4d2d546fe9000c701c1c09535f8c chash=f7e32eaecc088c24512ea89074b7d52f5a568278 group=bin mode=0444 owner=root path=usr/share/backgrounds/opensun/CREDITS pkg.content-hash=file:sha512t_256:e114d1593b49629a4cdd9ccbc1ced35251f08ae357679f3103064bb3eb215414 pkg.content-hash=gzip:sha512t_256:3d908ecdc8f3744146fa15882d74c1542fc9a3b5e4e15e051f187f2d3846e574 pkg.csize=303 pkg.size=390

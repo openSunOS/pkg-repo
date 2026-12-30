@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/mlxcx@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Mellanox ConnectX-4/5/6 Ethernet Driver"
+set name=pkg.description value="Mellanox ConnectX-4/5/6 Ethernet Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file be1d06a3bd251ae4a263144b2bf8c85a6d59c595 chash=0884972c4ea3de4f4682e725a6480cb882daac5a elfarch=i386 elfbits=64 elfhash=33de546a58d5a6f177e1939c0ae2821e00271732 group=sys mode=0755 owner=root path=kernel/drv/amd64/mlxcx pkg.content-hash=gelf:sha512t_256:dfdae760aa08408d6b5eb205f8a692ac0a64a3b1d384e369675a49dda9da82a1 pkg.content-hash=gelf.unsigned:sha512t_256:dfdae760aa08408d6b5eb205f8a692ac0a64a3b1d384e369675a49dda9da82a1 pkg.content-hash=file:sha512t_256:34b206bd8076cee654f189888e8c296db04b4abc21654137a72c7e623b64c30d pkg.content-hash=gzip:sha512t_256:04ce9156759e2fc5efc57530569c7b8fcf4eb811975b7e16385386befa10c06e pkg.csize=86862 pkg.size=235104 reboot-needed=true variant.opensolaris.zone=global
+file 7c00fe1a9eec5f3f4219889776ec480d3d17c2df chash=ef2576b23d2065aab2587e1ea79b7fb7429da495 group=sys mode=0644 owner=root path=kernel/drv/mlxcx.conf pkg.content-hash=file:sha512t_256:882a3af8b98d8efc3cee95ebc5157f1f1a97a0e8e0def05083b2210f84227035 pkg.content-hash=gzip:sha512t_256:4e69b25d08392f383bb975252d5f694721335aa51def6708b2949e73e44392a2 pkg.csize=1738 pkg.size=3948 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 5fa90a7feb3fa385a03bb76e4fefa0c50adbba61 chash=f581bf0848ba28dbae422baabb7d73459b986d45 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/mlxcx.4d pkg.content-hash=file:sha512t_256:82cdf8696ca48ca110b4f52dd272712d23190236fd17694ecfe43c27a04954d7 pkg.content-hash=gzip:sha512t_256:78421cd4d982a7327d771e2e19e56bf5d8428e44929f9e584d0029b42d1d01f8 pkg.csize=2627 pkg.size=9302 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex15b3,1013 alias=pciex15b3,1014 alias=pciex15b3,1015 alias=pciex15b3,1016 alias=pciex15b3,1017 alias=pciex15b3,1018 alias=pciex15b3,1019 alias=pciex15b3,101a alias=pciex15b3,101b alias=pciex15b3,101c alias=pciex15b3,101d alias=pciex15b3,101e alias=pciex15b3,101f name=mlxcx
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

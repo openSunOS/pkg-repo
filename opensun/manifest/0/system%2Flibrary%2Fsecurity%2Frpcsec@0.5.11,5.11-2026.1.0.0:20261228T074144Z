@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/system/library/security/rpcsec@0.5.11,5.11-2026.1.0.0:20261228T074144Z
+set name=pkg.summary value=RPCSEC_GSS
+set name=pkg.description value="GSS-API services for ONC RPC"
+set name=info.classification value=org.opensolaris.category.2008:System/Libraries
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/rpcsec.so target=rpcsec.so.1
+file bcfece183c0179c546308a91202c50be22e933a6 chash=55a196eec1c7c2fb98a8b8549fbee0f397c6c547 elfarch=i386 elfbits=64 elfhash=c71bf7d73e1cc69bbcdabe1a785aa6d0ea577ed1 group=bin mode=0755 owner=root path=usr/lib/amd64/rpcsec.so.1 pkg.content-hash=gelf:sha512t_256:5fc8d9b40411bbb9bdb33f242ed95f9d28a3f37f9daa247df64797164e3faae4 pkg.content-hash=gelf.unsigned:sha512t_256:5fc8d9b40411bbb9bdb33f242ed95f9d28a3f37f9daa247df64797164e3faae4 pkg.content-hash=file:sha512t_256:19cbcf7ac752fc2a3bb21036e921e2e8a2cb4f3c349b231eb4bbd10aa9453b05 pkg.content-hash=gzip:sha512t_256:f65e556e05daae85fd5963c31d3e1946484fe98b0aed551c0694d87cd097e637 pkg.csize=25530 pkg.size=59952
+link path=usr/lib/rpcsec.so target=rpcsec.so.1
+file 1e0d0617ecf7dd48a30803b3d7a762368ae19be9 chash=f5adf8ee2cd7b49fa362f21c7b4a2b8fbe22001e elfarch=i386 elfbits=32 elfhash=3525e90cf1f49579f4db3f17551afa9c66c4cffe group=bin mode=0755 owner=root path=usr/lib/rpcsec.so.1 pkg.content-hash=gelf:sha512t_256:264c0a60ef0d6bbb25d954b9deaed4f83bb08ddbb175a53265412b7673753462 pkg.content-hash=gelf.unsigned:sha512t_256:264c0a60ef0d6bbb25d954b9deaed4f83bb08ddbb175a53265412b7673753462 pkg.content-hash=file:sha512t_256:cc5d20783fb6fcc7bcd1fbbe56a0ac4b5958158e789b6dd5d28a3a8a07788524 pkg.content-hash=gzip:sha512t_256:769908a3f5af8f980af1894243eb98fb587ee9b457a237d8c2fa39f49262913d pkg.csize=21110 pkg.size=48940
+legacy arch=i386 category=system desc="GSS-API services for ONC RPC" hotline="Please contact your local service provider" name=RPCSEC_GSS pkg=SUNWrsg vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library/security/gss@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

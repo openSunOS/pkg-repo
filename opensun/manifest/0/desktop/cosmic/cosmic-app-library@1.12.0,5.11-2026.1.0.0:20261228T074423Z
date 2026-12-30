@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-app-library@1.12.0,5.11-2026.1.0.0:20261228T074423Z
+set name=pkg.summary value="COSMIC application library"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-app-library
+set name=info.source-url value=https://github.com/pop-os/cosmic-app-library.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 85df8607a3ba1f4ad5617f86902d14faf3e63486 chash=80498bfa281effbe591cf9156d59a5b0288e0a83 license=GPL-3.0 pkg.content-hash=file:sha512t_256:c1e9dc3647ab7aa01d279c70256107352fb24b047d6fa5aefe9f21859d6bf511 pkg.content-hash=gzip:sha512t_256:26887b9d6bece32138bbbb9900c18fc6aa497a06666576a58c4852c5080553c1 pkg.csize=12132 pkg.size=34909
+dir group=bin mode=0755 owner=root path=usr/share/applications
+dir group=bin mode=0755 owner=root path=usr/share/appdata
+dir group=other mode=0755 owner=root path=usr/share/icons
+file 2ad0ea79bf6aa8097c729c0c006b1c2e71475f69 chash=4cd9df6047fdf229cbf59ad968c36a8edf6eaa66 group=bin mode=0644 owner=root path=usr/share/applications/com.system76.CosmicAppLibrary.desktop pkg.content-hash=file:sha512t_256:1f901fc80edaff67396f795f725072693860c1b22ad01ecfa405c4f90f3f0069 pkg.content-hash=gzip:sha512t_256:eda717ac4a391ed4c6a115b2d36f30b5db89932fe5de5fbf11b10f21915d6753 pkg.csize=2681 pkg.size=5745
+file 95df522a0ecd2d1a5e43f417d397507b3517f76a chash=b6ff2fdc9693ce980878c5a1b01eaaf1e6db23bd group=bin mode=0644 owner=root path=usr/share/appdata/com.system76.CosmicAppLibrary.metainfo.xml pkg.content-hash=file:sha512t_256:01c77c6fd770ec8572d03784ef60e4b0b4be8f339c20625e118b6c44c8f979bb pkg.content-hash=gzip:sha512t_256:47dd345d588431d48050d05fa4c41c3e4112eb8ea1b68db41cd2275cabcc2296 pkg.csize=3505 pkg.size=13021
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable
+dir group=other mode=0755 owner=root path=usr/share/icons/hicolor/scalable/apps
+file 8d6b5d771c5890e67f8989037ccaafda86d33e03 chash=0d46de464f132529d96552f756d575ea1173da23 group=bin mode=0644 owner=root path=usr/share/icons/hicolor/scalable/apps/com.system76.CosmicAppLibrary.svg pkg.content-hash=file:sha512t_256:a5d20cd9f6c0524cbb89bb0b1a70380a2116ae678f9a9758ead709f90c61fafb pkg.content-hash=gzip:sha512t_256:80f040983ad5ad3a84383b695e9b8e29bbf95063b41384392bb9b39a344d0ed9 pkg.csize=981 pkg.size=4871
+file 181f42d840aced52fc46188cbdefedecb60d8baf chash=2adc626e3a4769c5478770d44145f153b63b8222 elfarch=i386 elfbits=64 elfhash=478e01b40f8f337b79a0c99d552bcd1915b02fba group=bin mode=0755 owner=root path=usr/bin/cosmic-app-library pkg.content-hash=gelf:sha512t_256:dd43a75a1655751eab16b34157940f67c8b8c2009a57df71f4e89dcf549278f8 pkg.content-hash=gelf.unsigned:sha512t_256:dd43a75a1655751eab16b34157940f67c8b8c2009a57df71f4e89dcf549278f8 pkg.content-hash=file:sha512t_256:15edb9da9e67b668e3c3d859e53753c9d369ccec7a633d436085b235e5b64dd0 pkg.content-hash=gzip:sha512t_256:bce4f86eb74bafe140c5696b60aa46681580a722fda63f761fcea1bc1106fd6e pkg.csize=31089378 pkg.size=103690672
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

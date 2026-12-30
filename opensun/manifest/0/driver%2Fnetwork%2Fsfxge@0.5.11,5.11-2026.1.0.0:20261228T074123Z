@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/sfxge@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="Solarflare Ethernet Driver"
+set name=pkg.description value="Solarflare Ethernet Network Adapter Driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c1382d19259e191b1474fb8ddc1f1729a11cb46f chash=0b6a5bf4919671b2bb379b457a7c7c9178ef9454 elfarch=i386 elfbits=64 elfhash=8018728b2a4a6be9ea78bcb5ed69882f1673f7d6 group=sys mode=0755 owner=root path=kernel/drv/amd64/sfxge pkg.content-hash=gelf:sha512t_256:22d55559ebbe5d248c4f678df78c7ec717afe63a7378564f8068d86bff1bd065 pkg.content-hash=gelf.unsigned:sha512t_256:22d55559ebbe5d248c4f678df78c7ec717afe63a7378564f8068d86bff1bd065 pkg.content-hash=file:sha512t_256:5dbe2454d4d50771795ee8318e66dc59834ae209e25b936e327101bd54013f8b pkg.content-hash=gzip:sha512t_256:0c1bf9c1aa625c5dfcb638ddc9ebc623eea627367bff9330c6236b34df1f0fe9 pkg.csize=155571 pkg.size=455280 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 1aebb12e7d4a4949cdba49a7ab972427548f01ac chash=b6fb2e1cb793202e9bea48174d69055fc6421c8f facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/sfxge.4d pkg.content-hash=file:sha512t_256:d61a283f786fd93c65133115230d1badd6550f0c1a20447b8896e8ee84eaf31c pkg.content-hash=gzip:sha512t_256:05f8c92b4a98dacb0a59ae64f148713708267763006093f2213ad0f81521a4be pkg.csize=748 pkg.size=1319 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1924,803 alias=pci1924,810 alias=pci1924,813 alias=pci1924,901 alias=pci1924,903 alias=pci1924,923 clone_perms="sfxge 0666 root sys" name=sfxge perms="* 0666 root sys"
+license 23cfd5405353c0f8b1b881cb7e80a8215aa13aca chash=3c16a9e95dceca32f2245778c934ddb597c17ecb license=usr/src/uts/common/io/sfxge/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:3b8def691853ad601fbe8e2d8ce06d9214755a6f6de7c5a4d67f94d554e18017 pkg.content-hash=gzip:sha512t_256:6cf21eb8b9a1e1f6d9ae016b12574d964e3f96d7befa3fb5a630a5a95d821ef7 pkg.csize=722 pkg.size=1381
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

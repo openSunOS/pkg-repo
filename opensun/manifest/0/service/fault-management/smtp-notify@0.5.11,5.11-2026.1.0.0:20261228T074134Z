@@ -1,0 +1,23 @@
+set name=pkg.fmri value=pkg://opensun/service/fault-management/smtp-notify@0.5.11,5.11-2026.1.0.0:20261228T074134Z
+set name=pkg.summary value="Email Notification Daemon for System Events"
+set name=pkg.description value="smtp-notify is a small, lightweight daemon that subscribes to both software and FMA problem lifecycle events.  Upon receipt of an event, it produces an email notification based on a set of notification preferences which are stored in the SMF service configuration repository."
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system/fm
+file 58a344edcaf66736118991a3370677459e89e159 chash=0f8d667dd89719fb26111d0315e24a30b5b4671e group=sys mode=0444 owner=root path=lib/svc/manifest/system/fm/smtp-notify.xml pkg.content-hash=file:sha512t_256:84d089073b3a0d9da76b9acb114bb43e337d979c1f99d0c079ade2cc31b669d8 pkg.content-hash=gzip:sha512t_256:8bed0721ee6dcbeeb54e3f2952a1bd8aa2b74f9ae5058b0599ff54c4395ed781 pkg.csize=1621 pkg.size=4258 restart_fmri=svc:/system/manifest-import:default
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/fm
+dir group=bin mode=0755 owner=root path=usr/lib/fm/notify
+file ac03bac17c1e4f393f818caaa9cbfc6a37f54788 chash=dc5ab3178c5ecca4bf73d59ada61bcd8f0fa5341 group=bin mode=0555 owner=root path=usr/lib/fm/notify/process_msg_template.sh pkg.content-hash=file:sha512t_256:94b141547086f8fc6ed8f61df2af647c9663e75701d1b0b429a725cd73a2ea87 pkg.content-hash=gzip:sha512t_256:eb1f70235fed173882e17c7c445209ac202c7608cd8cbdf554b0b4b58ff837c5 pkg.csize=1105 pkg.size=2296
+file 0b63bec69df66d6ae9bf3f045374676c779015a6 chash=add8aab3333c535625b6b7d8ff1cd6be70d2a915 elfarch=i386 elfbits=32 elfhash=64e85b8e9caba3c216e31962db30a2ef271599fe group=bin mode=0555 owner=root path=usr/lib/fm/notify/smtp-notify pkg.content-hash=gelf:sha512t_256:5fceb41c8dc66b8adfa9680168579a60081ff351684b423a54add46936092c85 pkg.content-hash=gelf.unsigned:sha512t_256:5fceb41c8dc66b8adfa9680168579a60081ff351684b423a54add46936092c85 pkg.content-hash=file:sha512t_256:247a0445e3850ba99ff3fbcfb54ce3d604bffa8a43917c9ec74be0bc11b80949 pkg.content-hash=gzip:sha512t_256:b3e847132a7b79e6b4fbc707bb2045935d8869b2dc1da6426311fd2955d44eff pkg.csize=12937 pkg.size=32960
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/fm/smtp-notify value=svc:/system/fm/smtp-notify:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/service/fault-management@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

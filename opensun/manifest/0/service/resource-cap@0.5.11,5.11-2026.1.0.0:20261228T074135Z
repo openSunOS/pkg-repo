@@ -1,0 +1,36 @@
+set name=pkg.fmri value=pkg://opensun/service/resource-cap@0.5.11,5.11-2026.1.0.0:20261228T074135Z
+set name=pkg.summary value="Solaris Resource Capping Daemon"
+set name=pkg.description value="Solaris Resource Capping Daemon"
+set name=info.classification value=org.opensolaris.category.2008:System/Core
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib
+dir group=bin mode=0755 owner=root path=lib/svc
+dir group=sys mode=0755 owner=root path=lib/svc/manifest
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/system
+file 4c0664eb95f604416272bce250dc770b7b35f30b chash=b8bf9720964741cad17ef51107fe9a57031f43a0 group=sys mode=0444 owner=root path=lib/svc/manifest/system/rcap.xml pkg.content-hash=file:sha512t_256:2920717d2d26fae2565b776b3e92d27bd06ca2cbafa54c1820d3c071630cd2f4 pkg.content-hash=gzip:sha512t_256:23f3e9331ec25fc6974312e0940bcffa34fc8088fc75c1cfc1047a427b5b1ae0 pkg.csize=1288 pkg.size=3090 restart_fmri=svc:/system/manifest-import:default
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file ee1c1626497ef03f351f58f4addfe100369792f1 chash=7abfcedb517f9156f3a8c137b6113dfb2fa567a4 elfarch=i386 elfbits=32 elfhash=de46dd405dafa44fde5b76111f4491276e52468f group=bin mode=0555 owner=root path=usr/bin/rcapstat pkg.content-hash=gelf:sha512t_256:82806afec26710287f70fe31839e1cb61b585f5b747838094025cf8194599434 pkg.content-hash=gelf.unsigned:sha512t_256:82806afec26710287f70fe31839e1cb61b585f5b747838094025cf8194599434 pkg.content-hash=file:sha512t_256:88b7685fbe7da88211868c64f83a5ad23bc31aa68cc21c54334a19861fa45638 pkg.content-hash=gzip:sha512t_256:1929f0a12e86319b061c9e4adf23332d31cd14fa9bea5add9116b14429e13249 pkg.csize=13150 pkg.size=29148
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/rcap
+dir group=bin mode=0755 owner=root path=usr/lib/rcap/i86
+dir group=bin mode=0755 owner=root path=usr/lib/rcap/amd64
+file 71bed9d0d89b63ac9116f11b042da456951a59a9 chash=9b2500205bff0cf5da2dc137510af59f12ccbc1f elfarch=i386 elfbits=64 elfhash=29a8115999c7e72b46b68b6a122c143ef84305f0 group=bin mode=0555 owner=root path=usr/lib/rcap/rcapd pkg.content-hash=gelf:sha512t_256:72c7f471ed1beb62b785bf9fb101548e2634e43c1721bbfc4e541fe108010735 pkg.content-hash=gelf.unsigned:sha512t_256:72c7f471ed1beb62b785bf9fb101548e2634e43c1721bbfc4e541fe108010735 pkg.content-hash=file:sha512t_256:76c81f3045ee54c30ad7d99798bc6c81a9e205acecd71584697cca261a1e71cd pkg.content-hash=gzip:sha512t_256:040524cae439e2bbd5a09de2c57c228883e644dfa7fb397c985e8417781b6c99 pkg.csize=37112 pkg.size=86440
+dir group=bin mode=0755 owner=root path=usr/sbin
+file 90b9291a1ed2e5b7d3f8feb1b5273fde58fd0b5b chash=6d0b846fec046bf00cb7b00f2202ea41d30db5d8 elfarch=i386 elfbits=32 elfhash=a02300ab8f052133900c2754ca19a9bfea4ecd11 group=bin mode=0555 owner=root path=usr/sbin/rcapadm pkg.content-hash=gelf:sha512t_256:3f1cf5fdbfb3fc66af5ea6ad8111c7320a1bde63391d0819f8ab3f51c3a34801 pkg.content-hash=gelf.unsigned:sha512t_256:3f1cf5fdbfb3fc66af5ea6ad8111c7320a1bde63391d0819f8ab3f51c3a34801 pkg.content-hash=file:sha512t_256:6391d3475671a0e5216fcdcdaafa6c399f28f29226216581d1e976c32eb4f785 pkg.content-hash=gzip:sha512t_256:cf6d39ea8a00d1e6ef714644705a94976966042353878d1a18a54520ebca70b7 pkg.csize=12207 pkg.size=28608
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file d84a7a8b18f31a8dae5064e2d142d2dab58ed464 chash=c6083ae650ad59d0cb964a3674b95f5e58509c43 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/rcapstat.1 pkg.content-hash=file:sha512t_256:d195c661a62de9378d601e63162ffc5a1daed093c13b49c6b642966d8fa2495e pkg.content-hash=gzip:sha512t_256:381b486fadc565ea648da687fedf0601cef573b4438d4f9a6f58b0a992a5e3eb pkg.csize=3420 pkg.size=10604 restart_fmri=svc:/system/update-man-index:default
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man8
+file 966c1409265ffc2e4789d1605e97e53f6f639d49 chash=eb611db5505d75ade1e61404c3ee90e6c2041683 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/rcapadm.8 pkg.content-hash=file:sha512t_256:651debe9584639de51f7884069ae0a925ac8ab17f2940c345e183a9db0423610 pkg.content-hash=gzip:sha512t_256:5042d618a279cc9b39d992caa4c3d4c2504f1c2e0016ff59ec0efc5edc80d779 pkg.csize=2583 pkg.size=6673 restart_fmri=svc:/system/update-man-index:default
+file d79b5549c734974eb4a4ac78e54d155405cd8ab4 chash=0f15008b54ccc3c871e2fdb05e187c213bda21d6 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man8/rcapd.8 pkg.content-hash=file:sha512t_256:4efebac0f1920b05b834b514d266a51b583b1c165e731f02bef69dc74492b2ba pkg.content-hash=gzip:sha512t_256:5b536b53e37ec652f4ed3b53471d907ff0893b5f2c5a38529bf738585e0e2d1e pkg.csize=2110 pkg.size=4622 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Solaris Resource Capping Daemon (Root)" hotline="Please contact your local service provider" name="Solaris Resource Capping Daemon (Root)" pkg=SUNWrcapr vendor=Illumos version=11.11,REV=2009.11.11
+legacy arch=i386 category=system desc="Solaris Resource Capping Daemon (Usr)" hotline="Please contact your local service provider" name="Solaris Resource Capping Daemon (Usr)" pkg=SUNWrcapu vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/system/rcap value=svc:/system/rcap:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcs@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/zones@0.5.11-2026.1.0.0 type=require

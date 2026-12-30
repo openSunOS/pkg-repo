@@ -1,0 +1,32 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rdsv3@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Solaris Reliable Datagram Sockets"
+set name=pkg.description value="The RDS driver is an implementation of the Reliable Datagram Sockets API. It provides reliable, in-order datagram and RDMA data delivery between sockets."
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/sock2path.d variant.opensolaris.zone=global
+file b30d2eb3cf7078a57fc07f90503ac69175a8d914 chash=e468737f3b6011fdf2633d887ce621046ba1b347 group=sys mode=0644 owner=root path=etc/sock2path.d/driver%2Fnetwork%2Frdsv3 pkg.content-hash=file:sha512t_256:1c0353efae11cfc33bb50ed78881da4b6d898ada707f0181dc89c1ec5d572514 pkg.content-hash=gzip:sha512t_256:ed0431d3d0cb31911535b887b5fae7e69949b31b28be61cb24091813d3a4d21c pkg.csize=569 pkg.size=973 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 3bfb879f7d324299d3c4e2e736ea841cb5253ee3 chash=81fec7d4b80c3ea10395c7401e14f5439cbda737 elfarch=i386 elfbits=64 elfhash=08a5858c83b39b3e08a0dbe022986ecfe857a671 group=sys mode=0755 owner=root path=kernel/drv/amd64/rdsv3 pkg.content-hash=gelf:sha512t_256:9fded716573ac16e4d3d031ab6b5d9817b56b606ab3467ec289bfda90b983c25 pkg.content-hash=gelf.unsigned:sha512t_256:9fded716573ac16e4d3d031ab6b5d9817b56b606ab3467ec289bfda90b983c25 pkg.content-hash=file:sha512t_256:39aed9e79b6bf60bc507dd3c70549045084028d0adff1105c31d00acb53fdb53 pkg.content-hash=gzip:sha512t_256:9edd3e31da977be8b01bd6fa66dd42cdc39a125b5bc96ddd2382b78a6bc09e96 pkg.csize=72823 pkg.size=204552 reboot-needed=true variant.opensolaris.zone=global
+file fa3517d6e97c51ec82738291fae864be09955ee7 chash=a946f1b818ad5878eb841ba5bf6047f99c7c132d group=sys mode=0644 owner=root path=kernel/drv/rdsv3.conf pkg.content-hash=file:sha512t_256:73f1af50958fd400d1ef53b44d05ebc59abe5724095c596ec1c4108e4fee8aab pkg.content-hash=gzip:sha512t_256:39985f278460ca7cb0ad5374f034971de2127599b3df484624dd5b4bbc058891 pkg.csize=769 pkg.size=1375 preserve=renamenew variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/socketmod variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/socketmod/amd64 variant.opensolaris.zone=global
+file cd3516b850dfb57b659d0f69df0a54e83983abb8 chash=df7ca463118bad81f0fd3ca102a1726596f29990 elfarch=i386 elfbits=64 elfhash=98c4130289c357c06f0ddef10376714ce8cdccb1 group=sys mode=0755 owner=root path=kernel/socketmod/amd64/sockrds pkg.content-hash=gelf:sha512t_256:73b755202d8362d5f1e553bc757c28c5ef2e3cd79913815023a7f3aae0bd759a pkg.content-hash=gelf.unsigned:sha512t_256:73b755202d8362d5f1e553bc757c28c5ef2e3cd79913815023a7f3aae0bd759a pkg.content-hash=file:sha512t_256:9b07d306915ea08a953cd2ebbad29fd5630c1ca1a0b57ecbf4cc83964a2d58af pkg.content-hash=gzip:sha512t_256:07143753a435b5321bdc201225c86d0b956a0fa96d8e893034e747f8129bab0c pkg.csize=1208 pkg.size=4272 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/rcm variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/lib/rcm/scripts variant.opensolaris.zone=global
+file 74a8c48442bde145a2aa275934a581d9bc6b4a00 chash=f4f8c4cb179af93557e04f998edba749aa1c166b group=bin mode=0555 owner=root path=usr/lib/rcm/scripts/SUNW,rdsv3u.sh pkg.content-hash=file:sha512t_256:312de94a9b24730d88ff2e468113e270c6aebb91ec47205e52b62768a8abdbef pkg.content-hash=gzip:sha512t_256:9f092fa2781677977afaab93765521851dc8472e2d67983105133b0a96021d6e pkg.csize=1128 pkg.size=2686 variant.opensolaris.zone=global
+driver name=rdsv3 perms="* 0644 root sys"
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license 044aae686c0fb0d5ddbfc134b1f4a24e8e7d05d5 chash=829ba59c0478da551ad3974af4b5f9d088c6134a license=usr/src/uts/common/io/ib/clients/rdsv3/LICENSE pkg.content-hash=file:sha512t_256:f35f5f6d4faff9e0146798f6f747d5e322065b0dc92f72c68d8c2ba6c5ab0d71 pkg.content-hash=gzip:sha512t_256:60f3cd65bba8c6ec7c76885738e3d73428710afbfc1dd2b3e268a6c9b01986ac pkg.csize=1107 pkg.size=2096
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/driver/network/ofk@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,24 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/rds@0.5.11,5.11-2026.1.0.0:20261228T074122Z
+set name=pkg.summary value="Sun Reliable Datagram Sockets"
+set name=pkg.description value="Sun Reliable Datagram Sockets"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=etc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=etc/sock2path.d variant.opensolaris.zone=global
+file 7771b790c9910e71c17e102a538352ea48a02c2e chash=ff23d8fba5602edb21dfb480e01767b4724df105 group=sys mode=0644 owner=root path=etc/sock2path.d/driver%2Fnetwork%2Frds pkg.content-hash=file:sha512t_256:0d105a3e8199a3f40f11584f0436d39266a5d3a0145d61b0762f6df901063ec0 pkg.content-hash=gzip:sha512t_256:ab96c0fab870042ad38a0e4158735ed74dd9b0e4c8a51eb54bbbc2e148fdce39 pkg.csize=570 pkg.size=974 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 60aaafa19753a9266fde52837757253c333314d6 chash=bb244a98bf8905ce9cbf19727cf899b33feb1dc0 elfarch=i386 elfbits=64 elfhash=a74a07f6c0f9aa8eeac0c9ad1efed38b288f1ab9 group=sys mode=0755 owner=root path=kernel/drv/amd64/rds pkg.content-hash=gelf:sha512t_256:aea41f9d5d72a9f48042902dafbdaf86ae98dce624ccbec6b6f5280a38e2190c pkg.content-hash=gelf.unsigned:sha512t_256:aea41f9d5d72a9f48042902dafbdaf86ae98dce624ccbec6b6f5280a38e2190c pkg.content-hash=file:sha512t_256:71b8e4d24eb30e546d97279e169e43e943130c7cb410aaffe058609fdba593e7 pkg.content-hash=gzip:sha512t_256:3668b3b302a8e1e7a1f58f015614de4d77b5188b3e9751c1f8c0c05dee26f4fd pkg.csize=10219 pkg.size=29592 reboot-needed=true variant.opensolaris.zone=global
+file 07a2e77c0040659b31ff0646b7e092e432ff8e04 chash=5907f83238e7063cadb5c9d5d88856812cbfe8ca elfarch=i386 elfbits=64 elfhash=4a3d184826dca52c2428731c25061f20b048f7a6 group=sys mode=0755 owner=root path=kernel/drv/amd64/rdsib pkg.content-hash=gelf:sha512t_256:6362e59794f58f376fcc9e5f854c9e2aaae12b2c167c566286ed396cae21a715 pkg.content-hash=gelf.unsigned:sha512t_256:6362e59794f58f376fcc9e5f854c9e2aaae12b2c167c566286ed396cae21a715 pkg.content-hash=file:sha512t_256:17e3df87186d2624a48f345fc87d2cd428c2c9ae5db233be6b67db80e2d5694e pkg.content-hash=gzip:sha512t_256:79073462aa6bf1b0a0595b75889105396f8a9767b16821cf00a694db2b88c4f8 pkg.csize=46223 pkg.size=132576 reboot-needed=true variant.opensolaris.zone=global
+file 55e6273e1452357be468031fdcb4534a2bec2b47 chash=e10336f8d29f8368b5ab0d921fb2977fbf851faa group=sys mode=0644 owner=root path=kernel/drv/rds.conf pkg.content-hash=file:sha512t_256:cc325461c381aa7a79e7e8eebb766a99ec0ec3a592d103bcc6f99f4c27eb741c pkg.content-hash=gzip:sha512t_256:6a93de79073921087641b8245ae9883ac0194b12792dd4f317f225f6521ccafb pkg.csize=571 pkg.size=970 variant.opensolaris.zone=global
+file e1c581678682d1afc14bae318cea033002c592ac chash=ca61f9c79cd6d75c4c40db0a1347cba05e11aa82 group=sys mode=0644 owner=root path=kernel/drv/rdsib.conf pkg.content-hash=file:sha512t_256:4c850ddf78655932cfeab99848f231da1495717a1ad44a837d4b1dcc9e2c3108 pkg.content-hash=gzip:sha512t_256:0e7ad4243bf81a82ce4100ee93ec2e3240de1b5528b5aaf5caf7720351fb81f2 pkg.csize=1471 pkg.size=3323 variant.opensolaris.zone=global
+driver name=rds perms="* 0644 root sys"
+driver name=rdsib perms="* 0644 root sys"
+legacy arch=i386 category=system desc="Sun Reliable Datagram Sockets" hotline="Please contact your local service provider" name="Sun Reliable Datagram Sockets" pkg=SUNWrds vendor=Illumos version=11.11,REV=2009.11.11
+license f6765ef4679bd70dbd6f6fd19877ca338c614599 chash=d00b4347b02f4e08e024859c7bfbcf37f0fbfdf5 license=usr/src/uts/common/io/ib/clients/rds/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:280fb8601915ef8fadc976ef4810b85c43c5da8f48404a7b77782c99f847dc4d pkg.content-hash=gzip:sha512t_256:9a262bfa4ad138f1dfb4bdb14c81bd72b175e7de5cd40ce997383179cecf9971 pkg.csize=1074 pkg.size=2283
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/network/ib@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/iwk@0.5.11,5.11-2026.1.0.0:20261228T074121Z
+set name=pkg.summary value="Intel(R) PRO/Wireless 4965AGN driver"
+set name=pkg.description value="Intel(R) PRO/Wireless 4965AGN driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 6e87384119d57ea70d9732d65932bc421a1d7c62 chash=a4f81c36d30130baf3b5cdca08f4576bc24f0cc8 elfarch=i386 elfbits=64 elfhash=b15b43566715a3475b88c47482da09e0edd3a4d7 group=sys mode=0755 owner=root path=kernel/drv/amd64/iwk pkg.content-hash=gelf:sha512t_256:97318b49508077568b7dff442bc9f24d3dedac6bd112e463a6218ceaf8f94463 pkg.content-hash=gelf.unsigned:sha512t_256:97318b49508077568b7dff442bc9f24d3dedac6bd112e463a6218ceaf8f94463 pkg.content-hash=file:sha512t_256:899841fb3fcfe2fe3c13ad0a6a6f1538e7a10454dfe72357f067c960f77c8687 pkg.content-hash=gzip:sha512t_256:e9a20f71449931fb46f680322a1ecf32d2d31f990919992df08a40af4343fc93 pkg.csize=117495 pkg.size=275656 reboot-needed=true variant.opensolaris.zone=global
+driver alias=pciex8086,4229 alias=pciex8086,4230 clone_perms="iwk 0666 root sys" name=iwk perms="* 0666 root sys"
+legacy arch=i386 category=system desc="Intel(R) PRO/Wireless 4965AGN driver" hotline="Please contact your local service provider" name="Intel(R) PRO/Wireless 4965AGN driver" pkg=SUNWiwk vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 148f78f53ada0db604b3fe64fd4e79b00994b797 chash=9eb53979741ed037c66b4ca492c11ed5f1be6397 license=usr/src/uts/common/io/iwk/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:35a0ff645fe9616f3636aa1e68e8a4c5aeb64619b5bdacdf4c809aec748070f9 pkg.content-hash=gzip:sha512t_256:615d16860b0c60e7e7e1e18f229e27f11b9ea310cff28c70b6a868d9f0bf5bca pkg.csize=1121 pkg.size=2456
+license b3e54612d219d1dfaf0997c1ae1b8947b9be0125 chash=fcb51bcf448bb6e25ae6c14b1f58024d28a0fda5 license=usr/src/uts/common/io/iwk/fw-iw/LICENSE pkg.content-hash=file:sha512t_256:224a0db75e4a93a88f61ef305b018580122dbc9eb5a0255e706689e0fa483c3f pkg.content-hash=gzip:sha512t_256:0000c61d536b7ae9569ad5cea720b2cf2d72a3641eaf20b199b042d7e62e5949 pkg.csize=1134 pkg.size=2109
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

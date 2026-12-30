@@ -1,0 +1,16 @@
+set name=pkg.fmri value=pkg://opensun/driver/crypto/tpm@0.5.11,5.11-2026.1.0.0:20261228T074117Z
+set name=pkg.summary value="Trusted Platform Module driver"
+set name=pkg.description value="Trusted Platform Module driver"
+set name=info.classification value="org.opensolaris.category.2008:Drivers/Other Peripherals"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file cf991a44dd91fe6e908b09136f9f4aef08662b1d chash=66f7674a4345125f5b83e81235a15b30653e7a7b elfarch=i386 elfbits=64 elfhash=21806132fd7ced91139f702547ad0fe048b82471 group=sys mode=0755 owner=root path=kernel/drv/amd64/tpm pkg.content-hash=gelf:sha512t_256:54f3e01a69dc7be031ce1ff346b3647b00c02fc98c1609e124d1e86ea7602b76 pkg.content-hash=gelf.unsigned:sha512t_256:54f3e01a69dc7be031ce1ff346b3647b00c02fc98c1609e124d1e86ea7602b76 pkg.content-hash=file:sha512t_256:fbd621c6fc5969cd503810b92fa8e73198c1fb93606be0b11d506ef8b8279e9e pkg.content-hash=gzip:sha512t_256:29f1d92442ab145ae129ec247d5fc78d72414d0f54ea611de0d65febdf7c3aee pkg.csize=7820 pkg.size=21784 reboot-needed=true variant.opensolaris.zone=global
+driver devlink=type=ddi_pseudo;name=tpm\t\D name=tpm perms="* 0600 root sys"
+legacy arch=i386 category=system desc="Trusted Platform Module driver" hotline="Please contact your local service provider" name="Trusted Platform Module driver" pkg=SUNWtpm vendor=Illumos version=11.11.0,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

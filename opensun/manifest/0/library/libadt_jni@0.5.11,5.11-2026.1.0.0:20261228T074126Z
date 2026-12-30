@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/library/libadt_jni@0.5.11,5.11-2026.1.0.0:20261228T074126Z
+set name=pkg.summary value="AuditService Implementation"
+set name=pkg.description value="Java Solaris Auditing interface / AuditService Implementation"
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/lib
+dir group=bin mode=0755 owner=root path=usr/lib/amd64
+link path=usr/lib/amd64/libadt_jni.so target=./libadt_jni.so.1
+file 39be8a2ba0cadcf72d9bda47a8c214e92f32f2a8 chash=126363bfeb1995a3d39e17ba3176e0f2480b4084 elfarch=i386 elfbits=64 elfhash=2d06886eca5a116f8a5d6d12b179af28adab00bf group=bin mode=0755 owner=root path=usr/lib/amd64/libadt_jni.so.1 pkg.content-hash=gelf:sha512t_256:b0176e9b7d8d37e5f3de76bf68a7bc7281cec7722a499074a5d8998bdd087050 pkg.content-hash=gelf.unsigned:sha512t_256:b0176e9b7d8d37e5f3de76bf68a7bc7281cec7722a499074a5d8998bdd087050 pkg.content-hash=file:sha512t_256:fefe471d8b1cb05f43c83f743ea261318950852c9787caf60d4305410c875bb9 pkg.content-hash=gzip:sha512t_256:b8fb0b0154616cb690997479ea13d23b57be71c797aaffe890f7f3bb2934b63d pkg.csize=21832 pkg.size=78096
+dir group=bin mode=0755 owner=root path=usr/lib/audit
+file 6b99504f31c63dc679013e09177e13d1377c3b3a chash=d22bafdd51a11393258a5f5dd484f2c460c74def group=bin mode=0644 owner=root path=usr/lib/audit/Audit.jar pkg.content-hash=file:sha512t_256:04891c66785c6534cde759ae97d154cdd848256ab24c77f007d225dd77d976b3 pkg.content-hash=gzip:sha512t_256:193aa10da226eaa85cd2fd1b0c68156a97be7c4bb5e7b704f1dfd1fcefb0837b pkg.csize=19575 pkg.size=24689
+link path=usr/lib/libadt_jni.so target=./libadt_jni.so.1
+file 3ea1358a48ecf9e7290b2a1cd3a64004a68c7a2e chash=642922ab59bb1c256c2cf59a409b817d5bd6c4da elfarch=i386 elfbits=32 elfhash=9a39c4f41e5e8aa9ce893db3edead560d1f06eb8 group=bin mode=0755 owner=root path=usr/lib/libadt_jni.so.1 pkg.content-hash=gelf:sha512t_256:657c3a9fb2ba005510995c984be22adf1d5b390351a4c0d74697002129db6297 pkg.content-hash=gelf.unsigned:sha512t_256:657c3a9fb2ba005510995c984be22adf1d5b390351a4c0d74697002129db6297 pkg.content-hash=file:sha512t_256:de3df89a656ac172f4efb1931bb9fdda595884f096bad87d6f318c79ed5007f1 pkg.content-hash=gzip:sha512t_256:2f5243fbbe664b577cca2a52b7b982af3eae43257a87a4b6fec87dcd597eb0cc pkg.csize=22186 pkg.size=76104
+legacy arch=i386 category=system desc="Java Solaris Auditing interface / AuditService Implementation" hotline="Please contact your local service provider" name="AuditService Implementation" pkg=SUNWaudit vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

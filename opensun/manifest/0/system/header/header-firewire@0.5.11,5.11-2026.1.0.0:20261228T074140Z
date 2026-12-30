@@ -1,0 +1,22 @@
+set name=pkg.fmri value=pkg://opensun/system/header/header-firewire@0.5.11,5.11-2026.1.0.0:20261228T074140Z
+set name=pkg.summary value="Sun IEEE1394 Framework Header Files"
+set name=pkg.description value="Sun IEEE1394 Header Files"
+set name=info.classification value=org.opensolaris.category.2008:Development/System
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/include
+dir group=bin mode=0755 owner=root path=usr/include/sys
+dir group=bin mode=0755 owner=root path=usr/include/sys/1394
+file c6b11f3f8901332ef7ecf17c22b97b94756890c1 chash=3f67739ab7a45fba344600c13920f0ab93294c87 group=bin mode=0644 owner=root path=usr/include/sys/1394/cmd1394.h pkg.content-hash=file:sha512t_256:2085f650f3db7b9978885883307270e9edd1d0cc9a9b34eb499b6f6dc35bb58f pkg.content-hash=gzip:sha512t_256:eb9435d1674aa2b3860b59380df0ac8325b0ed02be7e8c7e01ca699ec3bab9ea pkg.csize=2561 pkg.size=6486
+file 9676c2e1ecb1858e328c77de654f57e7e2e04494 chash=ea56be270932a7948fba89075d56fc55a0a215a5 group=bin mode=0644 owner=root path=usr/include/sys/1394/id1394.h pkg.content-hash=file:sha512t_256:54d371b0a84c0bf0a43f80dc55083ed6b4faf651d75a52bc14e91369d7ef781b pkg.content-hash=gzip:sha512t_256:2ffdc4e4cae9ed9b04d78a356eda9235340ed8f18bb275c3f51531b6f295b1b7 pkg.csize=2666 pkg.size=8062
+file 77c57dace1b0941357984837799c463a59532efa chash=cf5e77f4268fffcc0db5fa9831449d01ac4a9cdc group=bin mode=0644 owner=root path=usr/include/sys/1394/ieee1212.h pkg.content-hash=file:sha512t_256:ffb4f00197553068b39260c6bf921c997f44064c059a022d0dd1c9f3eb0e74e2 pkg.content-hash=gzip:sha512t_256:98376d8cfab4d815a4a034add3c87176188796aa7177e4d8411546142450aff1 pkg.csize=1263 pkg.size=3208
+file 266861ca477b69273e3c6699fa9299dd5b1a575b chash=b41634a89f38d9fe9893819b2ca25764f837ea2f group=bin mode=0644 owner=root path=usr/include/sys/1394/ieee1394.h pkg.content-hash=file:sha512t_256:408771e6880cd2c6fc6eeddcb969e15b5787468ac388d4a4b999dbcca193f0d7 pkg.content-hash=gzip:sha512t_256:d4ce9536e45a1fbea66e35933c1f529b7571f6f0a94a8ad521881916f44e252b pkg.csize=2760 pkg.size=10422
+file 2842b65fa5c01fbaeaa771c6ab40b19601bc9a71 chash=804255a2ef033ba6aff45b065a1ee6cb15536744 group=bin mode=0644 owner=root path=usr/include/sys/1394/ixl1394.h pkg.content-hash=file:sha512t_256:7155fb7928e0fd1ea3d07ac948a40502a5fa256c332e8365f8a79bdccad31fd1 pkg.content-hash=gzip:sha512t_256:b44b1960c8fc262e7a2eea3fd63125b81970256dfb620eca6cced2953c579be6 pkg.csize=3880 pkg.size=14647
+file 66218bde5a3e5ebbaccac00c46b29f9a5856dbac chash=384c94a92ddc1b2eaec451d074036471efefdeaa group=bin mode=0644 owner=root path=usr/include/sys/1394/s1394_impl.h pkg.content-hash=file:sha512t_256:5c2383873f9c99dbcbb455c4b1f3bebd5fc768d3c4a278f19d441e6b990062d9 pkg.content-hash=gzip:sha512t_256:032c0c3a833cd20be32b9ee81d66aca9f5751cf8185379e9588918908a74c92a pkg.csize=699 pkg.size=1298
+file c4f2aa163503ab3308a9d649c4e2d17febf4deae chash=8bec1ed0e5a5fce0f039fe8a0fcaaf2cbe7cb40d group=bin mode=0644 owner=root path=usr/include/sys/1394/t1394.h pkg.content-hash=file:sha512t_256:e789cde9b29214a1530b463ea93314fa7e7010ce8cfe60ab4208831f7ae27a2c pkg.content-hash=gzip:sha512t_256:fe627f29c4ab5a5a96c9ba5e566184e6a5cfe520fde9ddd835c1afb7e56c811a pkg.csize=8668 pkg.size=32233
+legacy arch=i386 category=system desc="Sun IEEE1394 Header Files" hotline="Please contact your local service provider" name="Sun IEEE1394 Framework Header Files" pkg=SUNW1394h vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require

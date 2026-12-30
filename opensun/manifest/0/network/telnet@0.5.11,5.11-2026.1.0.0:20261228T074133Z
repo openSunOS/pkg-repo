@@ -1,0 +1,18 @@
+set name=pkg.fmri value=pkg://opensun/network/telnet@0.5.11,5.11-2026.1.0.0:20261228T074133Z
+set name=pkg.summary value="Telnet Command (client)"
+set name=pkg.description value="Telnet Command (client)"
+set name=info.classification value="org.opensolaris.category.2008:Applications/System Utilities"
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=usr
+dir group=bin mode=0755 owner=root path=usr/bin
+file 5c03f25930f10a983e168c9ed5a6f731741046a2 chash=7ae7fb72d9812d100ddb482956d591083b774f02 elfarch=i386 elfbits=32 elfhash=6ba45e35fcfafecbc72546660edcb53cf0dc89db group=bin mode=0555 owner=root path=usr/bin/telnet pkg.content-hash=gelf:sha512t_256:af904dab756892fc9177726f233b6980a9fd4b853ebd32ba729174c466671c22 pkg.content-hash=gelf.unsigned:sha512t_256:af904dab756892fc9177726f233b6980a9fd4b853ebd32ba729174c466671c22 pkg.content-hash=file:sha512t_256:039b13ba7e04923a8b0879fad243e780bb62256261ac25ab83e588c3e424c58f pkg.content-hash=gzip:sha512t_256:c00859e0921138f91e1d2c1265c89242badc8291705d1ca059f9df859afe8179 pkg.csize=62838 pkg.size=151452
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man1
+file b24e7160a311db1a89553dd7b511f55c6ee02161 chash=700ba854032610040f835fd8f31ebffb59d4ac16 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man1/telnet.1 pkg.content-hash=file:sha512t_256:7bfb36e0c4493d3707a2db4289d308eaac0d315fc98781d667c7441e41f20ef7 pkg.content-hash=gzip:sha512t_256:33d1ffbeee7688e5a80af95fda5b9626453a47ce27721ef88a80c08443da8e98 pkg.csize=8652 pkg.size=34561 restart_fmri=svc:/system/update-man-index:default
+legacy arch=i386 category=system desc="Telnet Command (client)" hotline="Please contact your local service provider" name="Telnet Command (client)" pkg=SUNWtnetc vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 7a87d3fc279867a5ecd8c2450d69c7ebe8351245 chash=cd11e730e315084a73bd4d28815c3c420323a5b6 license=usr/src/cmd/cmd-inet/usr.bin/telnet/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:7abea617c3eb8836e0fc2e6029d3f9ec78aca8eaeea48409455c442f55756299 pkg.content-hash=gzip:sha512t_256:91889ca5e74851f263362cc611cdc527ff33affb967853ef054d0d41b9bb71e8 pkg.csize=1533 pkg.size=4214
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/service/security/kerberos-5@0.5.11-2026.1.0.0 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require

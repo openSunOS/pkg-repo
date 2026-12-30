@@ -1,0 +1,48 @@
+set name=pkg.fmri value=pkg://opensun/system/kernel/dynamic-reconfiguration/i86pc@0.5.11,5.11-2026.1.0.0:20261228T074141Z
+set name=pkg.summary value="Dynamic Reconfiguration Modules for i86pc"
+set name=pkg.description value="Dynamic Reconfiguration Modules for i86pc required to support hotplug on i86pc based systems.  Includes the ACPI Hotplug Daemon, SMF manifests/methods and drivers for hotplug operations."
+set name=info.classification value="org.opensolaris.category.2008:System/Administration and Configuration" value="org.opensolaris.category.2008:System/Enterprise Management"
+set name=variant.arch value=i386
+dir group=bin mode=0755 owner=root path=lib variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=lib/svc/manifest/platform/i86pc variant.opensolaris.zone=global
+file bec5dfe8500146731c3fb601a56eb3c8fb1be4ed chash=1f1b90d4ea15b4385d0313caafb2e99041b41b9b group=sys mode=0444 owner=root path=lib/svc/manifest/platform/i86pc/acpihpd.xml pkg.content-hash=file:sha512t_256:ffdd471ecdc002bba459574a5f3d6c5898efb617bc01a83d0ff95b5836a5e890 pkg.content-hash=gzip:sha512t_256:d9988ff4eda6bd69139c064df150db158be5dc3867f00eb1a9b7fa1e9ef6dc6a pkg.csize=1184 pkg.size=2422 restart_fmri=svc:/system/manifest-import:default variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=lib/svc/method variant.opensolaris.zone=global
+file aa4ec0585c153c3cecb4f7bea490a2a97a6a4331 chash=eac0810e15ec1d9dba82c3ee97b9bd607df039f0 group=bin mode=0555 owner=root path=lib/svc/method/svc-acpihpd pkg.content-hash=file:sha512t_256:a92aefc1ba6a48604effde37888bef29cad78eb348b24b012e12d99cfbdafe34 pkg.content-hash=gzip:sha512t_256:eec3bde2b6c275908ea62489efbd71e5cf784f526e315f80292cc28d355b0dc7 pkg.csize=698 pkg.size=1176 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64 variant.opensolaris.zone=global
+file 0a0e573d2992ae43b0e8b9e139dcc18da844a9ce chash=5f3dd4d74794e7052a03d8d0584c06b9bdb5ba68 elfarch=i386 elfbits=64 elfhash=2320338ff232f9ea058caf37102ddb8ef7a19500 group=sys mode=0755 owner=root path=platform/i86pc/kernel/drv/amd64/dr pkg.content-hash=gelf:sha512t_256:521f5d46cb2aa2132e0bee7fde5a20aea16aa29297e5fba4c7a82bf2b5c85904 pkg.content-hash=gelf.unsigned:sha512t_256:521f5d46cb2aa2132e0bee7fde5a20aea16aa29297e5fba4c7a82bf2b5c85904 pkg.content-hash=file:sha512t_256:9da360df24c84a4248a6b15bbc545f676e0ca85a83bb2797095b199b30e0a98a pkg.content-hash=gzip:sha512t_256:53137e8c5975ae2e531318d7bc7289c70aad4d6630fd80b6f08d0adac0f779c3 pkg.csize=50243 pkg.size=113000 reboot-needed=true variant.opensolaris.zone=global
+file d3a4a8e1ead9da59d8acd9af78fd2c2b6218129d chash=17c5b01ab896659d1e0d5ca5a43d35d9c9d3f830 group=sys mode=0644 owner=root path=platform/i86pc/kernel/drv/dr.conf pkg.content-hash=file:sha512t_256:6617f24d11841aa7684c8fdc0444ac2437378c5298d1321b6ddfebe26ddc845e pkg.content-hash=gzip:sha512t_256:cdf71af388161b5a2eb0610c8c38a5d9a6628cecb6c658ba91d198870f9056e5 pkg.csize=546 pkg.size=936 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc/amd64 variant.opensolaris.zone=global
+file 0983857948da788f442e8079f560bdbe417742ba chash=083938266a309740c75b4acb977b9fb370744748 elfarch=i386 elfbits=64 elfhash=d1ad157eb38a54dc92e539900858808763af2b4d group=sys mode=0755 owner=root path=platform/i86pc/kernel/misc/amd64/drmach_acpi pkg.content-hash=gelf:sha512t_256:8fd1195d494cd1cdef80b22c70855acce1fc11a29d78236545109c423bae534a pkg.content-hash=gelf.unsigned:sha512t_256:8fd1195d494cd1cdef80b22c70855acce1fc11a29d78236545109c423bae534a pkg.content-hash=file:sha512t_256:8b465c7b1e92ddd0384ffb19fb5f0f9e637b2b6ad5fd4c21774b13d2236eea42 pkg.content-hash=gzip:sha512t_256:ccf3dce3e0d01e31514862cd7e11eed5859306718bed946c9d4803d32d3566b1 pkg.csize=30483 pkg.size=64520 reboot-needed=true variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/platform variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/platform/i86pc variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/platform/i86pc/lib variant.opensolaris.zone=global
+file 14355a99c30595753acde451f42aaf2f1332d169 chash=533fd024d1b175af4996fc53c76672f66225d1c6 elfarch=i386 elfbits=32 elfhash=2995e579ebe09d75f41d36ccc68a651396f68bad group=sys mode=0755 owner=root path=usr/platform/i86pc/lib/acpihpd pkg.content-hash=gelf:sha512t_256:d24bfad5999c8cf5fe763ff0c915eab8ead8c6d89e8982aaa826a2c32b27939e pkg.content-hash=gelf.unsigned:sha512t_256:d24bfad5999c8cf5fe763ff0c915eab8ead8c6d89e8982aaa826a2c32b27939e pkg.content-hash=file:sha512t_256:cda0c98685fa7fa936ec2591d03699e3c888ea75a872defa50f6bfb2e48c424b pkg.content-hash=gzip:sha512t_256:b5c557f876cc26792a9153f1e519d883a8319080d2b612c9e9b7697099606070 pkg.csize=8150 pkg.size=22644 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/platform/i86pc/lib/cfgadm variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/platform/i86pc/lib/cfgadm/amd64 variant.opensolaris.zone=global
+link path=usr/platform/i86pc/lib/cfgadm/amd64/sbd.so target=./sbd.so.1 variant.opensolaris.zone=global
+file 544fbfa92056d7408138cc3787fbab853d307782 chash=f1ee2491298c7e33da3fa0494ca0d9272c87ca2e elfarch=i386 elfbits=64 elfhash=83646901e663e4411d75e79b455bd8723d76989b group=bin mode=0755 owner=root path=usr/platform/i86pc/lib/cfgadm/amd64/sbd.so.1 pkg.content-hash=gelf:sha512t_256:bb9684857d49a61fbe26b308383a944954c92d8098eb5b291e8398d4e5312187 pkg.content-hash=gelf.unsigned:sha512t_256:bb9684857d49a61fbe26b308383a944954c92d8098eb5b291e8398d4e5312187 pkg.content-hash=file:sha512t_256:78ad7b5901f14436335b4b8343369bd56662ae87f57e781e11ed6f76f1b85911 pkg.content-hash=gzip:sha512t_256:15f6c71e0531f5ed5577315f1d926d3dc782aa967539dd9f86a14b85e8b45769 pkg.csize=38157 pkg.size=94448 variant.opensolaris.zone=global
+link path=usr/platform/i86pc/lib/cfgadm/sbd.so target=./sbd.so.1 variant.opensolaris.zone=global
+file b38da7e3828d3d95f44053964dcb98c0228fc527 chash=302e47e31ef639ce2d287623f8c75ff00500d179 elfarch=i386 elfbits=32 elfhash=e3434026aaed7e3f038eb74606f7ecd982ab4033 group=bin mode=0755 owner=root path=usr/platform/i86pc/lib/cfgadm/sbd.so.1 pkg.content-hash=gelf:sha512t_256:95b615a892f076b487dfd8fdcd4e25bb2c2fb0a56648ad19bdce9bf77c2aa71c pkg.content-hash=gelf.unsigned:sha512t_256:95b615a892f076b487dfd8fdcd4e25bb2c2fb0a56648ad19bdce9bf77c2aa71c pkg.content-hash=file:sha512t_256:810973cfde55a8fb01def52d9c947f5407d33839e8cf63d6c4780cb6eefea1f2 pkg.content-hash=gzip:sha512t_256:3dc831856d1bca362c89e622696e29a68a8c8876a8c5457a02525b1458a72545 pkg.csize=33237 pkg.size=74296 variant.opensolaris.zone=global
+driver alias=acpidr_sbd name=dr
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+license b10d2cc8d7429ffc372a892fb3bafb0bc7768e28 chash=cca17c4816ba4579fd4868a5dde717719b2af15b license=usr/src/cmd/acpihpd/THIRDPARTYLICENSE pkg.content-hash=file:sha512t_256:3bc3164b922470620524f5459124e0442b3f2dbd6c36a5a2fc6dc071f72a4a34 pkg.content-hash=gzip:sha512t_256:bc76b625f4f43ef633c27e68c482e6b186761d1389a6379ebeebd2f4d086f4f6 pkg.csize=548 pkg.size=1001
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+set name=org.opensolaris.smf.fmri value=svc:/platform/i86pc/acpihpd value=svc:/platform/i86pc/acpihpd:default
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/SUNWcsd@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/shell/ksh93@93.21.1.20120801-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel/platform@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/kernel/power type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
+depend fmri=pkg:/system/library@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

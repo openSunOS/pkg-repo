@@ -1,0 +1,13 @@
+set name=pkg.fmri value=pkg://opensun/desktop/cosmic/cosmic-osd@1.12.0,5.11-2026.1.0.0:20261228T074637Z
+set name=pkg.summary value="COSMIC on-screen displays and polkit agent"
+set name=info.upstream-url value=https://github.com/pop-os/cosmic-osd
+set name=info.source-url value=https://github.com/pop-os/cosmic-osd.git
+set name=info.classification value="org.opensolaris.category.2008:Desktop (GNOME)/Window Managers"
+set name=org.opensolaris.consolidation value=userland
+set name=variant.arch value=i386
+license 7f074de5cd1a1602153296a6092d77a794e51089 chash=c422656b8acf887b349f322cae4b70a8294ce4ba license=GPL-3.0 pkg.content-hash=file:sha512t_256:541532f684489d20ae201e3f808b20b8a3a056c7ac393fcedb62c007333f00d1 pkg.content-hash=gzip:sha512t_256:150713458bde1eeb431fbf17a84875b314e65e13c04b165dc3f6f3ae6810f273 pkg.csize=12149 pkg.size=35158
+file 5ea68bfd85daba56d80e2e5a85f58c43cb82c5d6 chash=9cddc832dc4c78ca88177e42f4c861e3497f5d20 elfarch=i386 elfbits=64 elfhash=fb027187be0d9be49c9e0622573031760790fc0a group=bin mode=0755 owner=root path=usr/bin/cosmic-osd pkg.content-hash=gelf:sha512t_256:fdb74798c664ee2dc1f2d2bd8544804c491559d03d50956336b5750460dedcba pkg.content-hash=gelf.unsigned:sha512t_256:fdb74798c664ee2dc1f2d2bd8544804c491559d03d50956336b5750460dedcba pkg.content-hash=file:sha512t_256:a57aecc494eea70a91077307aa3ce54661882d94ca0caba8988b877ab21e742d pkg.content-hash=gzip:sha512t_256:53dc55df2952475c16535bc892318b444c827da42d4a65ae94d3e21edaa6e4e7 pkg.csize=22688510 pkg.size=75496768
+depend fmri=pkg:/system/library/gcc-14-runtime@14.3.0-2026.0.0.4 type=require
+depend fmri=pkg:/system/library/math@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/system/library@0.5.11-2026.0.0.23371 type=require
+depend fmri=pkg:/x11/library/libxkbcommon@1.13.2-2026.0.0.0 type=require

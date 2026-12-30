@@ -1,0 +1,19 @@
+set name=pkg.fmri value=pkg://opensun/driver/network/vmxnet3s@0.5.11,5.11-2026.1.0.0:20261228T074123Z
+set name=pkg.summary value="VMware paravirtualized NIC driver"
+set name=pkg.description value="VMware paravirtualized NIC driver"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Networking
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file c28548623424c4a41613dbc2abcce83f51ebfd09 chash=ec8212d64de884ecfd224bfe0b187e61d5289b82 elfarch=i386 elfbits=64 elfhash=667f1edb8a0df9e534089a8fe675c63bda92640b group=sys mode=0755 owner=root path=kernel/drv/amd64/vmxnet3s pkg.content-hash=gelf:sha512t_256:5a433fa5fa0b303e609a5a4f469a9a63ead9ea8d50d05385b91e7eb5e1c7b9e0 pkg.content-hash=gelf.unsigned:sha512t_256:5a433fa5fa0b303e609a5a4f469a9a63ead9ea8d50d05385b91e7eb5e1c7b9e0 pkg.content-hash=file:sha512t_256:fcf250461a5216c3167c516188b04a338d92f66410c2dfc4cfa93e8ed6b51c1d pkg.content-hash=gzip:sha512t_256:0d02aec8979681df4bb301f936e8631457e14f38d1da73007285bbf18749c0db pkg.csize=18111 pkg.size=41976 reboot-needed=true variant.opensolaris.zone=global
+file 6109d7878a540aa78cc3068b7c220dcc31714ca5 chash=a1d67931cb52297a2602a869db7b4ba576d0a53b group=sys mode=0644 owner=root path=kernel/drv/vmxnet3s.conf pkg.content-hash=file:sha512t_256:d6317cd84dcdea9c0d8599ca63a67afcc7bb97b1a5d42be3865042f7bc8180da pkg.content-hash=gzip:sha512t_256:5e91ab03f37c8893ed9cf012d599859973bdce2a7092be6a67fe179e0206a173 pkg.csize=349 pkg.size=950 variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 1d922f723b6c82c681ba90c8a754be4a5dfdabe1 chash=2fedd3fc0d61f65e9ed2d8e11ca9a0d206964817 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/vmxnet3s.4d pkg.content-hash=file:sha512t_256:300875802f516e795f09b433627384f6519edff5650a7478348f22d5136fb491 pkg.content-hash=gzip:sha512t_256:54b2d02563116a5375c7c9c231a6862347104f0d93c6984b33478cae9dd8c780 pkg.csize=557 pkg.size=963 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci15ad,7b0 clone_perms="vmxnet3s 0666 root sys" name=vmxnet3s perms="* 0666 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/system/kernel@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

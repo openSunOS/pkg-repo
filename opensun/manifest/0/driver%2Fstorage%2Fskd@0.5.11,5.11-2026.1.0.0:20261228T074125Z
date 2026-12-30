@@ -1,0 +1,21 @@
+set name=pkg.fmri value=pkg://opensun/driver/storage/skd@0.5.11,5.11-2026.1.0.0:20261228T074125Z
+set name=pkg.summary value="sTec S112x"
+set name=pkg.description value="sTec S112x driver"
+set name=info.classification value=org.opensolaris.category.2008:System/Hardware
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 8d574bf69ade660e1e6603ff4331c0fc74a30cfa chash=a35a93ee3d13aa9deeb8d2c5c7341152f02ae567 elfarch=i386 elfbits=64 elfhash=7a19d9f72843ed385d992316e22fe3f5c8dfb9de group=sys mode=0755 owner=root path=kernel/drv/amd64/skd pkg.content-hash=gelf:sha512t_256:b64ce540854de4692e7b0bbcdadf65b5549e4c11b9fcc2b0b6918f8956a46493 pkg.content-hash=gelf.unsigned:sha512t_256:b64ce540854de4692e7b0bbcdadf65b5549e4c11b9fcc2b0b6918f8956a46493 pkg.content-hash=file:sha512t_256:598583b7d7427eac956ace6757723f66b16b1791c00a6e943a66b517ed92d4a9 pkg.content-hash=gzip:sha512t_256:52e1979b863f155decc2dc6ba162bf5a1c06bf1a8cae591ece97ea2a7e287e41 pkg.csize=25497 pkg.size=64424 reboot-needed=true variant.opensolaris.zone=global
+file 1a3b70b59c3799855b5c56bd8d79451c7cf2323a chash=69b6d49b31fb27edd465d14301f5d732c7353765 group=sys mode=0644 owner=root path=kernel/drv/skd.conf pkg.content-hash=file:sha512t_256:d2b1802a5496a73e2825b3a66cbba045b9074747fd83394858c89b93911b76d2 pkg.content-hash=gzip:sha512t_256:2f32c03c8be548d73236c5f7a983ee9d45474a99fec9f3239333c6341be06c3c pkg.csize=585 pkg.size=1090 variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=usr/share variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file 3d3543519cb3305d9229115b40ab9c641880e7a7 chash=bee06a9a77e73b1b1d7ee3776821ad5b1ae7a611 facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/skd.4d pkg.content-hash=file:sha512t_256:7cf93b851a6601b9a806e496ea0cb1eed9e833ca70cc28cbec0277c92584122f pkg.content-hash=gzip:sha512t_256:a264465ae47a4073d137f465997e3b74d6da61155d2a4747c42dd4ce81dc776a pkg.csize=582 pkg.size=958 restart_fmri=svc:/system/update-man-index:default
+driver alias=pciex1b39,1 class=disk name=skd perms="* 0600 root sys"
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/storage/blkdev@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global

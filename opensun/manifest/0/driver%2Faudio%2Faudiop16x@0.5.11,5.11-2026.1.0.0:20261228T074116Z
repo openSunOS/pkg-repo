@@ -1,0 +1,20 @@
+set name=pkg.fmri value=pkg://opensun/driver/audio/audiop16x@0.5.11,5.11-2026.1.0.0:20261228T074116Z
+set name=pkg.summary value="Creative P16X Audio Driver"
+set name=pkg.description value="SunOS audio device driver for Creative P16X (EMU10K1X)"
+set name=info.classification value=org.opensolaris.category.2008:Drivers/Media
+set name=variant.arch value=i386
+dir group=sys mode=0755 owner=root path=kernel variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv variant.opensolaris.zone=global
+dir group=sys mode=0755 owner=root path=kernel/drv/amd64 variant.opensolaris.zone=global
+file 64e37d10696c0ce45d8d89c84b669690ef313d4f chash=2467c70879f4c985319c6104981d3997ac289805 elfarch=i386 elfbits=64 elfhash=21fe205b2c856c14bb365d54bdc73d10fb7964dc group=sys mode=0755 owner=root path=kernel/drv/amd64/audiop16x pkg.content-hash=gelf:sha512t_256:656dc0d3ee38f30097589e40105cfef74cc698d5ad93d65e0aa8585add526fb9 pkg.content-hash=gelf.unsigned:sha512t_256:656dc0d3ee38f30097589e40105cfef74cc698d5ad93d65e0aa8585add526fb9 pkg.content-hash=file:sha512t_256:6f64be6f7452258db80c461a865db662edadcd7e9faf6ae461c57f5155ec12a3 pkg.content-hash=gzip:sha512t_256:0bd7c97b41586ba9969c47b74225aa04bedf3bc211b97681aae6201fa622a995 pkg.csize=5362 pkg.size=15512 reboot-needed=true variant.opensolaris.zone=global
+dir group=bin mode=0755 owner=root path=usr/share/man
+dir facet.doc.man=true group=bin mode=0755 owner=root path=usr/share/man/man4d
+file d4e982589d81a074134a9a17c6f36955ebe9deb6 chash=7132639cc647bc2e7397ec327282f1b2dae230ab facet.doc.man=true group=bin mode=0444 owner=root path=usr/share/man/man4d/audiop16x.4d pkg.content-hash=file:sha512t_256:013f29f5e4903d77a157dbcfc01efc35c4e6d58006fee1807e56eceb13161c6b pkg.content-hash=gzip:sha512t_256:41ed3ed9a2cee71d856904d3c768be4bacd92c99c6081e1d79b986f57e228487 pkg.csize=963 pkg.size=1699 restart_fmri=svc:/system/update-man-index:default
+driver alias=pci1102,6 name=audiop16x
+legacy arch=i386 category=system desc="SunOS audio device driver for Creative P16X (EMU10K1X)" hotline="Please contact your local service provider" name="Creative P16X Audio Driver" pkg=SUNWaudiop16x vendor=Illumos version=11.11,REV=2009.11.11
+license a8c4507c0abeaa04fa24adda980a2558890c0249 chash=4636ad2345de0ab201674162c134796f8f1ecb72 license=cr_Sun pkg.content-hash=file:sha512t_256:5a0913f1867a8007f977202c272bb153f0b299cd10a30888f520c48c04f5fc48 pkg.content-hash=gzip:sha512t_256:49d7a0206578587b077254aacb7780c2eb0da49bfde9df625253a69dcc9aaab5 pkg.csize=88 pkg.size=71
+license 0a379de34d853bfcaccfb4c53cfefd8124bfb327 chash=dd21131d2d1e389501c8a1441bf68f4d8f2c76f2 license=lic_CDDL pkg.content-hash=file:sha512t_256:5e6af186ad71b199d463369606c2cb867188bab88a31ad0285ed9dcbd320f834 pkg.content-hash=gzip:sha512t_256:f142ce2e8df722f3e84af09fc4285eb95cdc5cab06f0070517f9b75631cd2cde pkg.csize=451 pkg.size=763
+set name=org.opensolaris.consolidation value=osnet
+set name=variant.opensolaris.zone value=global value=nonglobal
+depend fmri=consolidation/osnet/osnet-incorporation type=require
+depend fmri=pkg:/driver/audio@0.5.11-2026.1.0.0 type=require variant.opensolaris.zone=global
